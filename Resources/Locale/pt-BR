@@ -1,4 +1,2 @@
-ent-MindRoleAssaultOperative = assault Operative Role
-    .desc = { ent-BaseMindRoleAntag.desc }
-ent-MindRoleAssaultCommander = assault Commander Role
-    .desc = { ent-MindRoleNukeops.desc }
+ent-DocumentAssaultOpsGoal = target
+    .desc = { ent-Paper.desc }
