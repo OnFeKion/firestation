@@ -1,8 +1,16 @@
-cryostorage-insert-message-permanent = [color=white]You are now inside of a [bold][color=cyan]cryogenic sleep unit[/color][/bold]. If you [bold]disconnect[/bold], [bold]ghost[/bold], or [bold]wait { $time } minutes[/bold], [color=red]your body will be removed[/color] and your job slot will be opened. You can exit at any time to prevent this.[/color]
-cryostorage-insert-message-temp = [color=white]You are now inside of a [bold][color=cyan]cryogenic sleep unit[/color][/bold]. If you [bold]ghost[/bold] or [bold]wait { $time } minutes[/bold], [color=red]your body will be removed[/color] and your job slot will be opened. If you [bold][color=cyan]disconnect[/color][/bold], your body will be safely held until you rejoin.[/color]
-cryostorage-ui-window-title = Cryogenic Sleep Unit
-cryostorage-ui-label-slot-name = [bold]{ CAPITALIZE($slot) }:[/bold]
-cryostorage-ui-button-remove = Remove
-cryostorage-ui-filler-hand = inhand
-cryostorage-ui-label-no-bodies = No bodies in cryostorage
-cryostorage-popup-access-denied = Access denied!
+round-end-summary-window-title = Round End Summary
+round-end-summary-window-round-end-summary-tab-title = Round Information
+round-end-summary-window-player-manifest-tab-title = Player Manifest
+round-end-summary-window-round-id-label = Round [color=white]#{ $roundId }[/color] has ended.
+round-end-summary-window-gamemode-name-label = The game mode was [color=white]{ $gamemode }[/color].
+round-end-summary-window-duration-label = It lasted for [color=yellow]{ $hours } hours, { $minutes } minutes, and { $seconds } seconds.
+round-end-summary-window-player-info-if-observer-text = [color=gray]{ $playerOOCName }[/color] was [color=lightblue]{ $playerICName }[/color], an observer.
+round-end-summary-window-player-info-if-not-observer-text = [color=gray]{ $playerOOCName }[/color] was [color={ $icNameColor }]{ $playerICName }[/color] playing role of [color=orange]{ $playerRole }[/color].
+round-end-summary-window-player-manifest-tab-search-placeholder = Search players, roles, types...
+round-end-summary-window-player-manifest-tab-sort-character = Character
+round-end-summary-window-player-manifest-tab-sort-role = Role
+round-end-summary-window-player-manifest-tab-sort-player-type = Type
+round-end-summary-window-player-manifest-tab-sort-player = Player
+round-end-summary-window-player-manifest-tab-sort-player-type-antag = Antagonist
+round-end-summary-window-player-manifest-tab-sort-player-type-crew = Crew
+round-end-summary-window-player-manifest-tab-sort-player-type-observer = Observer
