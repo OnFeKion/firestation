@@ -1,2 +1,2 @@
-ent-WeaponProtoKineticAccelerator = proto-kinetic accelerator
-    .desc = Fires low-damage kinetic bolts at a short range.
+ent-WeaponSprayNozzle = spray nozzle
+    .desc = A high-powered spray nozzle used in conjunction with a backpack-mounted water tank.
