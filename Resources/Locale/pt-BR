@@ -1,8 +1,4 @@
-﻿cmd-pardon-desc = Pardon somebody's ban.
-cmd-pardon-help = Usage: pardon <ban id>
-cmd-pardon-unable-to-parse =
-    Unable to parse { $id } as a ban id integer.
-    { $help }
-cmd-pardon-already-pardoned = This ban has already been pardoned.
-cmd-pardon-already-pardoned-specific = This ban has already been pardoned by { $admin } in { $time }.
-cmd-pardon-success = Pardoned ban with id { $id }.
+cmd-pauseatmos-desc = Pauses or unpauses the atmosphere simulation for the provided grid entity.
+cmd-pauseatmos-help = Usage: { $command } <EntityUid>
+cmd-pauseatmos-set-atmos-simulation = Set atmospherics simulation on { $grid } to state { $state }.
+cmd-pauseatmos-completion-grid-pause = EntityUid of the grid you want to pause/unpause. Automatically uses the grid you're standing on if empty.
