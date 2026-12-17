@@ -1,2 +1,3 @@
-ent-NuclearBombScp = { ent-NuclearBomb }
-    .desc = { ent-NuclearBomb.desc }
+ent-Oven = oven
+    .desc = It's a grill and microwave - all in one!
+    .suffix = Decorative
