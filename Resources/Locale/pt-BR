@@ -1,1 +1,2 @@
-gas-passive-gate-examined = The flow rate meter indicates [color=lightblue]{ $flowRate } liters/sec[/color].
+# Examine Text
+gas-pressure-pump-system-examined = The pump is set to [color={ $statusColor }]{ PRESSURE($pressure) }[/color].
