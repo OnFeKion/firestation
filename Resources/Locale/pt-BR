@@ -1,3 +1,12 @@
-sponsor-playtime-requirement-title = Sponsor playtime requirement
-sponsor-playtime-requirement-message = Sponsor perks require at least { $requiredHours } total hours on this server. You currently have { $currentHours } hours, so sponsor perks are disabled for this connection.
-sponsor-playtime-requirement-close = Understood
+﻿stack-ticket = {$amount ->
+    [1] ticket
+    *[other] tickets
+}
+stack-concrete-ironsand-tile-item = ironsand concrete tile
+stack-concrete-smooth-ironsand-item = ironsand smooth concrete tile
+stack-concrete-dark-tile-item = dark concrete tile
+stack-concrete-smooth-dark-item = dark smooth concrete tile
+stack-concrete-gray-tile-item = gray concrete tile
+stack-concrete-smooth-gray-item = gray smooth concrete tile
+stack-concrete-white-tile-item = white concrete tile
+stack-concrete-smooth-white-item = white smooth concrete tile
