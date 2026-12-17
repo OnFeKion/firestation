@@ -1,4 +1,3 @@
-secret-title = Secret
-secret-description = It's a secret to everyone. The threats you encounter are randomized.
-dynamic-title = Dynamic
-dynamic-description = No one knows what's coming. You can encounter any number of threats.
+ui-vote-storyteller-entry = Storyteller
+ui-vote-storyteller-title = Select Storyteller type
+ui-vote-storyteller-auto-set = Only one Storyteller type is available: { $type }. The vote was skipped.
