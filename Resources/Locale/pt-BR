@@ -1,3 +1,6 @@
-command-description-storage-fasttake = Takes the most recently placed item from the piped storage entity.
-command-description-storage-insert = Inserts the piped entity into the given storage entity.
-command-description-storage-contents = Gets the entities in the storagebase of the piped entities and passes them along.
+command-description-tag-list = Lists tags on the given entities.
+command-description-tag-with = Returns only the entities with the given tag from the piped list of entities.
+command-description-tag-add = Adds a tag to the given entities.
+command-description-tag-rm = Removes a tag from the given entities.
+command-description-tag-addmany = Adds a list of tags to the given entities.
+command-description-tag-rmmany = Removes a list of tags from the given entities.
