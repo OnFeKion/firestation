@@ -1,5 +1,1 @@
-﻿admin-camera-window-title = Observing { $name }
-admin-camera-window-title-placeholder = Observing
-admin-camera-window-follow = Follow
-admin-camera-window-pop-out = Pop out
-admin-camera-window-pop-in = Pop in
+﻿admin-erase-popup = {$user} disappears without a trace. You should keep playing as if they never existed.
