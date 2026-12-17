@@ -1,2 +1,2 @@
-machine-board-component-on-examine-label = Requires:
-machine-board-component-required-element-entry-text = [color=yellow]{ $amount }x[/color] [color=green]{ $requiredElement }[/color]
+machine-frame-component-on-examine-label = [color=white]Current machine board:[/color] [color=cyan]{ $board }[/color]
+machine-frame-component-on-complete = Construction completed
