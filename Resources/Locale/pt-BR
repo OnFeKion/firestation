@@ -1,6 +1,12 @@
-ent-MedkitUniversalFilled = universal medkit
-    .desc = Contains all types of medicine that you need.
+ent-ClothingShoesBootsJackSecFilled = { ent-ClothingShoesBootsJackSec }
     .suffix = Filled
-ent-CoalpenKitFilled = first aid kit
-    .desc = It's an emergency medical kit for those serious boo-boos.
+    .desc = { ent-ClothingShoesBootsJackSec.desc }
+ent-ClothingBeltBlueShieldWebbingFilled = { ent-ClothingBeltBlueShieldWebbing }
     .suffix = Filled
+    .desc = { ent-ClothingBeltBlueShieldWebbing.desc }
+ent-ClothingShoesBootsBlueShieldFilled = { ent-ClothingShoesBootsBlueShield }
+    .suffix = Filled
+    .desc = { ent-ClothingShoesBootsBlueShield.desc }
+ent-ClothingBeltSecurityFilledERT = { ent-ClothingBeltSecurity }
+    .suffix = Filled, ERT
+    .desc = { ent-ClothingBeltSecurity.desc }
