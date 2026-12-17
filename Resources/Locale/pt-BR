@@ -1,13 +1,14 @@
-﻿cmd-changecvar-no-arguments = You must specify a cvar.
-cmd-changecvar-cvar-not-registered = The cvar { $cvar } is not registered.
-cmd-changecvar-cvar-not-allowed = You cannot change this cvar.
-cmd-changecvar-value-out-of-range = The value is out of range. The range is { $min } to { $max }.
-cmd-changecvar-desc = Change a cvar value.
-cmd-changecvar-help = Usage: changecvar <cvar | ? | search> <value>
-cmd-changecvar-available-cvars = Listing available cvars:
-cmd-changecvar-no-cvars = No cvars found that you are allowed to change.
-cmd-changecvar-success = CVar { $cvar } changed from "{ $old }" to "{ $value }".
-cmd-changecvar-search-no-arguments = You must specify a search term.
-cmd-changecvar-search-no-matches = No cvars found matching the search term.
-cmd-changecvar-search-matches = Found { $count } cvars matching the search term:
-cmd-changecvar-arg-name = <name | ? | search>
+﻿## Strings for the "grant_connect_bypass" command.
+
+cmd-grant_connect_bypass-desc = Temporarily allow a user to bypass regular connection checks.
+cmd-grant_connect_bypass-help =
+    Usage: grant_connect_bypass <user> [duration minutes]
+    Temporarily grants a user the ability to bypass regular connections restrictions.
+    The bypass only applies to this game server and will expire after (by default) 1 hour.
+    They will be able to join regardless of whitelist, panic bunker, or player cap.
+cmd-grant_connect_bypass-arg-user = <user>
+cmd-grant_connect_bypass-arg-duration = [duration minutes]
+cmd-grant_connect_bypass-invalid-args = Expected 1 or 2 arguments
+cmd-grant_connect_bypass-unknown-user = Unable to find user '{ $user }'
+cmd-grant_connect_bypass-invalid-duration = Invalid duration '{ $duration }'
+cmd-grant_connect_bypass-success = Successfully added bypass for user '{ $user }'
