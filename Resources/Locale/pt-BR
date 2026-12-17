@@ -1,4 +1,6 @@
-ent-Scp457Absorb = Absorb fuel
-    .desc = Absorb all the fuel around you.
-ent-Scp457Fire = Ignite tile
-    .desc = Ignites the tile you are standing on.
+ent-Scp939Mimic = Voice Mimicry
+    .desc = Allows SCP-939 to mimic voices to lure prey.
+ent-Scp939Smoke = Amnestic Gas
+    .desc = Releases a cloud of amnestic gas to disorient victims.
+ent-Scp939Sleep = Regenerative Slumber
+    .desc = Allows SCP-939 to enter a deep sleep for rapid healing.
