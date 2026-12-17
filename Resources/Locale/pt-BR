@@ -1,3 +1,6 @@
-﻿cmd-mindinfo-desc = Lists info for the mind of a specific player.
-cmd-mindinfo-help = Usage: mindinfo <session ID>
-cmd-mindinfo-mind-not-found = Can't find that mind.
+﻿cmd-nodevis-desc = Toggles node group visualization.
+cmd-nodevis-help = Usage: nodevis
+cmd-nodevisfilter-desc = Toggles showing a specific group on nodevis.
+cmd-nodevisfilter-help =
+    Usage: nodevisfilter [filter]
+    Omit filter to list currently masked-off
