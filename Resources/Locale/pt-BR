@@ -1,4 +1,6 @@
-ent-TeslaCoil = tesla coil
-    .desc = A machine that converts lightning strikes into an electric current.
-ent-TeslaGroundingRod = grounding rod
-    .desc = A machine that keeps lightning from striking too far away.
+ent-BaseEnergyBall = { "" }
+    .desc = { "" }
+ent-TeslaEnergyBall = ball lightning
+    .desc = A giant ball of pure energy. The space around it is humming and melting.
+ent-TeslaMiniEnergyBall = mini ball lightning
+    .desc = The cub of a destructive energy cage. Not as dangerous, but still not worth touching with bare hands.
