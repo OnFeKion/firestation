@@ -1,6 +1,4 @@
-ent-SimpleXenoArtifact = { ent-BaseXenoArtifact }
-    .suffix = Simple
-    .desc = { ent-BaseXenoArtifact.desc }
-ent-MediumXenoArtifact = { ent-BaseXenoArtifact }
-    .suffix = Medium
-    .desc = { ent-BaseXenoArtifact.desc }
+ent-BaseXenoArtifactStructure = artifact
+    .desc = { ent-BaseStructureDynamic.desc }
+ent-ComplexXenoArtifact = { ent-BaseXenoArtifactStructure }
+    .desc = { ent-BaseXenoArtifactStructure.desc }
