@@ -1,3 +1,2 @@
-ent-RandomHumanoidSpawnerBlueShieldOperative = blueShield Operative
-    .suffix = BlueShieldRole, Basic
-    .desc = { ent-RandomHumanoidSpawnerERTLeader.desc }
+ent-MobDemon = urisst' Mzhand Demon
+    .desc = { ent-BaseMobDemon.desc }
