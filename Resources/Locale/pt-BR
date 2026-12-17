@@ -1,5 +1,8 @@
-ent-PenExploding = pen
-    .desc = A dark ink pen.
-    .suffix = Exploding
-ent-PenExplodingBox = exploding pen box
-    .desc = A small box containing an exploding pen. Packaging disintegrates when opened, leaving no evidence behind.
+ent-PipeBomb = pipe bomb
+    .desc = An improvised explosive made from pipes and wire.
+ent-PipeBombGunpowder = pipe bomb
+    .desc = An improvised explosive made from a pipe. This one has no gunpowder.
+    .suffix = Gunpowder
+ent-PipeBombCable = pipe bomb
+    .desc = An improvised explosive made from a pipe. This one has no cable.
+    .suffix = Cable
