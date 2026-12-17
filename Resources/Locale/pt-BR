@@ -1,3 +1,6 @@
-ent-Shower = shower
-    .desc = A wall-mounted shower head. Turn it on and you'll wash away dirt, blood, and all your worries, at least for a moment.
+ent-TableSink = sink counter
+    .desc = Wide metal counter with a built-in sink.
+    .suffix = Decorative
+ent-TableDoubleSink = double sink counter
+    .desc = Wide metal counter with a built-in sinks.
     .suffix = Decorative
