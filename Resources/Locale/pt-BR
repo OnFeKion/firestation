@@ -1,4 +1,6 @@
-ent-Scp527PaperCollection = collection paper
-    .desc = A congratulatory paper about the discovery of a certain "Little Mister".
-ent-Scp1508PaperFlyer = children's flyer
-    .desc = An advertisement for "Mikey the Janitor-Friend©". Judging by the text, this thing will clean up after you.
+ent-GRUAccessBreakerUnlimited = GRU tablet
+    .suffix = Unlimited
+    .desc = A specialized GRU tablet for unlocking and erasing access from digital locks.
+ent-GRUAccessBreakerLimited = { ent-GRUAccessBreakerUnlimited }
+    .suffix = Limited
+    .desc = { ent-GRUAccessBreakerUnlimited.desc }
