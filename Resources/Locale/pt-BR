@@ -1,14 +1,2 @@
-ent-EnergyDomeBase = { "" }
+ent-EffectVoidBlink = void blink
     .desc = { "" }
-ent-EnergyDomeSmallRed = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
-ent-EnergyDomeMediumRed = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
-ent-EnergyDomeSmallBlue = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
-ent-EnergyDomeMediumBlue = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
-ent-EnergyDomeSmallPink = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
-ent-EnergyDomeSlowing = { ent-EnergyDomeBase }
-    .desc = { ent-EnergyDomeBase.desc }
