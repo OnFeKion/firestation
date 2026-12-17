@@ -1,3 +1,2 @@
-ent-ScpMirror = golden mirror
-    .desc = A tall antique gilded mirror.
-    .suffix = Decorative
+ent-ScpPalanquin = palanquin
+    .desc = A golden chair with long poles on the sides. Looks comfortable.
