@@ -1,3 +1,2 @@
-ent-RandomFoodMeal = random food spawner
-    .suffix = Meal
+ent-RandomMeat = random meat spawner
     .desc = { ent-MarkerBase.desc }
