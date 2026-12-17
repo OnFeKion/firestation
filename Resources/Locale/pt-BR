@@ -1,8 +1,10 @@
-ent-BulletPistol = bullet (.35 auto)
+ent-BulletRifle = bullet (0.20 rifle)
     .desc = { ent-BaseBullet.desc }
-ent-BulletPistolPractice = bullet (.35 auto practice)
+ent-BulletRiflePractice = bullet (0.20 rifle practice)
     .desc = { ent-BaseBulletPractice.desc }
-ent-BulletPistolIncendiary = bullet (.35 auto incendiary)
+ent-BulletRifleIncendiary = bullet (0.20 rifle incendiary)
     .desc = { ent-BaseBulletIncendiary.desc }
-ent-BulletPistolUranium = bullet (.35 auto uranium)
+ent-BulletRifleUranium = bullet (0.20 rifle uranium)
     .desc = { ent-BaseBulletUranium.desc }
+ent-BulletRifleTraceImprovised = improvised bullet (5.56mm)
+    .desc = A rough 5.56mm bullet that looks likely to punch through cover or bounce off it.
