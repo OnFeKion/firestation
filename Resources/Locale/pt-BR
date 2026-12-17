@@ -1,2 +1,2 @@
-ent-RandomSnacks = random snack spawner
+ent-GrilleSpawner = Random Grille Spawner
     .desc = { ent-MarkerBase.desc }
