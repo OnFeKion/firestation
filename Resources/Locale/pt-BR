@@ -1,4 +1,4 @@
-ent-FoodLollipop = lollipop
-    .desc = For being such a good sport.
-ent-FoodGumball = gumball
-    .desc = For being such a good sport.
+ent-FoodCondimentPacketSmetana = smetana
+    .desc = Sour cream which is popular in the USSP.
+ent-FoodCondimentPacketHoney = honey
+    .desc = Thick, sweet liquid produced by bees from flower nectar.
