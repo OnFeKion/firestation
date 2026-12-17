@@ -1,2 +1,2 @@
-ent-Igniter = igniter
-    .desc = Creates a spark when activated by a signal.
+ent-IntercomElectronics = intercom electronics
+    .desc = An electronics board used in intercoms.
