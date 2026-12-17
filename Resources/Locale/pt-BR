@@ -1,3 +1,2 @@
-cmd-toggleoutline-desc = Toggles outline drawing on entities.
-cmd-toggleoutline-help = Usage: { $command }
-cmd-toggleoutline-notify = Draw outlines set to: { $cvar }
+﻿cmd-toggleready-desc = Toggle the players ready status.
+cmd-toggleready-help = Usage: toggleready <ready>
