@@ -1,2 +1,2 @@
-ent-DoubleStunbaton = double stunbaton
-.desc = A modified baton with two electrodes. Shocks twice as hard, but requires longer recharge time.
+ent-DoubleStunbaton = double stun baton
+    .desc = A modified baton with two electropads. Shocks twice as hard, but requires more time to recharge.
