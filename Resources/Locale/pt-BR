@@ -1,3 +1,2 @@
-ent-Scp2908 = { ent-BaseItemScp }
-    .suffix = SCP-2908
-    .desc = { ent-BaseItemScp.desc }
+ent-Scp3008ReturnPortal = { ent-BasePortal }
+    .desc = { ent-BasePortal.desc }
