@@ -1,1 +1,4 @@
-construction-insert-material-entity = Next, add [color=yellow]{ $amount }x[/color] [color=cyan]{ $materialName }[/color].
+# Shown when examining an in-construction object
+construction-insert-prototype-no-name = Next, insert { $prototypeName }.
+# Shown when examining an in-construction object
+construction-insert-prototype = Next, insert { $entityName }.
