@@ -1,6 +1,2 @@
-# Examine Text
-gas-valve-system-examined =
-    The valve is [color={ $statusColor }]{ $open ->
-        [true] open
-       *[false] closed
-    }[/color].
+gas-vent-pump-uvlo = It is in [color=red]under-pressure lock out[/color].
+gas-vent-pump-release-lockout = Release pressure lock out
