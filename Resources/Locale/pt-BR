@@ -1,5 +1,2 @@
-ent-KitchenReagentGrinder = reagent grinder
-    .desc = From BlenderTech. Will It Blend? Let's find out!
-    .suffix = grinder/juicer
-ent-ReagentGrinderIndustrial = industrial reagent grinder
-    .desc = An industrial reagent grinder.
+ent-Recycler = recycler
+    .desc = A large crushing machine used to recycle small items inefficiently. There are lights on the side.
