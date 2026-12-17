@@ -1,4 +1,3 @@
-construction-examine-condition-all-wires-cut = All of its wires must be cut.
-construction-examine-condition-all-wires-intact = All of its wires must be intact.
-construction-guide-condition-all-wires-cut = All of its wires must be cut.
-construction-guide-condition-all-wires-intact = All of its wires must be intact.
+construction-examine-condition-any-conditions = Any of these conditions must be true:
+construction-guide-condition-any-conditions = Any of the conditions below must be true
+construction-guide-condition-part-assembly = All of the required parts must be inserted.
