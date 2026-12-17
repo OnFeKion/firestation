@@ -1,2 +1,2 @@
-ent-VentFleshWorms = { ent-BaseGameRule }
-    .desc = { ent-BaseGameRule.desc }
+ent-FleshHeart = flesh Heart
+    .desc = Flesh Heart.
