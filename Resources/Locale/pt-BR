@@ -1,2 +1,2 @@
-ent-MobSlimePerson = { ent-BaseMobSlimePerson }
-    .desc = { ent-BaseMobSlimePerson.desc }
+ent-MobVox = Uristititi McVox
+    .desc = { ent-BaseMobVox.desc }
