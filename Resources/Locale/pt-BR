@@ -1,27 +1,10 @@
-random-metadata-name-format-default = { $part0 }
-random-metadata-description-format-default = { $part0 }
-# Used for standard humanoid names - "<firstName> <lastName>"
-name-format-standard = { $part0 } { $part1 }
-name-format-regal-rat = { $part0 } { $part1 }
-name-format-revenant = The { $part0 } of { $part1 } { $part2 }
-name-format-ninja = { $part0 } { $part1 }
-name-format-wizard = { $part0 } { $part1 }
-name-format-dragon = { $part0 } { $part1 }
-# "<title> <name>"
-name-format-nukie-generic = { $part0 } { $part1 }
-name-format-nukie-agent = Corpsman { $part0 }
-name-format-nukie-commander = Commander { $part0 }
-name-format-nukie-operator = Operator { $part0 }
-name-format-ert = { $part0 } { $part1 }
-name-format-ert-leader = Sergeant { $part0 }
-name-format-ert-specialist = Specialist { $part0 }
-name-format-ert-pointman = Pointman { $part0 }
-name-format-ert-officer = Officer { $part0 }
-name-format-ert-rifle = Rifleman { $part0 }
-name-format-ert-grenade = Grenadier { $part0 }
-name-format-ert-vanguard = Vanguard { $part0 }
-name-format-ert-doctor = Doctor { $part0 }
-name-format-ert-corpsman = Corpsman { $part0 }
-# "<appearance> <type>"
-name-format-book = { $part0 } { $part1 }
-name-format-nuclear-operation = { $part0 } { $part1 }
+reagent-name-scp330-vomit = SCP-330: Vomit
+reagent-desc-scp330-vomit = Causes vomiting.
+reagent-name-scp330-heal = SCP-330: Healing
+reagent-desc-scp330-heal = Gradually heals all types of damage.
+reagent-name-scp330-calm-down = SCP-330: Calmness
+reagent-desc-scp330-calm-down = Induces a calming effect.
+reagent-name-scp330-paralysis = SCP-330: Paralysis
+reagent-desc-scp330-paralysis = Causes temporary paralysis.
+reagent-name-scp330-nothing = SCP-330: No Effect
+reagent-desc-scp330-nothing = Does nothing.
