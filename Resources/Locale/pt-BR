@@ -1,2 +1,2 @@
-ent-MobHumanAssaultOp = assault Operative
-    .desc = { ent-MobHuman.desc }
+ent-IcarusKeyImplanter = icarus key implanter
+    .desc = { ent-BaseImplantOnlyImplanter.desc }
