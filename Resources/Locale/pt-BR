@@ -1,3 +1,3 @@
-ent-ToiletPaper = toilet paper
-    .desc = A roll of soft tissue paper.
+ent-Toothbrush = red toothbrush
+    .desc = A simple red toothbrush for personal hygiene.
     .suffix = Decorative
