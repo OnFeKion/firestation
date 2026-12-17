@@ -1,4 +1,2 @@
-ent-BaseStationSyndicate = { "" }
-    .desc = { "" }
-ent-StandardNukieOutpost = { ent-BaseStation }
+ent-TestStation = { ent-BaseStation }
     .desc = { ent-BaseStation.desc }
