@@ -1,4 +1,2 @@
-ent-Morgue = morgue
-    .desc = Used to store bodies until someone fetches them. Includes a high-tech alert system for false-positives!
-ent-Crematorium = crematorium
-    .desc = A human incinerator. Works well on barbecue nights.
+ent-OreBox = ore box
+    .desc = A large storage container for holding unprocessed ores.
