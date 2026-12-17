@@ -1,8 +1,4 @@
-ent-ScpStatusEffectAmnesiacA = class A amnesia
+ent-StatusEffectFearAdrenaline = adrenaline
     .desc = { ent-MobStatusEffectDebuff.desc }
-ent-ScpStatusEffectAmnesiacB = class B amnesia
-    .desc = { ent-MobStatusEffectDebuff.desc }
-ent-ScpStatusEffectAmnesiacC = class C amnesia
-    .desc = { ent-MobStatusEffectDebuff.desc }
-ent-ScpStatusEffectAmnesiacD = class D amnesia
+ent-StatusEffectFearStupor = stupor
     .desc = { ent-MobStatusEffectDebuff.desc }
