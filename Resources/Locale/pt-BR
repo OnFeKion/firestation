@@ -1,2 +1,4 @@
-ent-EffectVoidBlink = void blink
+ent-EffectEmpPulse = { "" }
+    .desc = { "" }
+ent-EffectEmpDisabled = { "" }
     .desc = { "" }
