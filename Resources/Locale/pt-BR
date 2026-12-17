@@ -1,2 +1,2 @@
-construction-examine-condition-min-solution = First, add { $quantity }u of { $reagent }.
-construction-guide-condition-min-solution = Add { $quantity }u of { $reagent }
+construction-step-condition-no-unstackable-in-tile = You cannot make a stack of similar devices.
+pipe-restrict-overlap-popup-blocked = { CAPITALIZE(THE($pipe)) } doesn't fit over the other pipes!
