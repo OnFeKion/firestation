@@ -1,4 +1,2 @@
-﻿cmd-loadgamemap-desc = Loads the given game map at the given coordinates.
-cmd-loadgamemap-help = loadgamemap <mapid> <gamemap> [<x> <y> [<name>]]
-cmd-listgamemaps-desc = Lists the game maps that can be used by loadgamemap.
-cmd-listgamemaps-help = Usage: listgamemaps
+cmd-mappingclientsidesetup-desc = Sets up the lighting control and such settings client-side. Sent by 'mapping' to client.
+cmd-mappingclientsidesetup-help = Usage: mappingclientsidesetup
