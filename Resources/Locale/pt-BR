@@ -1,2 +1,2 @@
-ent-RandomFloraTree = random tree spawner
+ent-FolderSpawner = Random Folder Spawner
     .desc = { ent-MarkerBase.desc }
