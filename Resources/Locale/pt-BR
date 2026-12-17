@@ -1,3 +1,4 @@
-ent-LockerAssaultOpsPersonalFilled = { ent-LockerSyndicatePersonal }
-    .suffix = Assault Ops, Filled
-    .desc = { ent-LockerSyndicatePersonal.desc }
+# Sunrise-Edit - Chat
+
+hud-chatbox-select-channel-CollectiveMind = Collective Mind
+hud-chatbox-channel-CollectiveMind = Collective Mind
