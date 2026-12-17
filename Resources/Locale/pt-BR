@@ -1,79 +1,19 @@
-server-ban-string-infinity = Вечно
-server-ban-no-name = Не найдено. ({ $hwid })
-server-time-ban =
-    Временный бан на { $mins } { $mins ->
-        [one] минуту
-        [few] минуты
-       *[other] минут
-    }.
-server-perma-ban = Перманентный бан.
-server-role-ban =
-    Временный джоб-бан на { $mins } { $mins ->
-        [one] минуту
-        [few] минуты
-       *[other] минут
-    }.
-server-perma-role-ban = Перманентный джоб-бан.
-server-time-ban-string =
-    > **Нарушитель**
-    > **Логин:** ``{ $targetName }``
-    > **Дискорд:** { $targetLink }
-    
-    > **Администратор**
-    > **Логин:** ``{ $adminName }``
-    > **Дискорд:** { $adminLink }
-    
-    > **Выдан:** { $TimeNow }
-    > **Истечёт:** { $expiresString }
-    
-    > **Причина:** { $reason }
-    
-    > **Уровень тяжести:** { $severity }
-server-ban-footer = { $server } | Раунд: #{ $round }
-server-perma-ban-string =
-    > **Нарушитель**
-    > **Логин:** ``{ $targetName }``
-    > **Дискорд:** { $targetLink }
-    
-    > **Администратор**
-    > **Логин:** ``{ $adminName }``
-    > **Дискорд:** { $adminLink }
-    
-    > **Выдан:** { $TimeNow }
-    
-    > **Причина:** { $reason }
-    
-    > **Уровень тяжести:** { $severity }
-server-role-ban-string =
-    > **Нарушитель**
-    > **Логин:** ``{ $targetName }``
-    > **Дискорд:** { $targetLink }
-    
-    > **Администратор**
-    > **Логин:** ``{ $adminName }``
-    > **Дискорд:** { $adminLink }
-    
-    > **Выдан:** { $TimeNow }
-    > **Истечёт:** { $expiresString }
-    
-    > **Роли:** { $roles }
-    
-    > **Причина:** { $reason }
-    
-    > **Уровень тяжести:** { $severity }
-server-perma-role-ban-string =
-    > **Нарушитель**
-    > **Логин:** ``{ $targetName }``
-    > **Дискорд:** ``{ $targetLink }``
-    
-    > **Администратор**
-    > **Логин:** ``{ $adminName }``
-    > **Дискорд:** { $adminLink }
-    
-    > **Выдан:** { $TimeNow }
-    
-    > **Роли:** { $roles }
-    
-    > **Причина:** { $reason }
-    
-    > **Уровень тяжести:** { $severity }
+## Alcoholic
+
+barsign-prototype-name-alcoholic = They'll pour it and that's it
+barsign-prototype-description-alcoholic = Pour and that's it. These are hard times....
+
+## RNDmoment
+
+barsign-prototype-name-RNDmoment = RND moment
+barsign-prototype-description-RNDmoment = Will RND manage this time?
+
+## Aliensjaws
+
+barsign-prototype-name-aliensjaws = Alien's Jaws
+barsign-prototype-description-aliensjaws = Get both your jaws ready for some acidic drinks!
+
+## Drunken Cherry
+
+barsign-prototype-name-drunken-cherry = Drunken Cherry
+barsign-prototype-description-drunken-cherry = A signature space liqueur made from the sweetest cherries in the galaxy!
