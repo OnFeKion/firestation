@@ -1,6 +1,4 @@
-steal-target-groups-jetpack-ce = chief engineer's void jetpack
-steal-target-groups-weapon-energy-shot-gun = energy shotgun
-steal-target-groups-multiphase = X-01 multiphase energy gun
-steal-target-groups-plutonium = plutonium core
-steal-target-groups-advanced-defibrillator = advanced defibrillator
-steal-target-groups-hop-softsuit = head of personnel's EVA suit
+objective-condition-steal-nuclear-bomb = nuclear bomb
+objective-description-steal-supermatter-sliver = Используйте любой подходящий режущий инструмент. Лучше всего подойдёт скальпель. И постарайтесь не умереть от радиационного отравления.
+objective-description-steal-handheld-fax = You need to steal a portable fax machine from a corporate representative.
+objective-condition-steal-handheld-fax = Portable fax
