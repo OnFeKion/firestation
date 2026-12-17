@@ -1,4 +1,5 @@
-construction-examine-condition-entity-anchored = First, anchor it.
-construction-examine-condition-entity-unanchored = First, unanchor it.
-construction-step-condition-entity-anchored = It must be anchored.
-construction-step-condition-entity-unanchored = It must be unanchored.
+# Locked
+construction-examine-condition-unlock = First, [color=limegreen]unlock[/color] it.
+construction-examine-condition-lock = First, [color=red]lock[/color] it.
+construction-step-condition-unlock = It must be unlocked.
+construction-step-condition-lock = It must be locked.
