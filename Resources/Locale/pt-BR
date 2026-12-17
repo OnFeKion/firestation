@@ -1,6 +1,8 @@
-ent-Screen = screen
-    .desc = Displays text or time.
-ent-ArrivalsShuttleTimer = arrivals screen
-    .desc = { ent-Screen.desc }
-ent-ShuttleTimer = screen
-    .desc = { ent-Screen.desc }
+ent-StationMapBroken = station map
+    .desc = A virtual map of the surrounding station.
+    .suffix = Wall broken
+ent-StationMap = station map
+    .desc = A virtual map of the surrounding station.
+    .suffix = Wall
+ent-StationMapAssembly = station map assembly
+    .desc = A station map assembly.
