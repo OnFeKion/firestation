@@ -1,4 +1,8 @@
-lathe-popup-material-not-used = This material is not used in this machine.
-lathe-unlock-recipe-radio-broadcast = This lathe is now capable of producing the following recipes: { $items }
-lathe-unlock-recipe-radio-broadcast-overflow = This lathe is now capable of producing { $count } new recipes, including: { $items }
-lathe-unlock-recipe-radio-broadcast-item = [bold]{ $item }[/bold]
+lathe-recipe-Medkit-name = first aid kit (empty)
+lathe-recipe-MedkitBurn-name = burn treatment kit (empty)
+lathe-recipe-MedkitToxin-name = toxin treatment kit (empty)
+lathe-recipe-MedkitO2-name = oxygen deprivation treatment kit (empty)
+lathe-recipe-MedkitBrute-name = brute trauma treatment kit (empty)
+lathe-recipe-MedkitAdvanced-name = advanced first aid kit (empty)
+lathe-recipe-MedkitRadiation-name = radiation treatment kit (empty)
+lathe-recipe-MedkitCombat-name = combat medical kit (empty)
