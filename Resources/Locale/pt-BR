@@ -1,7 +1,7 @@
-ent-ReinforcedPlasmaWindow = reinforced plasma window
+ent-ReinforcedUraniumWindow = reinforced uranium window
     .desc = { ent-WindowRCDResistant.desc }
-ent-PlasmaReinforcedWindowDirectional = directional reinforced plasma window
+ent-UraniumReinforcedWindowDirectional = directional reinforced uranium window
     .desc = Don't smudge up the glass down there.
-ent-ReinforcedPlasmaWindowDiagonal = { ent-ReinforcedPlasmaWindow }
+ent-ReinforcedUraniumWindowDiagonal = { ent-ReinforcedUraniumWindow }
     .suffix = diagonal
-    .desc = { ent-ReinforcedPlasmaWindow.desc }
+    .desc = { ent-ReinforcedUraniumWindow.desc }
