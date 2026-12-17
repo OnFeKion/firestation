@@ -1,2 +1,2 @@
-ent-MaterialReclaimer = material reclaimer
-    .desc = Cannot reclaim immaterial things, like motivation.
+ent-BiomassReclaimer = biomass reclaimer
+    .desc = Reclaims biomass from corpses. Gruesome.
