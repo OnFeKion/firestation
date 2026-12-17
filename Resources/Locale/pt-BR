@@ -1,2 +1,2 @@
-ent-MaterialBagSunrise = material bag
-    .desc = A very roomy engineering bag designed for storing materials.
+ent-SunriseJuicyTomatoKillerSeeds = packet of juicy tomato killer seeds
+    .desc = { ent-SeedBase.desc }
