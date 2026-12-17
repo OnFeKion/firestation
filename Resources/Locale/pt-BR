@@ -1,2 +1,2 @@
-ent-CarpRift = carp rift
-    .desc = A rift akin to the ones space carp use to travel long distances.
+ent-FloorDrain = drain
+    .desc = Drains puddles around it. Useful for dumping mop buckets or keeping certain rooms clean.
