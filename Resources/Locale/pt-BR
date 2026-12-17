@@ -1,65 +1,53 @@
-medical-tutorial-name = Basic medicine
-medical-tutorial-tooltip = Learn how to examine a patient, recognize simple injuries, and provide first aid.
-medical-tut-welcome-bubble = Welcome! This tutorial teaches you how to examine a patient and provide first aid.
-medical-tut-welcome-chat = Welcome! You will learn how to check a patient's condition and choose simple treatments.
-medical-tut-welcome-tts = Hello! This tutorial teaches you how to examine a patient and provide first aid.
-medical-tut-find-patient-bubble = Find the patient and examine them with [tutkeybind="ExamineEntity"].
-medical-tut-find-patient-chat = Start by examining the patient. First confirm who needs help, then check their condition.
-medical-tut-find-patient-tts = Find the training patient and examine them. First we need to understand what happened.
-medical-tut-take-analyzer-bubble = Pick up the highlighted health analyzer with [tutkeybind="UIClick"].
-medical-tut-take-analyzer-chat = A health analyzer shows injuries, bleeding, and other important information. It is the first tool to take before treating someone.
-medical-tut-take-analyzer-tts = Pick up the highlighted health analyzer. It will help you choose the right treatment.
-medical-tut-scan-patient-bubble = Use the analyzer on the patient with [tutkeybind="UIClick"]. Wait for the scan to finish.
-medical-tut-scan-patient-chat = Hold the analyzer and click the patient. The scan takes a moment, so do not walk away or put the device away. If you move far from the patient after scanning, return and scan them again: the analyzer does not update its data by itself.
-medical-tut-scan-patient-tts = Scan the patient and wait for it to finish. If you move far away, return and scan the patient again.
-medical-tut-explain-analyzer-patient-bubble = Start with the top part of the analyzer. It shows the patient's name, species, scan mode, and general condition.
-medical-tut-explain-analyzer-patient-chat = Use this section to check who you are examining. The name and species help you identify the patient, while the status shows whether they are alive, critical, or dead. The result does not update by itself: if you move far from the patient, scan them again.
-medical-tut-explain-analyzer-patient-tts = First look at the top section of the analyzer. It shows the patient's name, species, scan mode, and condition. If you move far away, return and scan the patient again.
-medical-tut-explain-analyzer-vitals-bubble = The next section contains the body's basic indicators.
-medical-tut-explain-analyzer-vitals-chat = Temperature shows overheating or hypothermia. Blood level helps you notice blood loss. Hunger and thirst show the body's general condition, but do not replace damage diagnostics.
-medical-tut-explain-analyzer-vitals-tts = This section shows temperature, blood level, hunger, and thirst. These values help you assess the patient's general condition.
-medical-tut-explain-analyzer-alerts-bubble = Pay attention to the warning section.
-medical-tut-explain-analyzer-alerts-chat = A bleeding warning means that the patient is losing blood. Stop it as soon as possible. Other dangerous warnings may mean that the patient cannot be revived.
-medical-tut-explain-analyzer-alerts-tts = Look for bleeding and other dangerous conditions in the warning section. Stop bleeding as soon as possible.
-medical-tut-explain-analyzer-damage-bubble = Find the line with the total damage.
-medical-tut-explain-analyzer-damage-chat = This is the sum of all damage on the patient. It helps you judge the severity of the condition, but does not tell you which treatment to use by itself.
-medical-tut-explain-analyzer-damage-tts = Total damage shows how severe the patient's condition is. Check the details below to choose a treatment.
-medical-tut-explain-analyzer-groups-bubble = The bottom section shows damage groups and damage types.
-medical-tut-explain-analyzer-groups-chat = Damage is divided into physical injuries, burns, toxins, and suffocation. First identify the group, then check the specific damage type and amount. This helps you choose the right treatment.
-medical-tut-explain-analyzer-groups-tts = The bottom section divides damage into groups and specific types. Use this information to choose the right treatment.
-medical-tut-take-gauze-bubble = Pick up the highlighted gauze with [tutkeybind="UIClick"]. Switch to your free hand if needed.
-medical-tut-take-gauze-chat = Pick up the gauze with your free hand. You can keep the analyzer in your other hand.
-medical-tut-take-gauze-tts = Pick up the highlighted gauze. Switch to your free hand if needed.
-medical-tut-apply-gauze-bubble = Apply the gauze to the patient with [tutkeybind="UIClick"]. Wait for the procedure to finish.
-medical-tut-apply-gauze-chat = Hold the gauze and use it on the patient. It stops bleeding and helps with cuts.
-medical-tut-apply-gauze-tts = Apply the gauze to the patient and wait for the procedure to finish.
-medical-tut-take-brutepack-bubble = Now pick up the highlighted trauma pack with [tutkeybind="UIClick"].
-medical-tut-take-brutepack-chat = Pick up the trauma pack with your free hand. You can keep the analyzer in your other hand.
-medical-tut-take-brutepack-tts = Now pick up the highlighted trauma pack.
-medical-tut-apply-brutepack-bubble = Apply the trauma pack to the patient with [tutkeybind="UIClick"]. Wait for the procedure to finish.
-medical-tut-apply-brutepack-chat = Use the trauma pack on the patient. It treats injuries from impacts.
-medical-tut-apply-brutepack-tts = Apply the trauma pack to the patient and wait for the procedure to finish.
-medical-tut-take-ointment-bubble = Pick up the highlighted ointment with [tutkeybind="UIClick"].
-medical-tut-take-ointment-chat = Ointment treats burns on the outside of the body. It does not replace treatment for bruises or bleeding.
-medical-tut-take-ointment-tts = Pick up the highlighted ointment. It is used to treat burns.
-medical-tut-apply-ointment-bubble = Apply the ointment to the patient with [tutkeybind="UIClick"] and wait for it to finish.
-medical-tut-apply-ointment-chat = Use the ointment on the patient like the previous treatment. Treatment takes time, so do not move or put the ointment away.
-medical-tut-apply-ointment-tts = Apply the ointment to the patient and wait for it to finish.
-medical-tut-self-care-intro-bubble = Now let us see how to provide first aid to yourself.
-medical-tut-self-care-intro-chat = If you are injured, watch the health alerts. They show what is happening to your character and what treatment may be needed.
-medical-tut-self-care-intro-tts = Now let us see how to provide first aid to yourself. Watch the health alerts: they show what is happening to your character.
-medical-tut-take-self-ointment-bubble = Now try helping yourself. Pick up the second highlighted ointment with [tutkeybind="UIClick"].
-medical-tut-take-self-ointment-chat = Sometimes you are the one who needs help. You received a small training burn. Pick up the second ointment and use it on yourself.
-medical-tut-take-self-ointment-tts = Sometimes you are the one who needs help. Pick up the second highlighted ointment.
-medical-tut-apply-self-ointment-bubble = Use the ointment on yourself with [tutkeybind="UIClick"] and wait for it to finish.
-medical-tut-apply-self-ointment-chat = Healing yourself works the same way as healing someone else. Use the ointment on yourself and stay still until it finishes.
-medical-tut-apply-self-ointment-tts = Use the ointment on yourself and wait for it to finish. Do not move during the procedure.
-medical-tut-finish-bubble = First aid is complete.
-medical-tut-finish-chat = Simple injuries can be treated by anyone. Complex chemicals, surgery, severe trauma, and unknown symptoms belong to a doctor. Do not experiment on a patient if you do not know what you are doing.
-medical-tut-finish-tts = You can now provide simple first aid. Complex chemicals and surgery require a doctor. Do not experiment without training.
-medical-tut-softlock-keep-gauze = Do not drop the gauze: use it on the patient first.
-medical-tut-softlock-keep-brutepack = Do not put away the trauma pack: use it on the patient first.
-medical-tut-softlock-keep-ointment = Do not put away the ointment: use it on the patient first.
-medical-tut-softlock-keep-self-ointment = Do not put away the ointment: use it on yourself first.
-medical-tut-softlock-open-analyzer = Pick up the health analyzer first. Its interface will be needed in the next step.
-ent-SunriseMedicalTutorialSelfOintment = { ent-Ointment }
+survival-tutorial-name = Survival and environmental hazards
+survival-tutorial-tooltip = Learn how to read atmospheric alerts and use emergency equipment.
+survival-tut-welcome-bubble = Welcome! This tutorial covers missing air, low pressure, and emergency equipment.
+survival-tut-welcome-chat = Welcome! You will learn how to recognize dangerous atmospheric conditions, use emergency equipment, and restore a safe air supply and pressure.
+survival-tut-welcome-tts = Welcome! You will learn how to recognize dangerous atmospheric conditions, use emergency equipment, and restore a safe air supply and pressure.
+survival-tut-open-emergency-equipment-bubble = Open the emergency locker with [tutkeybind="UIClick"].
+survival-tut-open-emergency-equipment-chat = Emergency lockers are commonly placed in station corridors. This one contains everything needed for the training scenario.
+survival-tut-open-emergency-equipment-tts = Emergency lockers are commonly placed in station corridors. This one contains everything needed for the training scenario.
+survival-tut-alerts-intro-bubble = Watch the highlighted alerts in the top-right corner.
+survival-tut-alerts-intro-chat = Alerts tell you about urgent problems with your body and environment. When an unfamiliar alert appears, examine its icon and act before the situation becomes critical.
+survival-tut-alerts-intro-tts = Alerts tell you about urgent problems with your body and environment. When an unfamiliar alert appears, examine its icon and act before the situation becomes critical.
+survival-tut-oxygen-warning-bubble = The training simulation has triggered an oxygen warning. Find a breathable-air setup.
+survival-tut-oxygen-warning-chat = The highlighted oxygen alert means that the air around you is not safe to breathe. The tutorial simulates the warning without injuring you; respond as you would during a real emergency.
+survival-tut-oxygen-warning-tts = The highlighted oxygen alert means that the air around you is not safe to breathe. The tutorial simulates the warning without injuring you. Respond as you would during a real emergency.
+survival-tut-take-mask-bubble = Take the breath mask with [tutkeybind="UIClick"]. If you cannot see it, right-click the locker area with [tutkeybind="UIRightClick"] to open a scrollable item list.
+survival-tut-take-mask-chat = A breath mask is the connection between you and an air supply. It must be worn in the mask slot before internals can work.
+survival-tut-take-mask-tts = A breath mask is the connection between you and an air supply. It must be worn in the mask slot before internals can work.
+survival-tut-take-oxygen-tank-bubble = Take the filled oxygen tank with [tutkeybind="UIClick"].
+survival-tut-take-oxygen-tank-chat = The tank supplies the gas for your internals. Keep it in an available inventory slot or in your hand while connecting it.
+survival-tut-take-oxygen-tank-tts = The tank supplies the gas for your internals. Keep it in an available inventory slot or in your hand while connecting it.
+survival-tut-open-inventory-bubble = Open your inventory with [tutkeybind="OpenInventoryMenu"].
+survival-tut-open-inventory-chat = The breath mask must be placed in its clothing slot before it can protect you.
+survival-tut-open-inventory-tts = The breath mask must be placed in its clothing slot before it can protect you.
+survival-tut-equip-mask-bubble = Put the breath mask into the highlighted mask slot.
+survival-tut-equip-mask-chat = Put the mask in the highlighted slot. Clothing slots matter: merely carrying a mask does not protect you.
+survival-tut-equip-mask-tts = Put the mask in the highlighted slot. Clothing slots matter. Merely carrying a mask does not protect you.
+survival-tut-enable-internals-bubble = Click Toggle Internals in the highlighted action bar with [tutkeybind="UIClick"].
+survival-tut-enable-internals-chat = The oxygen tank grants the Toggle Internals action. It connects the worn mask to the tank; use it again later to disconnect safely.
+survival-tut-enable-internals-tts = The oxygen tank grants the Toggle Internals action. It connects the worn mask to the tank.
+survival-tut-oxygen-restored-bubble = Internals are working: the oxygen warning is gone.
+survival-tut-oxygen-restored-chat = You are now breathing from the tank. In a real emergency, use this time to move to a safe area rather than staying in the hazard.
+survival-tut-oxygen-restored-tts = You are now breathing from the tank. In a real emergency, use this time to move to a safe area rather than staying in the hazard.
+survival-tut-pressure-warning-bubble = The training simulation has triggered a low-pressure warning. A mask alone is not enough.
+survival-tut-pressure-warning-chat = Low pressure can injure an exposed body even when you have breathable gas. An emergency EVA suit with its built-in helmet protects you from vacuum.
+survival-tut-pressure-warning-tts = Low pressure can injure an exposed body even when you have breathable gas. An emergency EVA suit with its built-in helmet protects you from vacuum.
+survival-tut-take-eva-bubble = Take the emergency EVA suit with [tutkeybind="UIClick"].
+survival-tut-take-eva-chat = This suit protects your body from vacuum and contains a built-in helmet. Take it from the same emergency locker.
+survival-tut-take-eva-tts = This suit protects your body from vacuum and contains a built-in helmet. Take it from the same emergency locker.
+survival-tut-equip-eva-bubble = Put the emergency EVA suit into the highlighted outer-clothing slot.
+survival-tut-equip-eva-chat = Pressure protection comes from worn equipment, not from an item in your hand or backpack. Its built-in helmet is activated separately.
+survival-tut-equip-eva-tts = Pressure protection comes from worn equipment, not from an item in your hand or backpack. Its built-in helmet is activated separately.
+survival-tut-enable-eva-helmet-bubble = Click the suit action in the highlighted action bar to deploy its built-in helmet with [tutkeybind="UIClick"].
+survival-tut-enable-eva-helmet-chat = The emergency EVA suit includes its helmet. With the suit worn, click its action in the action bar to deploy the helmet. Low pressure is dangerous even when you can still breathe.
+survival-tut-enable-eva-helmet-tts = The emergency EVA suit includes its helmet. With the suit worn, click its action in the action bar to deploy the helmet. Low pressure is dangerous even when you can still breathe.
+survival-tut-pressure-restored-bubble = Your emergency EVA protection is complete.
+survival-tut-pressure-restored-chat = You can now cross a depressurized area more safely. Keep your internals connected as well: pressure protection does not create breathable air.
+survival-tut-pressure-restored-tts = You can now cross a depressurized area more safely. Keep your internals connected as well. Pressure protection does not create breathable air.
+survival-tut-finish-bubble = You have learned the basic response to atmospheric danger.
+survival-tut-finish-chat = First get out of immediate danger or protect yourself. Only then repair the breach or help others. Remember where emergency lockers are located.
+survival-tut-finish-tts = First get out of immediate danger or protect yourself. Only then repair the breach or help others. Remember where emergency lockers are located.
+ent-TutorialClosetEmergencyFilledOxygen = { ent-ClosetEmergency }
+    .suffix = Filled, Guaranteed Oxygen
+    .desc = { ent-ClosetEmergency.desc }
