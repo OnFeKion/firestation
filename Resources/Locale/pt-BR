@@ -1,3 +1,4 @@
-pressurized-solution-spray-holder-self = { CAPITALIZE(THE($drink)) } sprays on you!
-pressurized-solution-spray-holder-others = { CAPITALIZE(THE($drink)) } sprays on { THE($victim) }!
-pressurized-solution-spray-ground = The contents of { THE($drink) } spray out!
+﻿sealable-component-on-examine-is-sealed = The seal is intact.
+sealable-component-on-examine-is-unsealed = The seal is broken.
+sealable-component-on-examine-is-unsealed-no-cork = The seal is broken, and the cork is gone.
+sealable-component-on-examine-is-unsealed-crown-cap = The seal is broken, and the crown cap is bent.
