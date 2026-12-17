@@ -1,4 +1,6 @@
-﻿cmd-deadmin-desc = Temporarily de-admins you so you can experience the round as a normal player.
-cmd-deadmin-help =
-    Usage: deadmin
-    Use readmin to re-admin after using this.
+cmd-showmarkers-desc = Toggles visibility of markers such as spawn points.
+cmd-showmarkers-help = Usage: { $command }
+cmd-showsubfloor-desc = Makes entities below the floor always visible.
+cmd-showsubfloor-help = Usage: { $command }
+cmd-notify-desc = Send a notify client side.
+cmd-notify-help = Usage: { $command } <message>
