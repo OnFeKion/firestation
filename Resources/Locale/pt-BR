@@ -1,2 +1,2 @@
-ent-ClothingBeltQuiver = quiver
-    .desc = Can hold up to 15 arrows, and fits snug around your waist.
+ent-ClothingBeltStorageWaistbag = leather waist bag
+    .desc = A leather waist bag meant for carrying small items.
