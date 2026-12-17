@@ -1,2 +1,3 @@
-ent-IcarusBeam = icarus
-    .desc = A beam of light from the sun.
+ent-ClothingBackpackAssaultOpsFill = { ent-ClothingBackpackChameleon }
+    .suffix = Fill
+    .desc = { ent-ClothingBackpackChameleon.desc }
