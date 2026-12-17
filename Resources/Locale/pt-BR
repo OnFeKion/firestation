@@ -1,2 +1,5 @@
-ent-SunriseDiseaseSwab = medical swab
-    .desc = A sterile cotton swab in a paper wrapper.
+ent-HandheldBSOCrewMonitor = commandFriend™ X-02
+    .desc = Does not monitor the competence levels of command members.
+ent-HandheldBSOCrewMonitorEmpty = { ent-HandheldBSOCrewMonitor }
+    .suffix = Empty
+    .desc = { ent-HandheldBSOCrewMonitor.desc }
