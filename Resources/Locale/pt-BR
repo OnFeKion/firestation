@@ -1,3 +1,2 @@
-infant-name-prefix = baby { $baseName }
-reproductive-birth-popup = { CAPITALIZE(THE($parent)) } gave birth!
-reproductive-laid-egg-popup = { CAPITALIZE(THE($parent)) } lays an egg!
+cream-pied-component-on-hit-by-message = You have been creamed by { INDEFINITE($thrown) } { $thrown }!
+cream-pied-component-on-hit-by-message-others = { CAPITALIZE(THE($owner)) } has been creamed by { INDEFINITE($thrown) } { $thrown }!
