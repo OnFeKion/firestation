@@ -1,2 +1,2 @@
-ent-PlantBagOfHolding = plant bag of holding
-    .desc = A robust bag of holding for botanists and gardeners to carry large amounts of plants. Magnetises any nearby plants when attached to a belt.
+﻿ent-ProtoAdvMop = prototype advanced mop
+    .desc = Miniature telescopic prototype of the advanced mop. The reservoir is only a third of the original and the self-refill trickles in slowly.
