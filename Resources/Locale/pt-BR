@@ -1,2 +1,2 @@
-ent-CartridgeAntiMateriel = cartridge (15mm anti-materiel)
-    .desc = { ent-BaseCartridge.desc }
+ent-BaseCartridge = { ent-BaseItem }
+    .desc = { ent-BaseItem.desc }
