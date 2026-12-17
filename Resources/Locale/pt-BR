@@ -1,5 +1,7 @@
-ent-MiningWindow = mining window
+ent-PlasmaWindow = plasma window
     .desc = { ent-WindowRCDResistant.desc }
-ent-MiningWindowDiagonal = { ent-ShuttleWindow }
+ent-PlasmaWindowDirectional = directional plasma window
+    .desc = Don't smudge up the glass down there.
+ent-PlasmaWindowDiagonal = { ent-PlasmaWindow }
     .suffix = diagonal
-    .desc = { ent-ShuttleWindow.desc }
+    .desc = { ent-PlasmaWindow.desc }
