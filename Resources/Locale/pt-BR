@@ -1,155 +1,28 @@
-book-cnc-sheet =
-    C&C 5e Character Sheet
-    --------------------------------------------------------------------------------------
-    SECTION 1:  THE BASICS
-    --------------------------------------------------------------------------------------
-    Character Name  :
-    Race / Class    :
-    Level / Exp Pts :
-    Background      :
+book-text-escalation =
+    When it comes to getting robusted, it's all about strategy. Do it right and you'll be the envy of the station. Do it wrong and the gods themselves may turn against you. Personally, I always aim for the former...
     
-    --------------------------------------------------------------------------------------
-    SECTION 2: ABILITIES
-    --------------------------------------------------------------------------------------
-    Strength     =     10   (+0) 10 Base
-    Dexterity    =     10   (+0) 10 Base
-    Constitution =     10   (+0) 10 Base
-    Intelligence =     10   (+0) 10 Base
-    Wisdom       =     10   (+0) 10 Base
-    Charisma     =     10   (+0) 10 Base
+    First things first: let the insults fly! This is your chance to really let your opponent know what you think of their ridiculously large shoes and that annoying bike horn.
     
-    Proficiency Bonus =
-    Perception (passive wisdom) =
+    No conflict is complete without a little bit of physicality. Give your opponent a good shove or two, and if you're lucky, they'll stumble and fall, providing even more opportunities for insults.
     
-    Racial (Race)
+    But beware, because by now your opponent is probably trying to kill you. So, try to calm things down a bit. It'll make you look good during the inevitable homicide investigation.
     
-    Class (Class)
+    If deescalation doesn't work, it's time to grab a weapon. But be smart about it - choose something that looks like it couldn't possibly be deadly, like this book.
     
+    And if you're both still standing, it's time to pull out the big guns. Find the sharpest thing you can and end things, because everyone's getting kind of tired of this by now.
     
-    --------------------------------------------------------------------------------------
-    SECTION 3:  SAVING THROWS
-    --------------------------------------------------------------------------------------
+    Now parade your vanquished opponent through the halls to the medbay so that everyone knows just how robust you really are.
     
-    ( )Strength     =      +0
-    ( )Dexterity    =      +0
-    ( )Constitution =      +0
-    ( )Intelligence =      +0
-    ( )Wisdom       =      +0
-    ( )Charisma     =      +0
+    Remember, it's all about conserving energy. Let your opponent do some of the escalation for you - it's a win-win!
+book-text-escalation-security =
+    Get it right and you'll have the whole station calling you shitsec. Get it wrong and you'll face harmbatoning from the gods. Personally, I always aim for the former...
     
+    They say the pen is mightier than the sword, but you don't have a sword, you have a stun baton, and as soon as you start writing, any suspect is going to leave.
     
-    --------------------------------------------------------------------------------------
-    SECTION 4:  SKILLS
-    --------------------------------------------------------------------------------------
+    So, try starting your confrontations with words. It probably won't get you called shitsec, but it's also not likely to be very effective against someone with lethal intent.
     
-    ( )  Acrobatics (Dex)      +0       ( )  Medicine (Wis)        +0
-    ( )  Animal Handling (Wis) +0       ( )  Nature (Int)          +0
-    ( )  Arcana (Int)          +0       ( )  Perception (Wis)      +0
-    ( )  Athletics  (Str)      +0       ( )  Performance (Cha)     +0
-    ( )  Deception (Cha)       +0       ( )  Persuasion (Cha)      +0
-    ( )  History (Int)         +0       ( )  Religion (Int)        +0
-    ( )  Insight (Wis)         +0       ( )  Sleight of Hand (Dex) +0
-    ( )  Intimidation (Cha)    +0       ( )  Stealth (Dex)         +0
-    ( )  Investigation (Int)   +0       ( )  Survival (Wis)        +0
+    Your next move should be to use non-lethal or less lethal devices, like stun batons, disablers, flashes, and flashbangs. Just make sure you get some training on these before trying to use them - offering them to a suspect in exchange for their cooperation is not an effective use of these tools.
     
+    If you're lucky enough to run into a suspect who is a lethal threat, it's time to bust out all the goodies you've been hoarding from the armory.
     
-    --------------------------------------------------------------------------------------
-    SECTION 5:  COMBAT & HEALTH
-    --------------------------------------------------------------------------------------
-    
-    
-    Armor Class          :
-    Initiative (passive) :
-    Speed                :
-    
-    Hit Dice             :
-    Max Hit Points       :
-    Current Hit Points   :
-    Temporary Hit Points :
-    
-    ATTACKS
-    Weapon type(Melee or Ranged)   /   Bonus   /   Damage (Type)
-    
-    --------------------------------------------------------------------------------------
-    SECTION 6:  BACKGROUND
-    --------------------------------------------------------------------------------------
-    
-    Age / Gender         :
-    Height / Weight      :
-    Eyes / Skin / Hair   :
-    Description          :
-    
-    Background           :
-    Skill Proficiencies  :
-    Tool Proficiencies   :
-    Languages            :
-    
-    Features             :
-    Con of Choice        :
-    Traits               :
-    Ideal                :
-    Bonds                :
-    Flaws                :
-    
-    --------------------------------------------------------------------------------------
-    SECTION 7: EXTRAS
-    --------------------------------------------------------------------------------------
-    Equipment List
-    Description                 Cost       Weight
-    
-    
-    lbs
-    
-    Wealth
-    PP         :
-    EP         :
-    GP         :
-    SP         :
-    CP         :
-    
-    Gems         :
-    Jewelry      :
-    Other        :
-    Magic Items  :
-    
-    
-    --------------------------------------------------------------------------------------
-    SECTION 8: SPELLCASTING
-    --------------------------------------------------------------------------------------
-    
-    Spell Level:
-    Spell Save DC:
-    Spell Attack Mod:
-    Spell Slots:
-      1: (MAX) (USED)
-      2: (MAX) (USED)
-      3: (MAX) (USED)
-      4: (MAX) (USED)
-      5: (MAX) (USED)
-      6: (MAX) (USED)
-      7: (MAX) (USED)
-      8: (MAX) (USED)
-      9: (MAX) (USED)
-    
-    Cantrips
-    Name  Casting Time  Range  Duration  Components
-    
-    1: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    2: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    3: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    4: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    5: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    6: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    7: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    8: Name  Casting Time  Range  Duration  Components  Ritual?
-    
-    9: Name  Casting Time  Range  Duration  Components  Ritual?
-    --------------------------------------------------------------------------------------
-    Carps and Crypts 5e
+    For an extra intimidation factor, take your robusted suspects to the medbay to be healed instead of the brig. That way, the whole crew can see just how robust you are.
