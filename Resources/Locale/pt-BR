@@ -1,7 +1,5 @@
-ent-ClockworkWindow = clockwork window
-    .desc = Don't smudge up the brass down there.
-ent-WindowClockworkDirectional = directional clockwork window
-    .desc = Don't smudge up the brass down there.
-ent-ClockworkWindowDiagonal = { ent-ClockworkWindow }
+ent-MiningWindow = mining window
+    .desc = { ent-WindowRCDResistant.desc }
+ent-MiningWindowDiagonal = { ent-ShuttleWindow }
     .suffix = diagonal
-    .desc = { ent-ClockworkWindow.desc }
+    .desc = { ent-ShuttleWindow.desc }
