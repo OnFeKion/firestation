@@ -1,3 +1,14 @@
-ent-ScpChandelier = golden chandelier
-    .desc = Antique gilded chandelier.
-    .suffix = Decorative
+ent-BaseChaosStorageCrate = equipment crate
+    .desc = A heavy wooden box. Contains equipment for CI operatives.
+ent-ChaosStorageCrateMachineGunMG42 = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
+ent-ChaosStorageCrateMachineGunAK103 = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
+ent-ChaosStorageCrateWeaponShotgunCycler = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
+ent-ChaosStorageCrateWeaponShotgunTrenchgun4034Sawn = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
+ent-ChaosStorageCrateSunriseWeaponSubMachineGunUzi = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
+ent-ChaosStorageCrateMachineGunVHS = { ent-BaseChaosStorageCrate }
+    .desc = { ent-BaseChaosStorageCrate.desc }
