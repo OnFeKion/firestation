@@ -1,6 +1,6 @@
-ent-Airlock = airlock
-    .desc = It opens, it closes, and maybe crushes you.
-ent-AirlockRCDResistant = { ent-Airlock }
+ent-PinionAirlock = { ent-Airlock }
+    .suffix = Pinion, Clockwork
     .desc = { ent-Airlock.desc }
-ent-AirlockGlass = glass airlock
-    .desc = { ent-Airlock.desc }
+ent-PinionAirlockGlass = { ent-AirlockGlass }
+    .suffix = Pinion, Clockwork
+    .desc = { ent-AirlockGlass.desc }
