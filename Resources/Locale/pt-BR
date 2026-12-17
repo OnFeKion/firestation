@@ -1,5 +1,5 @@
-ent-HandheldBSOCrewMonitor = commandFriend™ X-02
-    .desc = Does not monitor the competence levels of command members.
-ent-HandheldBSOCrewMonitorEmpty = { ent-HandheldBSOCrewMonitor }
+ent-HandheldEmergencyCrewMonitor = pulseGuard™ XR
+    .desc = A hand-held crew monitor displaying the status of suit sensors of injured crew.
+ent-HandheldEmergencyCrewMonitorEmpty = { ent-HandheldEmergencyCrewMonitor }
     .suffix = Empty
-    .desc = { ent-HandheldBSOCrewMonitor.desc }
+    .desc = { ent-HandheldEmergencyCrewMonitor.desc }
