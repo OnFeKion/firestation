@@ -1,7 +1,10 @@
-ent-FlashlightLantern = flashlight
-    .desc = It lights the way to freedom.
-ent-FlashlightSeclite = seclite
-    .desc = A robust flashlight used by security.
-ent-EmptyFlashlightLantern = { ent-FlashlightLantern }
-    .suffix = Empty
-    .desc = { ent-FlashlightLantern.desc }
+ent-FultonBeacon = fulton beacon
+    .desc = Beacon to receive fulton extractions.
+ent-Fulton = fulton
+    .desc = Used to extract containers, items, or forcibly recruit people into your base of operations.
+    .suffix = Full
+ent-Fulton1 = fulton
+    .suffix = One
+    .desc = { ent-Fulton.desc }
+ent-FultonEffect = fulton effect
+    .desc = { "" }
