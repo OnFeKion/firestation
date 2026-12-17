@@ -1,18 +1,9 @@
-cargoproduct-category-name-armory = Armory
-cargoproduct-category-name-atmospherics = Atmospherics
-cargoproduct-category-name-cargo = Cargo
-cargoproduct-category-name-circuitboards = Circuitboards
-cargoproduct-category-name-emergency = Emergency
-cargoproduct-category-name-engineering = Engineering
-cargoproduct-category-name-food = Food
-cargoproduct-category-name-fun = Fun
-cargoproduct-category-name-hydroponics = Hydroponics
-cargoproduct-category-name-instruments = Instruments
-cargoproduct-category-name-janitorial = Janitorial
-cargoproduct-category-name-livestock = Livestock
-cargoproduct-category-name-materials = Materials
-cargoproduct-category-name-medical = Medical
-cargoproduct-category-name-science = Science
-cargoproduct-category-name-security = Security
-cargoproduct-category-name-service = Service
-cargoproduct-category-name-space = Space
+# Emergency
+cargoproduct-description-emergencyinflatablewall = Three stacks of inflatable walls for when the stations metal walls don't want to hold atmosphere anymore.
+# Materials
+cargoproduct-name-material-gold = gold ingots
+cargoproduct-description-material-gold = 30 ingots of gold.
+cargoproduct-name-material-plasteel = plasteel sheets
+cargoproduct-description-material-plasteel = 30 sheets of plasteel.
+cargoproduct-name-material-silver = silver ingots
+cargoproduct-description-material-silver = 30 ingots of silver.
