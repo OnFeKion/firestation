@@ -1,6 +1,6 @@
-ent-BoozeDispenserEmpty = { ent-BoozeDispenser }
+ent-ChemDispenserEmpty = chemical dispenser
     .suffix = Empty
-    .desc = { ent-BoozeDispenser.desc }
-ent-BoozeDispenser = booze dispenser
-    .desc = A booze dispenser with a single slot for a container to be filled.
+    .desc = { ent-ChemDispenser.desc }
+ent-ChemDispenser = chemical dispenser
+    .desc = An industrial grade chemical dispenser.
     .suffix = Filled
