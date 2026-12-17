@@ -1,81 +1,66 @@
-stack-carpet-deco-tile = deco carpet tile
-stack-dark-bitile-tile = dark bi tile
-stack-steel-bitile-tile = steel bi tile
-stack-white-bitile-tile = white bi tile
-stack-hierophant-tile = hierophant carpet tile
-stack-sepia-tile = sepia tile
-stack-terracotta-tile = terracotta tile
-stack-terracotta-diagonal-tile = diagonal terracotta tile
-stack-terracotta-small-tile = small terracotta tile
-stack-labeller-refill-paper = labeller refill paper
-stack-dark-wood-floor = dark wood floor
-stack-dark-wood-pattern-floor = dark wood pattern floor
-stack-dark-large-wood-floor = large dark wood floor
-black-wood-floor = black wooden floor
-dark-wood-floor = dark wooden floor
-light-wood-floor = light wooden floor
-red-wood-floor = red wooden floor
-large-black-wood-floor = large black wooden floor
-large-dark-wood-floor = large dark wooden floor
-large-light-wood-floor = large light wooden floor
-large-red-wood-floor = large red wooden floor
-parquet-wood-floor = wooden parquet
-parquet-black-wood-floor = black wooden parquet
-parquet-dark-wood-floor = dark wooden parquet
-parquet-light-wood-floor = light wooden parquet
-parquet-red-wood-floor = red wooden parquet
-chess-wood-floor = wooden chess floor
-chess-black-wood-floor = black wooden chess floor
-chess-dark-wood-floor = dark wooden chess floor
-chess-light-wood-floor = light wooden chess floor
-chess-red-wood-floor = red wooden chess floor
-stack-metal-dark-floor = dark metal floor
-stack-metal-brown-floor = brown metal floor
-stack-metal-blue-floor = blue metal floor
-stack-metal-purple-floor = purple metal floor
-stack-metal-red-floor = red metal floor
-stack-metal-green-floor = green metal floor
-stack-astro-dirt-floor = astro-dirt floor
-stack-3x3black-floor = 3x3 black floor
-stack-3x3brown-floor = 3x3 brown floor
-stack-3x3steel-floor = 3x3 steel floor
-stack-3x3white-floor = 3x3 white floor
-stack-old-concrete-bricks-floor = old concrete brick floor
-stack-old-concrete-tile-floor = old concrete tile floor
-stack-ornate-floor = ornate floor
-stack-rough-metal-floor = rough metal floor
-stack-rusty-metal-floor = rusty metal floor
-stack-steel-grate-floor = steel grate floor
-stack-tech-greeb-floor = tech maints greeb floor
-stack-bluespacecrystal =
-    { $amount ->
-        [1] bluespace
-       *[other] bluespaces
-    }
-stack-adamantine =
-    { $amount ->
-        [1] adamantine bar
-       *[other] adamantine bars
-    }
-stack-bluespace-tile = bluespace tile
-stack-sepia-xenobiology-tile = sepia tile
-stack-empty-oilpack =
-    { $amount ->
-        [1] emptyoilpack
-       *[other] emptyoilpacks
-    }
-stack-wizcoin =
-    { $amount ->
-        [1] wizcoin
-       *[other] wizcoins
-    }
-stack-abyssium-ore =
-    { $amount ->
-        [1] abyssium ore
-       *[other] abyssium ores
-    }
-stack-abyssium-bar =
-    { $amount ->
-        [1] abyssium bar
-       *[other] abyssium bars
-    }
+tiles-carpet-deco-floor = deco carpet
+tiles-dark-bitile-floor = dark bi tile
+tiles-steel-bitile-floor = steel bi tile
+tiles-white-bitile-floor = white bi tile
+tiles-hierophant-floor = hierophant carpet
+tiles-sepia-floor = sepia tile
+tiles-terracotta-floor = terracotta tile
+tiles-terracotta-diagonal-floor = diagonal terracotta tile
+tiles-terracotta-small-floor = small terracotta tile
+tiles-abyss-floor = abyss floor
+tiles-darkstone = dark stone floor
+tiles-dark-wood = dark wood floor
+tiles-dark-wood2 = dark wood pattern floor
+tiles-dark-wood3 = dark wood broken floor
+tiles-dark-wood-large = large dark wood floor
+tiles-wood-parquet = wooden parquet
+tiles-wood-chess = wooden chess floor
+tiles-wood-black = black wooden floor
+tiles-wood-large-black = large black wooden floor
+tiles-wood-parquet-black = black wooden parquet
+tiles-wood-chess-black = black wooden chess floor
+tiles-wood-dark = dark wooden floor
+tiles-wood-large-dark = large dark wooden floor
+tiles-wood-parquet-dark = dark wooden parquet
+tiles-wood-chess-dark = dark wooden chess floor
+tiles-wood-light = light wooden floor
+tiles-wood-large-light = large light wooden floor
+tiles-wood-parquet-light = light wooden parquet
+tiles-wood-chess-light = light wooden chess floor
+tiles-wood-red = red wooden floor
+tiles-wood-large-red = large red wooden floor
+tiles-wood-parquet-red = red wooden parquet
+tiles-wood-chess-red = red wooden chess floor
+tiles-metal-dark-floor = dark metal floor
+tiles-metal-brown-floor = brown metal floor
+tiles-metal-blue-floor = blue metal floor
+tiles-metal-purple-floor = purple metal floor
+tiles-metal-red-floor = red metal floor
+tiles-metal-green-floor = green metal floor
+tiles-astro-asteroid-tile = astro-asteroid tile
+tiles-astro-dirt-floor = astro-dirt floor
+tiles-3x3-black-floor = 3x3 black tile floor
+tiles-3x3-brown-floor = 3x3 brown tile floor
+tiles-3x3-steel-floor = 3x3 steel tile floor
+tiles-3x3-white-floor = 3x3 white tile floor
+tiles-old-concrete-bricks-floor = old concrete brick floor
+tiles-old-concrete-tile-floor = old concrete tile floor
+tiles-ornate-floor = ornate floor
+tiles-rough-metal-floor = rough metal floor
+tiles-rusty-metal-floor = rusty metal floor
+tiles-steel-grate-floor = steel grate floor
+tiles-tech-greeb-floor = tech maints greeb floor
+# Developer tiles for mapping
+tiles-floor-dev-floor = [dev] floor
+tiles-floor-dev-door = [dev] door
+tiles-floor-dev-atmospherics = [dev] atmospherics floor
+tiles-floor-dev-bar = [dev] bar floor
+tiles-floor-dev-cargo = [dev] cargo floor
+tiles-floor-dev-command = [dev] command floor
+tiles-floor-dev-engineering = [dev] engineering floor
+tiles-floor-dev-maintenance = [dev] maintenance floor
+tiles-floor-dev-medical = [dev] medical floor
+tiles-floor-dev-salvage = [dev] salvage floor
+tiles-floor-dev-science = [dev] science floor
+tiles-floor-dev-security = [dev] security floor
+tiles-floor-dev-service = [dev] service floor
