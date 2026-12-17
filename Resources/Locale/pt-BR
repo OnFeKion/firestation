@@ -1,6 +1,6 @@
-ent-AltarSpawner = random altar spawner
+ent-RandomAnomalySpawner = random anomaly spawner
     .desc = { ent-MarkerBase.desc }
-ent-ConvertAltarSpawner = random convert-altar spawner
+ent-RandomRockAnomalySpawner = random rock anomaly spawner
     .desc = { ent-MarkerBase.desc }
-ent-CultAltarSpawner = random cult-altar spawner
+ent-RandomAnomalyInjectorSpawner = random anomaly injector spawner
     .desc = { ent-MarkerBase.desc }
