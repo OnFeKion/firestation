@@ -1,2 +1,4 @@
-ent-ActionConfigureMeleeSpeech = Set Battlecry
-    .desc = Set a custom battlecry for when you attack!
+ent-ActionSpiderWeb = Spider Web
+    .desc = Spawns a web that slows your prey down.
+ent-ActionSericulture = Weave silk
+    .desc = Weave a bit of silk for use in arts and crafts.
