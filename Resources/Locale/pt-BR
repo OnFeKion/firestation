@@ -1,5 +1,8 @@
-cultistFactoryProduction-EldritchBlade = Eldritch Blade
-cultistFactoryProduction-ArmorCult = Armored Robe
-cultistFactoryProduction-RobeModify = Flagellant's Robe
-cultistFactoryProduction-MirrorShield = Mirror Shield
-cultistFactoryProduction-Halberd = Unholy Halberd
+ent-BaseBloodCultGod = nar'si
+    .desc = { "" }
+ent-Narsie = nar'Si
+    .desc = { ent-BaseBloodCultGod.desc }
+ent-Narbee = pir'Kus
+    .desc = { ent-BaseBloodCultGod.desc }
+ent-Reaper = reaper
+    .desc = { ent-BaseBloodCultGod.desc }
