@@ -1,7 +1,4 @@
-observe-nevermind = Nevermind
-observe-confirm = Observe
-observe-warning-1 = Are you sure you want to observe?
-observe-warning-2 = You cannot play in the round if you do so.
-observe-warning-window-title = Warning
-observe-as-admin = Admin Observe
-observe-as-player = Player Observe
+﻿bypass-lock-verb = Force open the access lock
+bypass-lock-disabled-healthy = The lock needs to be damaged further before it can be forced open.
+bypass-lock-disabled-wrong-tool = This lock requires { $quality } to be forced open.
+bypass-lock-disabled-already-open = The lock is already open.
