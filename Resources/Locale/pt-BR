@@ -1,75 +1,76 @@
-# Acherontia atropos
-names-moth-first-female-dataset-1 = Atropos
-# Biston betularia
-names-moth-first-female-dataset-2 = Betularia
-# Daphnis
-names-moth-first-female-dataset-3 = Daphne
-# Eurypteryx
-names-moth-first-female-dataset-4 = Eurypta
-# Eudryas
-names-moth-first-female-dataset-5 = Eudryas
-# Salassa iris
-names-moth-first-female-dataset-6 = Iris
-# Acherontia lachesis
-names-moth-first-female-dataset-7 = Lachesis
-# Actias luna
-names-moth-first-female-dataset-8 = Luna
-# Lymantria
-names-moth-first-female-dataset-9 = Lymanzia
-# Dryocampa rubicunda, "Rosy Maple"
-names-moth-first-female-dataset-10 = Maple
-# Mimas
-names-moth-first-female-dataset-11 = Mima
-# Nephele
-names-moth-first-female-dataset-12 = Nephele
-# Dryocampa rubicunda
-names-moth-first-female-dataset-13 = Rosie
-# Cosmosoma myrodora, "Scarlet-bodied wasp moth"
-names-moth-first-female-dataset-14 = Scarlet
-# Acherontia styx
-names-moth-first-female-dataset-15 = Styx
+# Agrius
+names-moth-first-male-dataset-1 = Agrius
+# Attacus atlas
+names-moth-first-male-dataset-2 = Atlas
+# Attacus
+names-moth-first-male-dataset-3 = Attacus
+# Attacus caesar
+names-moth-first-male-dataset-4 = Caesar
+# Coscinocera hercules
+names-moth-first-male-dataset-5 = Hercules
+# Itame brunneata, "Rannoch Looper"
+names-moth-first-male-dataset-6 = Rannoch
+# Acosmeryx socrates
+names-moth-first-male-dataset-7 = Socrates
+# Saturniidae solus
+names-moth-first-male-dataset-8 = Solus
 
 ## Other languages
 
-# Galician "moth" (avelaíña)
-names-moth-first-female-dataset-16 = Avelaina
-# Italian "winter moth"
-names-moth-first-female-dataset-17 = Falena
-# Greek "moon gift"
-names-moth-first-female-dataset-18 = Menodora
-# Romanian "moth"
-names-moth-first-female-dataset-19 = Molie
-# Spanish "moth"
-names-moth-first-female-dataset-20 = Polilla
+# Hebrew עש "moth"
+names-moth-first-male-dataset-9 = Ash
+# Persian "fire"
+names-moth-first-male-dataset-10 = Azar
+# German "emperor" descendant of the Latin caesar
+names-moth-first-male-dataset-11 = Kaiser
+# Latin "king"
+names-moth-first-male-dataset-12 = Rex
+# Sanskrit "darkness" or "dust"
+names-moth-first-male-dataset-13 = Rajas
+# Greek "clothes moth"
+names-moth-first-male-dataset-14 = Skoros
 
 ## Myth and legend
 
-# Greek mythological figure
-names-moth-first-female-dataset-21 = Althea
-# Roman goddess of the dawn
-names-moth-first-female-dataset-22 = Aurora
-# Greek mythological figure
-names-moth-first-female-dataset-23 = Helle
-# Greek goddess of the moon
-names-moth-first-female-dataset-24 = Selene
-# Greek goddess of the night
-names-moth-first-female-dataset-25 = Nyx
+# Legendary king of the Britons who crafted wings and died in his attempt at flight
+names-moth-first-male-dataset-15 = Bladud
+# Father of Icarus
+names-moth-first-male-dataset-16 = Daedalus
+# Greek primordial deity of darkness
+names-moth-first-male-dataset-17 = Erebus
+# The classic
+names-moth-first-male-dataset-18 = Icarus
+# Hindu figure, similar to Icarus
+names-moth-first-male-dataset-19 = Jatayu
+# Japanese reading of 夸父（こほ）
+names-moth-first-male-dataset-20 = Koho
+# Chinese giant 夸父, similar to Icarus
+names-moth-first-male-dataset-21 = Kuafu
+# More commonly-known fall-from-heaven figure
+names-moth-first-male-dataset-22 = Lucifer
+# Arthurian wizard
+names-moth-first-male-dataset-23 = Merlin
+# Another Greek figure, similar to Icarus
+names-moth-first-male-dataset-24 = Phaethon
+# Rendering of Bladud from the Welsh blaidd "wolf" + iudd "lord"
+names-moth-first-male-dataset-25 = Wolford
 
 ## Fun names
 
-names-moth-first-female-dataset-26 = Angel
-names-moth-first-female-dataset-27 = Sandy
-names-moth-first-female-dataset-28 = Liberty
-names-moth-first-female-dataset-29 = Beatrix
+names-moth-first-male-dataset-26 = Ace
+names-moth-first-male-dataset-27 = Altair
+names-moth-first-male-dataset-28 = Dusty
+names-moth-first-male-dataset-29 = Gambit
+names-moth-first-male-dataset-30 = Hawk
+names-moth-first-male-dataset-31 = Mothew
+names-moth-first-male-dataset-32 = Timothy
 
 ## Common names, filler
 
-names-moth-first-female-dataset-30 = Daisy
-names-moth-first-female-dataset-31 = Dawn
-names-moth-first-female-dataset-32 = Elizabeth
-names-moth-first-female-dataset-33 = Lucy
-names-moth-first-female-dataset-34 = Ruby
-names-moth-first-female-dataset-35 = Sarah
-names-moth-first-female-dataset-36 = Sienna
-names-moth-first-female-dataset-37 = Willow
-names-moth-first-female-dataset-38 = Zoey
+names-moth-first-male-dataset-33 = Asher
+names-moth-first-male-dataset-34 = Isaac
+names-moth-first-male-dataset-35 = Roman
+names-moth-first-male-dataset-36 = Samuel
+names-moth-first-male-dataset-37 = Sebastian
+names-moth-first-male-dataset-38 = Silas
+names-moth-first-male-dataset-39 = Simon
