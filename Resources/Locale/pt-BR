@@ -1,4 +1,9 @@
-### UI
+﻿
 
-# Shown when the battery is examined in details range
-examinable-battery-component-examine-detail = The battery is [color={ $markupPercentColor }]{ $percent }%[/color] full.
+### Announcement
+
+earlyleave-cryo-job-unknown = Unknown
+# {$entity} available for GENDER function purposes
+earlyleave-cryo-announcement = { $character } ({ $job }) has entered cryogenic storage!
+earlyleave-cryo-sender = Station
+cryostorage-paused-map-name = Cryosleeper body storage map
