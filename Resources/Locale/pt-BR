@@ -1,2 +1,2 @@
-ent-OrganResomiEyes = { ent-OrganHumanEyes }
-    .desc = { ent-OrganHumanEyes.desc }
+ent-OrganSlimeHeart = slime circulator
+    .desc = A little circulator what makes the fluid move through the slime body.
