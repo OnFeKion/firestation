@@ -1,8 +1,8 @@
-ent-FoodEggBase = { ent-FoodInjectableBase }
-    .desc = An egg!
-ent-Eggshells = eggshells
-    .desc = You're walkin' on 'em bud.
-ent-FoodEgg = egg
-    .desc = { ent-FoodEggBase.desc }
-ent-FoodEggBoiled = boiled egg
-    .desc = A delicious hardboiled egg.
+ent-EdibleBase = { ent-BaseItem }
+    .desc = { ent-BaseItem.desc }
+ent-FoodBase = { ent-EdibleBase }
+    .desc = { ent-EdibleBase.desc }
+ent-FoodInjectableBase = { ent-FoodBase }
+    .desc = { ent-FoodBase.desc }
+ent-FoodOpenableBase = { "" }
+    .desc = { "" }
