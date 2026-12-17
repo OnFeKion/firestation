@@ -1,2 +1,2 @@
-﻿cmd-startsingularityengine-desc = Automatically turns on the particle accelerator and containment field emitters.
-cmd-startsingularityengine-help = Usage: startsingularityengine
+﻿cmd-startround-desc = Ends PreRoundLobby state and starts the round.
+cmd-startround-help = Usage: startround
