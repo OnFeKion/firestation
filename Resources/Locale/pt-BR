@@ -1,2 +1,5 @@
-ent-ClothingMaskScp939 = muzzle of silence
-    .desc = A muzzle with reinforced restraints that prevents any attempts by SCP-939 to use jaws or vocal mimicry. It has weak mounting systems, allowing for the possibility of breakage under physical stress.
+ent-ClothingMaskSecurityBandBlack = Security Bandana
+    .desc = Protects your head from sun, insects and other threats from above.
+ent-ClothingMaskSecurityBalaklava = black balaklava
+    .desc = A black security balaclava that reflects no light and appears slightly different each time it’s seen.
+    .suffix = SCP Guard
