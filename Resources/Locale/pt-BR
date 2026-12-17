@@ -1,6 +1,2 @@
-ent-CrateAdministrationScpGygaxBundle = { ent-CrateAdministrationSecure }
-    .desc = { ent-CrateAdministrationSecure.desc }
-ent-CrateAdministrationMarauderBundle = { ent-CrateAdministrationSecure }
-    .desc = { ent-CrateAdministrationSecure.desc }
-ent-CrateAdministrationSeraphBundle = { ent-CrateAdministrationSecure }
-    .desc = { ent-CrateAdministrationSecure.desc }
+ent-CrateArmoryMP5 = MP5 crate
+    .desc = Contains two MP5 submachine gun with two mags. Requires Armory access to open.
