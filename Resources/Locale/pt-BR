@@ -1,3 +1,13 @@
-scp082-rage-popup-1 = I'm hungry. I need to eat.
-scp082-rage-popup-2 = I'm getting angry. Bring me something to eat!
-scp082-rage-popup-3 = Feed me, or get out of my way!
+scp096-non-agro-attack-attempt = I don't want to do this
+scp096-targets-left-label =
+    Remaining: { $targets } { $targets ->
+        [one] target
+        [few] targets
+       *[other] targets
+    }.
+scp096-time-left-label =
+    Remaining: { $time } { $time ->
+        [one] second
+        [few] seconds
+       *[other] seconds
+    }
