@@ -1,3 +1,4 @@
-ent-ClothingBackpackAssaultOpsFill = { ent-ClothingBackpackChameleon }
-    .suffix = Fill
-    .desc = { ent-ClothingBackpackChameleon.desc }
+ent-SpawnPointAssaultOpsCommander = { ent-BaseAntagSpawner }
+    .desc = { ent-BaseAntagSpawner.desc }
+ent-SpawnPointAssaultOpsOperative = { ent-BaseAntagSpawner }
+    .desc = { ent-BaseAntagSpawner.desc }
