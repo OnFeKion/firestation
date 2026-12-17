@@ -1,1 +1,2 @@
-ame-fuel-container-component-on-examine-detailed-message = Fuel: [color={ $colorName }]{ $amount }/{ $capacity }[/color]
+ame-part-component-interact-using-no-hands = You have no hands.
+ame-part-component-shielding-already-present = Shielding is already there!
