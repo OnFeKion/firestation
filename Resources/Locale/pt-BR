@@ -1,4 +1,4 @@
-ent-BaseMobResomi = urist McResomi
+ent-BaseMobSwine = urist McPig
     .desc = { ent-BaseMobSpeciesOrganic.desc }
-ent-MobResomiDummy = { ent-BaseSpeciesDummy }
-    .desc = { ent-BaseSpeciesDummy.desc }
+ent-MobSwineDummy = urist McHands
+    .desc = A dummy swine meant to be used in character setup.
