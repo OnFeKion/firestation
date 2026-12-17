@@ -1,7 +1,6 @@
-energy-dome-access-denied = Access denied
-energy-dome-recharging = Recharging...
-energy-dome-no-power = Low battery
-energy-dome-no-cell = There is no power source
-energy-dome-on-examine-is-on-message = The energy barrier is [color=darkgreen]up[/color].
-energy-dome-on-examine-is-off-message = The energy barrier is [color=darkred]down[/color].
-energy-dome-verb-toggle = Toggle energy dome
+﻿ensnare-component-try-free = You struggle to remove {$ensnare} that's ensnaring you!
+ensnare-component-try-free-complete = You successfully free yourself from the { $ensnare }!
+ensnare-component-try-free-fail = You fail to free yourself from the { $ensnare }!
+ensnare-component-try-free-complete-other = You successfully free { $user } from the { $ensnare }!
+ensnare-component-try-free-fail-other = You fail to free { $user } from the { $ensnare }!
+ensnare-component-try-free-other = You start removing the { $ensnare } caught on { $user }!
