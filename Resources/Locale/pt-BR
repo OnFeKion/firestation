@@ -1,2 +1,4 @@
-location-icarus-beam = Icarus beam
-location-icarus-key = Icarus key
+ent-CMExplosionEffectGrenade = { "" }
+    .desc = { "" }
+ent-RMCExplosionEffectGrenadeShockWave = { "" }
+    .desc = { "" }
