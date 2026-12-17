@@ -1,4 +1,4 @@
-ent-BaseMobDiona = Urist McPlants
+ent-BaseMobDwarf = Urist McHands The Dwarf
     .desc = { ent-BaseMobSpeciesOrganic.desc }
-ent-MobDionaDummy = { ent-BaseSpeciesDummy }
+ent-MobDwarfDummy = { ent-BaseSpeciesDummy }
     .desc = { ent-BaseSpeciesDummy.desc }
