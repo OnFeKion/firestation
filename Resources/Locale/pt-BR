@@ -1,1 +1,4 @@
-station-event-mouse-migration-announcement = We have detected an oncoming migration of rodents to the station. Please stay out of maintenance tunnels and try and avoid excessive contact.
+## PowerGridCheck
+
+station-event-power-grid-check-start-announcement = Abnormal activity detected in the station's powernet. As a precautionary measure, the station's power will be shut off for an indeterminate duration.
+station-event-power-grid-check-end-announcement = Power has been restored to the station. We apologize for the inconvenience.
