@@ -1,6 +1,9 @@
-cmd-playerpanel-desc = Displays general information and actions for a player
-cmd-playerpanel-help = Usage: playerpanel <name or user ID>
-cmd-playerpanel-server = This command cannot be run from the server
-cmd-playerpanel-invalid-arguments = Invalid amount of arguments
-cmd-playerpanel-invalid-player = Player not found
-cmd-playerpanel-completion = <PlayerIndex>
+# Playtime Stats
+
+ui-playtime-stats-title = User Playtime Stats
+ui-playtime-overall-base = Overall Playtime:
+ui-playtime-overall = Overall Playtime: { PLAYTIME($time) }
+ui-playtime-first-time = First Time Playing
+ui-playtime-roles = Playtime per Role
+ui-playtime-header-role-type = Role
+ui-playtime-header-role-time = Time
