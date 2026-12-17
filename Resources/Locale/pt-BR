@@ -1,5 +1,10 @@
-puddle-component-examine-is-slippery-text = It looks [color=#169C9C]slippery[/color].
-puddle-component-examine-evaporating = It is [color=#5E7C16]evaporating[/color].
-puddle-component-examine-evaporating-partial = It is [color=#FED83D]partially evaporating[/color].
-puddle-component-examine-evaporating-no = It is [color=#B02E26]not evaporating[/color].
-puddle-component-slipped-touch-reaction = The chemicals in { THE($puddle) } get on your skin!
+## SpillTargetVerb
+
+spill-target-verb-get-data-text = Spill liquid
+spill-target-verb-activate-cannot-drain-message = You can't pour anything from { $owner }!
+spill-target-verb-activate-is-empty-message = { $owner } is empty!
+spill-melee-hit-attacker = You spill { $amount }u of { THE($spillable) } onto { THE($target) }!
+spill-melee-hit-others = { CAPITALIZE(THE($attacker)) } spills some of { THE($spillable) } onto { THE($target) }!
+spill-land-spilled-on-other = { CAPITALIZE(THE($spillable)) } spills some of its solution onto { THE($target) }!
+spill-examine-is-spillable = This container looks spillable.
+spill-examine-spillable-weapon = You could splash this onto someone with an attack.
