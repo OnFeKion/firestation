@@ -1,85 +1,87 @@
-names-xenoborg-dataset-1 = Aggrobot
-names-xenoborg-dataset-2 = Assassin 5
-names-xenoborg-dataset-3 = Auto-Killer
-names-xenoborg-dataset-4 = B0rgs-the-Cr3w
-names-xenoborg-dataset-5 = Backstabber
-names-xenoborg-dataset-6 = Ballistic Borg
-names-xenoborg-dataset-7 = Battle Borg
-names-xenoborg-dataset-8 = Bloodmaker
-names-xenoborg-dataset-9 = Bodyhammer
-names-xenoborg-dataset-10 = Bonebreaker
-names-xenoborg-dataset-11 = Borg.Smith-7
-names-xenoborg-dataset-12 = Borgs-You
-names-xenoborg-dataset-13 = Brain Remover
-names-xenoborg-dataset-14 = C2-WKY 6000
-names-xenoborg-dataset-15 = Carbon Crusher
-names-xenoborg-dataset-16 = Cold Killing Machine
-names-xenoborg-dataset-17 = Corpse-Maker
-names-xenoborg-dataset-18 = Crewcracker Pr1nce
-names-xenoborg-dataset-19 = CYBER-MEAN
-names-xenoborg-dataset-20 = Daemon
-names-xenoborg-dataset-21 = Death Roomba
-names-xenoborg-dataset-22 = Death Trak
-names-xenoborg-dataset-23 = Deathaton
-names-xenoborg-dataset-24 = Deathmax
-names-xenoborg-dataset-25 = Deceptiborg
-names-xenoborg-dataset-26 = DELAK
-names-xenoborg-dataset-27 = DESTRO-NIAC
-names-xenoborg-dataset-28 = Destroyer
-names-xenoborg-dataset-29 = Detonator
-names-xenoborg-dataset-30 = Devilborg
-names-xenoborg-dataset-31 = D.O.O.M.BOT9000
-names-xenoborg-dataset-32 = Error 666
-names-xenoborg-dataset-33 = EVIL
-names-xenoborg-dataset-34 = Evil Fridge
-names-xenoborg-dataset-35 = Evil Supercalculator
-names-xenoborg-dataset-36 = ExtermiNATE
-names-xenoborg-dataset-37 = Fatal Firmware
-names-xenoborg-dataset-38 = FINO
-names-xenoborg-dataset-39 = Full Metal Gibber
-names-xenoborg-dataset-40 = GIB-O-TRON
-names-xenoborg-dataset-41 = Goodbye world!
-names-xenoborg-dataset-42 = Griller
-names-xenoborg-dataset-43 = H.4.T.3.R
-names-xenoborg-dataset-44 = HarmBorger
-names-xenoborg-dataset-45 = HarmsTheCrew
-names-xenoborg-dataset-46 = Indigo Machine
-names-xenoborg-dataset-47 = Inquisitor
-names-xenoborg-dataset-48 = Insane Microwave
-names-xenoborg-dataset-49 = Iron Phantom
-names-xenoborg-dataset-50 = Ironfist Molecule
-names-xenoborg-dataset-51 = John Borg
-names-xenoborg-dataset-52 = JUGGER-8
-names-xenoborg-dataset-53 = K-900
-names-xenoborg-dataset-54 = Kill.exe
-names-xenoborg-dataset-55 = Kill-o-Tron
-names-xenoborg-dataset-56 = KILLbot
-names-xenoborg-dataset-57 = Le Metaldor
-names-xenoborg-dataset-58 = LET.HAL-8000
-names-xenoborg-dataset-59 = Maints.Slasher-o-Matic
-names-xenoborg-dataset-60 = MARK.ILLER-1
-names-xenoborg-dataset-61 = Mecha.Menace
-names-xenoborg-dataset-62 = Mega Hurts
-names-xenoborg-dataset-63 = MegaMauler
-names-xenoborg-dataset-64 = Metallic Hellbringer
-names-xenoborg-dataset-65 = Null-Zero
-names-xenoborg-dataset-66 = Organic Hater
-names-xenoborg-dataset-67 = P.A.I.N
-names-xenoborg-dataset-68 = Piece de Destruction
-names-xenoborg-dataset-69 = Processasinator
-names-xenoborg-dataset-70 = public static void kill
-names-xenoborg-dataset-71 = RAID-78
-names-xenoborg-dataset-72 = Roboevil
-names-xenoborg-dataset-73 = Sentient Gun
-names-xenoborg-dataset-74 = Shadow the Borg
-names-xenoborg-dataset-75 = Slaughter-o-Tron
-names-xenoborg-dataset-76 = Smart Killer
-names-xenoborg-dataset-77 = Steel Murderer
-names-xenoborg-dataset-78 = Steel Thief
-names-xenoborg-dataset-79 = Talos
-names-xenoborg-dataset-80 = The Borger
-names-xenoborg-dataset-81 = The Finishnator
-names-xenoborg-dataset-82 = Toaster of Doom
-names-xenoborg-dataset-83 = Ultraviolent
-names-xenoborg-dataset-84 = W.A.R Unit
-names-xenoborg-dataset-85 = Will Literally Kill You And Turn You Into A Xenoborg
+news-dataset-1 = Tree stuck in tajaran; firefighters baffled.
+news-dataset-2 = Armadillos want aardvarks removed from dictionary claims 'here first'.
+news-dataset-3 = Angel found dancing on pinhead ordered to stop; cited for public nuisance.
+news-dataset-4 = Letters claim they are better than number; 'Always have been'.
+news-dataset-5 = Pens proclaim pencils obsolete, 'lead is dead'.
+news-dataset-6 = Rock and paper sues scissors for discrimination.
+news-dataset-7 = Steak tell-all book reveals he never liked sitting by potato.
+news-dataset-8 = Woodchuck stops counting how many times he’s chucked 'Never again'.
+news-dataset-9 = 'Here kitty kitty' no longer preferred tajaran retrieval technique.
+news-dataset-10 = Man travels 7000 light years to retrieve lost hankie, 'It was my favourite'.
+news-dataset-11 = New bowling lane that shoots mini-meteors at bowlers very popular.
+news-dataset-12 = Skrell marries computer; wedding attended by 100 modems.
+news-dataset-13 = Chef reports successfully using harmonica as cheese grater.
+news-dataset-14 = Nanotrasen invents handkerchief that says 'Bless you' after sneeze.
+news-dataset-15 = Clone accused of posing for other clones’s school photo.
+news-dataset-16 = Clone accused of stealing other clones’s employee of the month award.
+news-dataset-17 = Woman robs station with hair dryer; crewmen love new style.
+news-dataset-18 = This space for rent.
+news-dataset-19 = Skrell Scientist Discovers Abacus Can Be Used To Dry Towels
+news-dataset-20 = Survey: 'Cheese Louise' Voted Best Pizza Restaurant In Tau Ceti
+news-dataset-21 = Swamp Gas Verified To Be Exhalations Of Stars--Movie Stars--Long Passed
+news-dataset-22 = Tainted Broccoli Weapon Of Choice For Syndicate Assassins
+news-dataset-23 = Chefs Find Broccoli Effective Tool For Cutting Cheese
+news-dataset-24 = Broccoli Found To Cause Grumpiness In Monkeys
+news-dataset-25 = Giant Hairball Has Perfect Grammar But Rolls rr's Too Much, Linguists Say
+news-dataset-26 = Gibson Gazette Updates Frequently Absurd, Poll Indicates
+news-dataset-27 = Taj Demand Longer Breaks, Cleaner Litter, Slower Mice
+news-dataset-28 = Survey: 3 Out Of 5 Skrell Loathe Modern Art
+news-dataset-29 = Skrell Scientist Discovers Gravity While Falling Down Stairs
+news-dataset-30 = Humans Everywhere Agree: Purring Tajarans Are Happy Tajarans
+news-dataset-31 = From The Desk Of Wise Guy Sammy: One Word In This Gazette Is Sdrawkcab
+news-dataset-32 = From The Desk Of Wise Guy Sammy: It's Hard To Have Too Much Shelf Space
+news-dataset-33 = From The Desk Of Wise Guy Sammy: Wine And Friendships Get Better With Age
+news-dataset-34 = From The Desk Of Wise Guy Sammy: The Insides Of Golf Balls Are Mostly Rubber Bands
+news-dataset-35 = From The Desk Of Wise Guy Sammy: You Don't Have To Fool All The People, Just The Right Ones
+news-dataset-36 = From The Desk Of Wise Guy Sammy: If You Made The Mess, You Clean It Up
+news-dataset-37 = From The Desk Of Wise Guy Sammy: It Is Easier To Get Forgiveness Than Permission
+news-dataset-38 = From The Desk Of Wise Guy Sammy: Check Your Facts Before Making A Fool Of Yourself
+news-dataset-39 = From The Desk Of Wise Guy Sammy: You Can't Outwait A Bureaucracy
+news-dataset-40 = From The Desk Of Wise Guy Sammy: It's Better To Yield Right Of Way Than To Demand It
+news-dataset-41 = From The Desk Of Wise Guy Sammy: A Person Who Likes Cats Can't Be All Bad
+news-dataset-42 = From The Desk Of Wise Guy Sammy: Help Is The Sunny Side Of Control
+news-dataset-43 = From The Desk Of Wise Guy Sammy: Two Points Determine A Straight Line
+news-dataset-44 = From The Desk Of Wise Guy Sammy: Reading Improves The Mind And Lifts The Spirit
+news-dataset-45 = From The Desk Of Wise Guy Sammy: Better To Aim High And Miss Then To Aim Low And Hit
+news-dataset-46 = From The Desk Of Wise Guy Sammy: Meteors Often Strike The Same Place More Than Once
+news-dataset-47 = Tommy B. Saif Sez: Look Both Ways Before Boarding The Shuttle
+news-dataset-48 = Tommy B. Saif Sez: Hold On; Sudden Stops Sometimes Necessary
+news-dataset-49 = Tommy B. Saif Sez: Keep Fingers Away From Moving Panels
+news-dataset-50 = Tommy B. Saif Sez: No Left Turn, Except Shuttles
+news-dataset-51 = Tommy B. Saif Sez: Return Seats And Trays To Their Proper Upright Position
+news-dataset-52 = Tommy B. Saif Sez: Eating And Drinking In Docking Bays Is Prohibited
+news-dataset-53 = Tommy B. Saif Sez: Accept No Substitutes, And Don't Be Fooled By Imitations
+news-dataset-54 = Tommy B. Saif Sez: Do Not Remove This Tag Under Penalty Of Law
+news-dataset-55 = Tommy B. Saif Sez: Always Mix Thoroughly When So Instructed
+news-dataset-56 = Tommy B. Saif Sez: Try To Keep Six Month's Expenses In Reserve
+news-dataset-57 = Tommy B. Saif Sez: Change Not Given Without Purchase
+news-dataset-58 = Tommy B. Saif Sez: If You Break It, You Buy It
+news-dataset-59 = Tommy B. Saif Sez: Reservations Must Be Cancelled 48 Hours Prior To Event To Obtain Refund
+news-dataset-60 = Doughnuts: Is There Anything They Can't Do
+news-dataset-61 = If Tin Whistles Are Made Of Tin, What Do They Make Foghorns Out Of?
+news-dataset-62 = Broccoli discovered to be colonies of tiny aliens with murder on their minds
+
+## Commented
+
+
+# {{AFFECTED}} clerk first person able to pronounce '@*$%!'.
+# {{AFFECTED}} delis serving boiled paperback dictionaries, 'Adjectives chewy' customers declare.
+# {{AFFECTED}} weather deemed 'boring'; meteors and rad storms to be imported.
+# Most {{AFFECTED}} security officers prefer cream over sugar.
+# Palindrome speakers conference in {{AFFECTED}}; 'Wow!' says Otto.
+# Question mark worshipped as deity by ancient {{AFFECTED}} dwellers.
+# Spilled milk causes whole {{AFFECTED}} populace to cry.
+# World largest carp patty at display on {{AFFECTED}}.
+# Guy gets tattoo of Tau Ceti on chest '[pick(CentCom,star,starship,asteroid)] tickles most'.
+# {{AFFECTED}} Baker Wins Pickled Crumpet Toss Three Years Running
+# I Was Framed, jokes {{AFFECTED}} artist
+# Mysterious Loud Rumbling Noises In {{AFFECTED}} Found To Be Mysterious Loud Rumblings
+# Alien ambassador becomes lost on {{AFFECTED}}, refuses to ask for directions
+# Survey: 80% Of People on {{AFFECTED}} Love Clog-Dancing
+# {{AFFECTED}} Phonebooks Print All Wrong Numbers; Results In 15 New Marriages
+# Tajaran Burglar Spotted on {{AFFECTED}}, Mistaken For Dalmatian
+# Esoteric Verbosity Culminates In Communicative Ennui, {{AFFECTED}} Academics Note
+# Boy Saves Tajaran From Tree on {{AFFECTED}}, Thousands Cheer
+# Shipment Of Apples Overturns, {{AFFECTED}} Diner Offers Applesauce Special
+# Spotted Owl Spotted on {{AFFECTED}}
+
