@@ -1,3 +1,4 @@
-ent-ScpBlindnessEffect = blindness effect
-    .suffix = 7 seconds
+ent-ScpEffectNightVision = { "" }
     .desc = { "" }
+ent-ScpEffectNightVisionScp939 = { ent-ScpEffectNightVision }
+    .desc = { ent-ScpEffectNightVision.desc }
