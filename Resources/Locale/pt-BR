@@ -1,4 +1,4 @@
-ent-EffectEmpPulse = { "" }
+ent-Exclamation = exclamation
     .desc = { "" }
-ent-EffectEmpDisabled = { "" }
+ent-WhistleExclamation = exclamation
     .desc = { "" }
