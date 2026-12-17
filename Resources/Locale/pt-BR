@@ -1,4 +1,11 @@
-paradox-clone-round-end-agent-name = paradox clone
-objective-issuer-paradox = [color=lightblue]Paradox[/color]
-paradox-clone-role-greeting = A freak space-time anomaly has teleported you into another reality! Now you have to find your counterpart and kill and replace them. Only one of you two can survive.
-paradox-clone-ghost-name-modifier = { $baseName } (clone)
+parcel-wrap-verb-wrap = Wrap
+parcel-wrap-verb-unwrap = Unwrap
+parcel-wrap-popup-parcel-destroyed = The wrapping containing { THE($contents) } is destroyed!
+parcel-wrap-popup-being-wrapped = { CAPITALIZE(THE($user)) } is trying to parcel wrap you!
+parcel-wrap-popup-being-wrapped-self = You start parcel wrapping yourself.
+# Shown when parcel wrap is examined in details range
+parcel-wrap-examine-detail-uses =
+    { $uses ->
+        [one] There is [color={ $markupUsesColor }]{ $uses }[/color] use left
+       *[other] There are [color={ $markupUsesColor }]{ $uses }[/color] uses left
+    }.
