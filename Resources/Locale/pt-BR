@@ -1,2 +1,4 @@
-ent-MobVulpkanin = urist McHands The Fox
-    .desc = { ent-BaseMobVulpkanin.desc }
+ent-BaseMobAbductor = urist McAbductor
+    .desc = { ent-MobBloodstream.desc }
+ent-MobAbductorDummy = { ent-BaseSpeciesDummy }
+    .desc = { ent-BaseSpeciesDummy.desc }
