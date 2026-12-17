@@ -1,3 +1,1 @@
-# SolutionEmpty
-construction-examine-condition-solution-empty = First, empty the contents.
-construction-guide-condition-solution-empty = Empty the contents.
+construction-step-condition-tile-not-blocked = The tile must not be obstructed.
