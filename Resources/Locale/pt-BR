@@ -1,6 +1,4 @@
-ent-DecalSpawnerBloodSplatters = { ent-DecalSpawnerBase }
-    .suffix = Blood Splatters, Footprints
-    .desc = { ent-DecalSpawnerBase.desc }
-ent-DecalSpawnerGraffiti = { ent-DecalSpawnerBase }
-    .suffix = Graffiti
-    .desc = { ent-DecalSpawnerBase.desc }
+ent-LootSpawnerMedicalMinor = healing supplies spawner
+    .desc = { ent-MarkerBase.desc }
+ent-LootSpawnerMedicalClassy = medical loot spawner
+    .desc = { ent-MarkerBase.desc }
