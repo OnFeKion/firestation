@@ -1,4 +1,4 @@
-ent-Scp3008Wall = { ent-ScpWallConcreteLightContainment }
-    .desc = { ent-ScpWallConcreteLightContainment.desc }
-ent-WallHornScp3008 = { ent-SunriseWallhornWhite }
-    .desc = { ent-SunriseWallhornWhite.desc }
+ent-ScpMobRandomClassDCorpseScp432 = { ent-SalvageHumanCorpse }
+    .suffix = Dead, Scp class-D, SCP-432
+    .desc = { ent-SalvageHumanCorpse.desc }
+ent-MobHoboScp432 = ???
