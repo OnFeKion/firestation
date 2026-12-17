@@ -1,2 +1,2 @@
-ent-FancyTableSpawner = random fancy table spawner
+ent-RandomFloraTree = random tree spawner
     .desc = { ent-MarkerBase.desc }
