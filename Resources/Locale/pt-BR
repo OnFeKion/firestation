@@ -1,3 +1,6 @@
-ent-Toothbrush = red toothbrush
-    .desc = A simple red toothbrush for personal hygiene.
+ent-ToothbrushHolder = toothbrush holder
+    .desc = A small holder for your bathroom essentials.
     .suffix = Decorative
+ent-ToothbrushHolderFilled = { ent-ToothbrushHolder }
+    .desc = { ent-ToothbrushHolder.desc }
+    .suffix = Filled, Decorative
