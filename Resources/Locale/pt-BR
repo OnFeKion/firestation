@@ -1,4 +1,8 @@
-ent-WeaponSubMachineGunSIGMPX = SIG MPX
-    .desc = A submachine gun developed and modified by SIG Sauer, primarily chambered for the .35 Auto cartridge. One of Hunk's favorite SMGs.
-ent-WeaponSubMachineGunMP5 = MP5
-    .desc = { ent-BaseWeaponSubMachineGun.desc }
+ent-WeaponEnergyTurretCSS = Complex's Security System sentry turret
+    .desc = High-tech equipment under the direct control of the Complex's Security System.
+ent-WeaponEnergyTurretFacility = facility sentry turret
+    .desc = High-tech equipment designed to keep unauthorized personnel out of sensitive areas.
+ent-WeaponEnergyTurretFacilityMachineCircuitboard = facility sentry turret machine board
+    .desc = A machine printed circuit board for a sentry turret.
+ent-WeaponEnergyTurretCSSMachineCircuitboard = CSS sentry turret machine board
+    .desc = A machine printed circuit board for an facility CSS sentry turret.
