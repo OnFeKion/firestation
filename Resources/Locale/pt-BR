@@ -1,1 +1,2 @@
-admin-ui-panic-bunker-deny-vpn = Deny access via VPN
+player-tab-sponsor-count = Sponsors: { $count }
+player-tab-antag-count = Antagonists: { $count }
