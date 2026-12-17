@@ -1,6 +1,2 @@
-ent-SpawnMobXenoEasy = Xeno Spawner
-    .suffix = Easy, Random
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnMobXenoHard = Xeno Spawner
-    .suffix = Hard, Random
+ent-RandomPainting = random painting spawner
     .desc = { ent-MarkerBase.desc }
