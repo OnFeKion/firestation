@@ -1,2 +1,1 @@
-chat-system-emote-cancelled-generic = You can't { $emote } right now!
-chat-system-emote-cancelled-blocked = You can't { $emote } because of { THE($blocker) }!
+﻿inflatable-safe-disassembly = You expertly use { THE($item) } to open the valve on { THE($target) }, and start deflating { OBJECT($target) } without causing damage.
