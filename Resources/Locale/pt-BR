@@ -1,2 +1,4 @@
-ent-TapePlayer = tape player
-    .desc = A revolution in the art of music, the main enemy of musicians.
+ent-TapeRecorder = cassette tape recorder
+    .desc = A compact recorder for preserving nearby speech on magnetic tape.
+ent-TapeRecorderTranscript = tape transcript
+    .desc = A printed transcript from a cassette tape recorder.
