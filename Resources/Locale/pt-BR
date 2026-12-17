@@ -1,4 +1,4 @@
-ent-MobBatRemilia = Remilia
-    .desc = The chaplain's familiar. Likes fruit.
-ent-MobCorgiCerberus = Cerberus
-    .desc = This pupper is not wholesome.
+ent-MobGingerbread = Urist McCookie
+    .desc = { ent-BaseMobGingerbread.desc }
+ent-MobGingerbreadAI = gingerbread man
+    .desc = { ent-MobGingerbread.desc }
