@@ -1,4 +1,2 @@
-ent-BaseCartridgeBattery = cartridge (laser)
-    .desc = { ent-BaseCartridge.desc }
-ent-CartridgeBattery = cartridge (laser)
-    .desc = { ent-BaseCartridgeBattery.desc }
+ent-CartridgeLightRifleImprovised = improvised cartridge (.30 rifle)
+    .desc = A handmade rifle bullet, uses phosphorus as a propellent instead of gunpowder which makes it much less effective.
