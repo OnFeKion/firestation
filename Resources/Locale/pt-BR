@@ -1,1 +1,5 @@
-role-timer-discord = Для игры на данной роли вам необходимо [color=yellow]получить роль в дискорде[/color].
+queue-title = Очередь
+queue-quit = Выйти
+queue-position = Ваша позиция:
+queue-total = Всего в очереди:
+queue-priority-join = Приоритетный вход
