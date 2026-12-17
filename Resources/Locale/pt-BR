@@ -1,6 +1,6 @@
-ent-GRUAccessBreakerUnlimited = GRU tablet
+ent-ChaosAccessBreakerUnlimited = { ent-BaseItem }
     .suffix = Unlimited
-    .desc = A specialized GRU tablet for unlocking and erasing access from digital locks.
-ent-GRUAccessBreakerLimited = { ent-GRUAccessBreakerUnlimited }
+    .desc = { ent-BaseItem.desc }
+ent-ChaosAccessBreaker = { ent-ChaosAccessBreakerUnlimited }
     .suffix = Limited
-    .desc = { ent-GRUAccessBreakerUnlimited.desc }
+    .desc = { ent-ChaosAccessBreakerUnlimited.desc }
