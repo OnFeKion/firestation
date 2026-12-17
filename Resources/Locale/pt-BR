@@ -1,26 +1,35 @@
-lobby-state-background-warden-title = Warden
-lobby-state-background-warden-artist = Solbusaur
-lobby-state-background-invisiblewall-title = Invisible Wall
-lobby-state-background-invisiblewall-artist = Vandersloot
-lobby-state-background-pharmacy-title = Pharmacy
-lobby-state-background-pharmacy-artist = Solbusaur
-lobby-state-background-SSXIV-title = SSXIV
-lobby-state-background-SSXIV-artist = Abyssal
-lobby-state-background-susstation-title = Susstation
-lobby-state-background-susstation-artist = Alekshhh
-lobby-state-background-skellyvstherev-title = Skelly Versus The Rev
-lobby-state-background-skellyvstherev-artist = Hannah 'FairlySadPanda' Dawson
-lobby-state-background-doomed-title = Doomed
-lobby-state-background-doomed-artist = brainfood1183
-lobby-state-background-blueprint-title = Blueprint
-lobby-state-background-blueprint-artist = data_redacted
-lobby-state-background-behonker-title = Behonker
-lobby-state-background-behonker-artist = InCrah
-lobby-state-background-terminalstation-title = Terminal Station
-lobby-state-background-terminalstation-artist = aserovich
-lobby-state-background-justaweekaway-title = Just a Week Away
-lobby-state-background-justaweekaway-artist = plantyfern
-lobby-state-background-janishootout-title = Jani Shootout
-lobby-state-background-janishootout-artist = psychpsyo
-lobby-state-background-reclaimernuke-title = Reclaimer Nuke
-lobby-state-background-reclaimernuke-artist = GetOutMarutak
+lobby-state-paused = Paused
+lobby-state-soon = Round starting soon
+lobby-state-right-now-question = Right Now?
+lobby-state-right-now-confirmation = Right Now
+lobby-state-round-start-countdown-text = Round starts In: { $timeLeft }
+lobby-state-ready-button-join-state = Join
+lobby-state-ready-button-ready-up-state = Ready Up
+lobby-state-player-status-not-ready = Not Ready
+lobby-state-player-status-ready = Ready
+lobby-state-player-status-observer = Observer
+lobby-state-player-status-round-not-started = The round hasn't started yet
+lobby-state-player-status-round-time =
+    The round time is: { $hours } { $hours ->
+        [1] hour
+       *[other] hours
+    } and { $minutes } { $minutes ->
+        [1] minute
+       *[other] minutes
+    }
+lobby-state-song-text = Playing: [color=white]{ $songTitle }[/color] by [color=white]{ $songArtist }[/color]
+lobby-state-song-no-song-text = No lobby song playing.
+lobby-state-song-unknown-title = [color=dimgray]Unknown title[/color]
+lobby-state-song-unknown-artist = [color=dimgray]Unknown artist[/color]
+lobby-state-background-text = Menu art: [color=white]{ $backgroundTitle }[/color] by [color=white]{ $backgroundArtist }[/color]
+lobby-state-background-no-background-text = No menu art loaded.
+lobby-state-background-unknown-title = [color=dimgray]Unknown title[/color]
+lobby-state-background-unknown-artist = [color=dimgray]Unknown artist[/color]
+lobby-state-playtime-comment-normal =
+    You've spent { $hours } { $hours ->
+        [1] hour
+       *[other] hours
+    } ingame today. Remember to take breaks!
+lobby-state-playtime-comment-concerning = You've played for { $hours } hours today. Please take a break.
+lobby-state-playtime-comment-grasstouchless = { $hours } hours. Consider logging off to attend to your needs.
+lobby-state-playtime-comment-selfdestructive = { $hours } hours. Really?
