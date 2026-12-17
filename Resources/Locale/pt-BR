@@ -1,42 +1,75 @@
-names-military-last-dataset-1 = Agena
-names-military-last-dataset-2 = Andromeda
-names-military-last-dataset-3 = Antares
-names-military-last-dataset-4 = Aquarius
-names-military-last-dataset-5 = Beid
-names-military-last-dataset-6 = Betelgeuse
-names-military-last-dataset-7 = Canopus
-names-military-last-dataset-8 = Capricorn
-names-military-last-dataset-9 = Celaeno
-names-military-last-dataset-10 = Centaur
-names-military-last-dataset-11 = Chameleon
-names-military-last-dataset-12 = Chau
-names-military-last-dataset-13 = Cygnus
-names-military-last-dataset-14 = Deneb
-names-military-last-dataset-15 = Dragon
-names-military-last-dataset-16 = Electra
-names-military-last-dataset-17 = Fomalhaut
-names-military-last-dataset-18 = Ginan
-names-military-last-dataset-19 = Hercules
-names-military-last-dataset-20 = Labr
-names-military-last-dataset-21 = Leonis
-names-military-last-dataset-22 = Matar
-names-military-last-dataset-23 = Microscopium
-names-military-last-dataset-24 = Nihal
-names-military-last-dataset-25 = Ophiuchus
-names-military-last-dataset-26 = Oculus
-names-military-last-dataset-27 = Orion
-names-military-last-dataset-28 = Perseus
-names-military-last-dataset-29 = Phoenix
-names-military-last-dataset-30 = Procyon
-names-military-last-dataset-31 = Regulus
-names-military-last-dataset-32 = Rigel
-names-military-last-dataset-33 = Sargas
-names-military-last-dataset-34 = Schedar
-names-military-last-dataset-35 = Shaula
-names-military-last-dataset-36 = Sirius
-names-military-last-dataset-37 = Tabit
-names-military-last-dataset-38 = Taurus
-names-military-last-dataset-39 = Ukdah
-names-military-last-dataset-40 = Vega
-names-military-last-dataset-41 = Yildun
-names-military-last-dataset-42 = Zosma
+# Acherontia atropos
+names-moth-first-female-dataset-1 = Atropos
+# Biston betularia
+names-moth-first-female-dataset-2 = Betularia
+# Daphnis
+names-moth-first-female-dataset-3 = Daphne
+# Eurypteryx
+names-moth-first-female-dataset-4 = Eurypta
+# Eudryas
+names-moth-first-female-dataset-5 = Eudryas
+# Salassa iris
+names-moth-first-female-dataset-6 = Iris
+# Acherontia lachesis
+names-moth-first-female-dataset-7 = Lachesis
+# Actias luna
+names-moth-first-female-dataset-8 = Luna
+# Lymantria
+names-moth-first-female-dataset-9 = Lymanzia
+# Dryocampa rubicunda, "Rosy Maple"
+names-moth-first-female-dataset-10 = Maple
+# Mimas
+names-moth-first-female-dataset-11 = Mima
+# Nephele
+names-moth-first-female-dataset-12 = Nephele
+# Dryocampa rubicunda
+names-moth-first-female-dataset-13 = Rosie
+# Cosmosoma myrodora, "Scarlet-bodied wasp moth"
+names-moth-first-female-dataset-14 = Scarlet
+# Acherontia styx
+names-moth-first-female-dataset-15 = Styx
+
+## Other languages
+
+# Galician "moth" (avelaíña)
+names-moth-first-female-dataset-16 = Avelaina
+# Italian "winter moth"
+names-moth-first-female-dataset-17 = Falena
+# Greek "moon gift"
+names-moth-first-female-dataset-18 = Menodora
+# Romanian "moth"
+names-moth-first-female-dataset-19 = Molie
+# Spanish "moth"
+names-moth-first-female-dataset-20 = Polilla
+
+## Myth and legend
+
+# Greek mythological figure
+names-moth-first-female-dataset-21 = Althea
+# Roman goddess of the dawn
+names-moth-first-female-dataset-22 = Aurora
+# Greek mythological figure
+names-moth-first-female-dataset-23 = Helle
+# Greek goddess of the moon
+names-moth-first-female-dataset-24 = Selene
+# Greek goddess of the night
+names-moth-first-female-dataset-25 = Nyx
+
+## Fun names
+
+names-moth-first-female-dataset-26 = Angel
+names-moth-first-female-dataset-27 = Sandy
+names-moth-first-female-dataset-28 = Liberty
+names-moth-first-female-dataset-29 = Beatrix
+
+## Common names, filler
+
+names-moth-first-female-dataset-30 = Daisy
+names-moth-first-female-dataset-31 = Dawn
+names-moth-first-female-dataset-32 = Elizabeth
+names-moth-first-female-dataset-33 = Lucy
+names-moth-first-female-dataset-34 = Ruby
+names-moth-first-female-dataset-35 = Sarah
+names-moth-first-female-dataset-36 = Sienna
+names-moth-first-female-dataset-37 = Willow
+names-moth-first-female-dataset-38 = Zoey
