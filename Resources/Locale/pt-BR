@@ -1,2 +1,2 @@
-ent-MobJohnToe = john Toe
-    .desc = { ent-BaseMobHuman.desc }
+ent-ScanGateMachineCircuitboard = плата ScanGate
+    .desc = Машинная печатная плата для сканирующих врат.
