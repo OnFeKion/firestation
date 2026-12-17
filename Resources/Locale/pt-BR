@@ -1,1 +1,2 @@
-ent-NukeDoorCloseMarker = Marker bolt doors during nuclear warhead arming
+ent-LootSpawnerFacilityEncryptionKey = random facility encryption key spawner
+    .desc = { ent-MarkerBase.desc }
