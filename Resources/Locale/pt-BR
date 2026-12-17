@@ -1,2 +1,2 @@
-ent-MobSwine = urist McPig
-    .desc = { ent-BaseMobSwine.desc }
+ent-MobTajaran = tajaran
+    .desc = { ent-BaseMobTajaran.desc }
