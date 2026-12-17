@@ -1,6 +1,8 @@
-ent-CrateCargoLuxuryHardsuit = luxury mining hardsuit crate
-    .desc = Finally, a hardsuit Quartermasters could call their own. Centcomm has heard you, now stop asking.
-ent-CrateCargoParcelWrap = parcel wrap crate
-    .desc = All your parcel wrapping needs in one crate, containing three rolls of parcel wrap.
-ent-CrateCargoGambling = the grand lottery $$$
-    .desc = A box containing treasure beyond your greatest imaginations!
+ent-CrateChemistryP = chemicals crate (P)
+    .desc = Contains chemicals from the P-Block of elements. Requires Chemistry access to open.
+ent-CrateChemistryS = chemicals crate (S)
+    .desc = Contains chemicals from the S-Block of elements. Requires Chemistry access to open.
+ent-CrateChemistryD = chemicals crate (D)
+    .desc = Contains chemicals from the D-Block of elements. Requires Chemistry access to open.
+ent-CratePlantBGone = bulk Plant-B-Gone crate
+    .desc = From Monstano. "Unwanted Weeds, Meet Your Celestial Roundup!"
