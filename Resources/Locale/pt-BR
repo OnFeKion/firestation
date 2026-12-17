@@ -1,4 +1,10 @@
-ent-MobClownGoblin = clown goblin
-    .desc = A small walking mask with clown shoes. You want to honk its nose!
-ent-MobClownHulk = champion clown
-    .desc = A Big JoKe! Just try to get in his way—he'll walk all over you in his WiDe ShOeS.
+﻿ent-MobRandomSyndicateCorpse = { ent-SalvageHumanCorpse }
+    .desc = { ent-SalvageHumanCorpse.desc }
+ent-MobRandomNukieCorpse = { ent-SalvageHumanCorpse }
+    .desc = { ent-SalvageHumanCorpse.desc }
+ent-MobRandomSovietUSSPCorpse = { ent-SalvageHumanCorpse }
+    .desc = { ent-SalvageHumanCorpse.desc }
+ent-MobRandomMercenaryCorpse = { ent-SalvageHumanCorpse }
+    .desc = { ent-SalvageHumanCorpse.desc }
+ent-MobRandomPirateCorpse = { ent-SalvageHumanCorpse }
+    .desc = { ent-SalvageHumanCorpse.desc }
