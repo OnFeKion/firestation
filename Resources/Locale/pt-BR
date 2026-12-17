@@ -1,2 +1,3 @@
-ent-AmnesiacSpray = amnesiac spray
-    .desc = It's a canister with liquid inside.
+ent-Calendar = wall calendar
+    .desc = A paper calendar with a few dates marked.
+    .suffix = Decorative
