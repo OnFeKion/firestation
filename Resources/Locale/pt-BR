@@ -1,8 +1,5 @@
-ent-ClothingUniformTurleneckBlack = black turtleneck
-    .desc = Practical and comfortable turtleneck sweater in black.
-ent-ClothingUniformTurleneckBlackWomen = black skirt turtleneck
-    .desc = Practical and comfortable turtleneck sweater in black.
-ent-ClothingUniformTurleneckBlackSleeveless = black sleveless turtleneck
-    .desc = Practical and comfortable turtleneck sweater in black.
-ent-ClothingUniformTurleneckBlackWomenSleeveless = black sleveless skirt turtleneck
-    .desc = Practical and comfortable turtleneck sweater in black.
+ent-GlandEffectBase = abductor Gland Effect
+    .desc = { "" }
+ent-AbductorGravityGlandGravityWell = { ent-GlandEffectBase }
+    .suffix = Gravity
+    .desc = { ent-GlandEffectBase.desc }
