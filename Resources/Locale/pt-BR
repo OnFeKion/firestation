@@ -1,3 +1,3 @@
-ent-DrinkMeth = meth
-    .desc = Just a whole glass of meth.
+ent-DebugItemShapeWeird = weirdly shaped item
+    .desc = What is it...?
     .suffix = DEBUG
