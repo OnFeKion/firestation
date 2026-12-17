@@ -1,4 +1,8 @@
-administration-ui-round-tab-start-round = Start Round
-administration-ui-round-tab-end-round = End Round
-administration-ui-round-tab-restart-round = Restart Round
-administration-ui-round-tab-restart-round-now = Restart NOW
+server-shutdown = Shutdown
+server-ooc-toggle = Toggle OOC
+server-looc-toggle = Toggle LOOC
+server-afk-timers = AFK Timers
+server-afk-time = Player AFK Time
+server-admin-afk-time = Admin AFK Time
+server-afk-confirm-timeout = Confirm Timeout
+server-dead-chat-toggle = Toggle Dead Chat
