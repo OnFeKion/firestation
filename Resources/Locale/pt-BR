@@ -1,4 +1,2 @@
-ent-DionaGibAction = Gib Yourself!
-    .desc = Split apart into 3 nymphs.
-ent-DionaReformAction = Reform
-    .desc = Reform back into a whole Diona.
+ent-ActionToggleInternals = Toggle Internals
+    .desc = Breathe from the equipped gas tank. Also requires equipped breath mask.
