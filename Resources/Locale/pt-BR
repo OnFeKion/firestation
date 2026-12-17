@@ -1,9 +1,15 @@
-﻿comp-containment-turned-on = The containment field generator boots up.
-comp-containment-turned-off = The containment field generator shuts down.
-comp-containment-on = It's switched [color=green]on[/color], ready to generate a connection.
-comp-containment-off = It's switched [color=red]off[/color].
-comp-containment-connected = The containment field generator shoots out a light as it establishes a connection!
-comp-containment-disconnected = The containment field generator light fades away, severing the connection.
-comp-containment-anchor-warning = You cannot unanchor the containment field generator while it's on or connected!
-comp-containment-toggle-warning = You cannot turn the generator off while it's connected.
-comp-field-vaporized = The { $entity } hits the field and vaporizes into nothing!
+### EmitterComponent
+
+# Shows when attempting to turn the emitter on or off without proper access
+comp-emitter-access-locked = The { $target } is access locked!
+# Shows when turning the emitter on/off
+comp-emitter-turned-on = The { $target } turns on.
+comp-emitter-turned-off = The { $target } turns off.
+# Shows if the user attempts to activate the emitter while it's un-anchored.
+comp-emitter-not-anchored = The { $target } isn't anchored to the ground!
+emitter-component-current-type = The current selected type is: [color=yellow]{ $type }[/color].
+emitter-component-type-set = Type set to: { $type }
+emitter-destroyed-broadcast = A powered emitter { $location } has been destroyed.
+emitter-unlocked-broadcast = A powered emitter { $location } has been unlocked.
+emitter-unpowered-broadcast = A powered emitter { $location } has lost power.
+emitter-turn-off-broadcast = A powered emitter { $location } was turned off.
