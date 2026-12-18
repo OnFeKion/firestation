@@ -1,6 +1,8 @@
-ent-PetOpenAllUiAction = open the pet management menu
-    .desc = Opens the management menu for all pets.
-ent-PetAttackTargetAction = attack target
-    .desc = Orders all pets with an attack order to attack the target.
-ent-PetInterruptAttackAction = interrupt attack
-    .desc = Orders all pets to stop aggression.
+ent-BoxMaintRoomMarker5x5 = box maintenance room marker
+    .desc = { ent-BaseRoomMarker.desc }
+ent-BoxMaintRoomMarker3x3 = { ent-BoxMaintRoomMarker5x5 }
+    .desc = { ent-BoxMaintRoomMarker5x5.desc }
+ent-BoxMaintRoomMarker4x4 = { ent-BoxMaintRoomMarker5x5 }
+    .desc = { ent-BoxMaintRoomMarker5x5.desc }
+ent-BoxMaintRoomMarker13x10 = { ent-BoxMaintRoomMarker5x5 }
+    .desc = { ent-BoxMaintRoomMarker5x5.desc }
