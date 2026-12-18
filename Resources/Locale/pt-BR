@@ -1,3 +1,2 @@
-ent-ClothingBackpackMessengerGRU = military backpack
-    .desc = A spacious backpack for Russian military special forces.
-    .suffix = GRU
+ent-ClothingBaseBindle = bindle
+    .desc = Quite acceptable if you urgently need any kind of bag.
