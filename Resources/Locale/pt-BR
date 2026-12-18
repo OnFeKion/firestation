@@ -1,2 +1,7 @@
-ent-Flare = emergency flare
-    .desc = A flare that produces a very bright light for a short while. Point the flame away from yourself.
+ent-FlashlightLantern = flashlight
+    .desc = It lights the way to freedom.
+ent-FlashlightSeclite = seclite
+    .desc = A robust flashlight used by security.
+ent-EmptyFlashlightLantern = { ent-FlashlightLantern }
+    .suffix = Empty
+    .desc = { ent-FlashlightLantern.desc }
