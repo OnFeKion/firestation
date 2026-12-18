@@ -1,4 +1,6 @@
-ent-Scp457Absorb = Absorver combustível
-    .desc = Absorve todo combustível a sua volta.
-ent-Scp457Fire = Incendiar ladrilho.
-    .desc = Incendeia o ladrilho que você está.
+ent-Scp939Mimic = Mimetismo
+    .desc = Permite SCP-939 imitar vozes e atrair presas.
+ent-Scp939Smoke = Gás amnéstico.
+    .desc = Libera uma nuvem de gás amnéstico para desorientar vitimas.
+ent-Scp939Sleep = Letargia Regenerativa
+    .desc = Permite que SCP-939 entre em letargia para curar rápidamente.
