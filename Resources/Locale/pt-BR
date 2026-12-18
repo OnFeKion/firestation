@@ -1,9 +1,6 @@
-access-overrider-window-privileged-id = Privileged ID:
-access-overrider-window-eject-button = Eject
-access-overrider-window-insert-button = Insert
-access-overrider-window-target-label = Connected device:
-access-overrider-window-no-target = No connected device
-access-overrider-window-missing-privileges = Access to this device cannot be modified. The inserted ID is missing the following privileges:
-access-overrider-window-missing-privileges-no-id = Access to this device cannot be modified. Missing the following privileges:
-access-overrider-cannot-modify-access = You do not have sufficient privileges to modify this device!
-access-overrider-out-of-range = The connected device is too far away
+access-reader-unknown-id = Unknown
+access-reader-access-label = [color=yellow]{ $access }[/color]
+access-reader-examination = Access is generally restricted to personnel with { $access } access.
+access-reader-examination-functionality-restricted = { $access } access may be required to use certain functions.
+access-reader-access-settings-modified-message = [italic]The access reader has been modified to accept personnel with { $access } access.[/italic]
+access-reader-access-settings-removed-message = [italic]The settings on the access reader have been deleted.[/italic]
