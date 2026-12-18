@@ -1,2 +1,4 @@
-location-icarus-beam = feixe de Ícaro
-location-icarus-key = chave de ícaro
+ent-CMExplosionEffectGrenade = { "" }
+    .desc = { "" }
+ent-RMCExplosionEffectGrenadeShockWave = { "" }
+    .desc = { "" }
