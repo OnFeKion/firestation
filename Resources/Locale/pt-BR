@@ -1,3 +1,4 @@
-ent-LauncherCreamPieFake = pie cannon
-    .desc = A self-defense weapon that exhausts organic targets, weakening them until they collapse. This one has been undertuned for cadets making it mostly harmless.
-    .suffix = Fake
+ent-VendingMachineRestockPaintVend = paintVend restock box
+    .desc = Slot it into your PaintVend to make the world colorful!
+ent-VendingMachineRestockInstrumentsMate = instrumentsMate restock box
+    .desc = Slot it into your InstrumentsMate to turn the world into a musical!
