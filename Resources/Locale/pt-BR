@@ -1,2 +1,2 @@
-ent-ActionSmoke = Smoke
-    .desc = Summons smoke around the user.
+ent-ActionSpawnMagicarpSpell = Summon Magicarp
+    .desc = This spell summons three Magi-Carp to your aid! May or may not turn on user.
