@@ -1,10 +1,6 @@
-ent-RandomWoodenSupport = wooden support spawner
+ent-SpawnMobXenoEasy = Xeno Spawner
+    .suffix = Easy, Random
     .desc = { ent-MarkerBase.desc }
-ent-RandomWoodenWall = wooden wall spawner
-    .desc = { ent-MarkerBase.desc }
-ent-RandomStalagmiteOrCrystal = stalagmite or crystal spawner
-    .desc = { ent-MarkerBase.desc }
-ent-RandomBrownStalagmite = brown stalagmite spawner
-    .desc = { ent-MarkerBase.desc }
-ent-RandomGreyStalagmite = grey stalagmite spawner
+ent-SpawnMobXenoHard = Xeno Spawner
+    .suffix = Hard, Random
     .desc = { ent-MarkerBase.desc }
