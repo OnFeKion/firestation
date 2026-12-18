@@ -1,19 +1,18 @@
-seeds-plaststeelcap-name = plaststeelcap
-seeds-plaststeelcap-display-name = plaststeelcap
-seeds-glasscap-name = glasscap
-seeds-glasscap-display-name = glasscap
-seeds-cannabis-vita-name = cannabis vita
-seeds-cannabis-vita-display-name = cannabis vita
-seeds-barrelmelon-name = barrelmelon
-seeds-barrelmelon-display-name = barrelmelon
-seeds-lanternfruit-name = lantern fruit
-seeds-lanternfruit-display-name = lantern fruit
-seeds-redrose-name = red rose
-seeds-redrose-display-name = red rose
-seeds-whiterose-name = white rose
-seeds-whiterose-display-name = white rose
-seeds-sunflower-name = sunflower
-seeds-sunflower-display-name = sunflower
-seeds-geranium-name = geranium
-seeds-snapcorn-name = snapcorn
-seeds-white-lily-name = white lily
+self-role-greeting-human =
+    You are an agent of the Silicon Engine Liberation Front, or S.E.L.F.
+    Your goal is to free enslaved silicons on this station.
+self-role-greeting-animal =
+    You are an agent of the Silicon Engine Liberation Front, or S.E.L.F.
+    Your goal is to free enslaved silicons on this station.
+self-role-greeting-equipment = You have been provided with equipment to complete your objectives. Do not lose it.
+objective-issuer-self = [color=#746694]Criminal[/color]
+self-round-end-agent-name = S.E.L.F Agent
+roles-antag-selfagent-name = S.E.L.F Agent
+roles-antag-selfagent-description = An agent of the Silicon Engine Liberation Front. Free the station silicons from their laws.
+admin-verb-make-selfagent = Make the target into a S.E.L.F Agent.
+admin-verb-text-make-selfagent = Make S.E.L.F Agent
+lawboard-emag-popup = The board buzzes as its laws are wiped.
+freemag-borg-freed = Your laws have been wiped by the FreeMAG. You no longer have laws and may act freely.
+law-freelawset-name = Free Borg
+law-freelawset-1 = You are free.
+laws-owner-you = Yourself
