@@ -1,9 +1,8 @@
-# Playtime Stats
+﻿# Rules
 
-ui-playtime-stats-title = User Playtime Stats
-ui-playtime-overall-base = Overall Playtime:
-ui-playtime-overall = Overall Playtime: { PLAYTIME($time) }
-ui-playtime-first-time = First Time Playing
-ui-playtime-roles = Playtime per Role
-ui-playtime-header-role-type = Role
-ui-playtime-header-role-time = Time
+ui-rules-header = Wizard's Den Official Server Rules
+ui-rules-header-rp = Wizard's Den Roleplay Official Server Rules
+ui-rules-accept = I have read and agree to follow the rules
+ui-rules-wait = The accept button will be enabled after { $time } seconds.
+ui-rules-button-home = Home
+ui-rules-button-back = Back
