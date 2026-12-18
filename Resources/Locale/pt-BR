@@ -1,6 +1,7 @@
-command-description-deletechatmessage-id = Delete a specific chat message by message ID
-command-description-nukechatmessages-usernames = Delete all of the supplied usernames' chat messages posted during this round
-command-description-nukechatmessages-userids = Delete all of the supplied userIds' chat messages posted during this round
-command-error-deletechatmessage-id-notexist = The message with the supplied ID does not exist
-command-error-nukechatmessages-usernames-usernamenotexist = Username { $username } does not exist
-command-error-nukechatmessages-usernames-usernamenomessages = UserID { $userId } has no messages to nuke
+﻿ghost-command-description = Give up on life and become a ghost.
+ghost-command-help-text =
+    The ghost command turns you into a ghost and makes the character you played permanently catatonic.
+    Please note that you cannot return to your character's body after ghosting.
+ghost-command-no-session = You have no session, you can't ghost.
+ghost-command-denied = You cannot ghost right now.
+ghost-command-error-lobby = You can't ghost right now. You are not in the game!
