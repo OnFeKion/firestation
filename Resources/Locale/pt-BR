@@ -1,2 +1,2 @@
-ent-CurtainSpawner = random curtain spawner
+ent-DecalSpawnerBase = Decal Spawner
     .desc = { ent-MarkerBase.desc }
