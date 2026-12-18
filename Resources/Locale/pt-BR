@@ -1,9 +1,9 @@
-﻿decal-placer-window-title = Decal Placer
-decal-placer-window-use-color = Custom Color
-decal-placer-window-rotation = Rotation
-decal-placer-window-zindex = Draw Depth
-decal-placer-window-enable-auto = Use Automatic Settings
-decal-placer-window-enable-snap = Snap To Tile
-decal-placer-window-enable-cleanable = Cleanable
-decal-placer-window-palette = Palette
-palette-color-picker-window-title = Palettes
+defusable-examine-defused = { CAPITALIZE(THE($name)) } is [color=lime]defused[/color].
+defusable-examine-live = { CAPITALIZE(THE($name)) } is [color=red]ticking[/color] and has [color=red]{ $time }[/color] seconds remaining.
+defusable-examine-live-display-off = { CAPITALIZE(THE($name)) } is [color=red]ticking[/color], and the timer appears to be off.
+defusable-examine-inactive = { CAPITALIZE(THE($name)) } is [color=lime]inactive[/color], but can still be armed.
+defusable-examine-bolts =
+    The bolts are { $down ->
+        [true] [color=red]down[/color]
+       *[false] [color=green]up[/color]
+    }.
