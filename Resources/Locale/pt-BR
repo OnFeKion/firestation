@@ -1,15 +1,8 @@
-﻿sensor-monitoring-window-title = Sensor Monitoring Console
+﻿### Strings for link buttons shown in the launcher's server description.
 
-sensor-monitoring-value-display =
-    { $unit ->
-        [PressureKpa] { PRESSURE($value) }
-        [PowerW] { POWERWATTS($value) }
-        [EnergyJ] { POWERJOULES($value) }
-        [TemperatureK] { TOSTRING($value, "N3") } K
-        [Ratio] { NATURALPERCENT($value) }
-        [Moles] { TOSTRING($value, "N3") } mol
-       *[Other] { $value }
-    }
-
-# ({ TOSTRING(SUB($value, 273.15), "N3") } °C)
-
+info-link-discord = Discord
+info-link-forum = Forum
+info-link-github = GitHub
+info-link-website = Website
+info-link-wiki = Wiki
+info-link-telegram = Telegram
