@@ -1,4 +1,5 @@
-ent-BloodBoil = blood Boil
-    .desc = { ent-BaseBullet.desc }
-ent-BloodBolt = blood
-    .desc = { ent-BaseBullet.desc }
+ent-SoulShard = soul shard
+    .desc = Mysterious glowing shard.
+ent-SoulShardGhost = { ent-SoulShard }
+    .suffix = Ghost Role
+    .desc = { ent-SoulShard.desc }
