@@ -1,8 +1,9 @@
-﻿# Rules
-
-ui-rules-header = Wizard's Den Official Server Rules
-ui-rules-header-rp = Wizard's Den Roleplay Official Server Rules
-ui-rules-accept = I have read and agree to follow the rules
-ui-rules-wait = The accept button will be enabled after { $time } seconds.
-ui-rules-button-home = Home
-ui-rules-button-back = Back
+server-info-rules-button = Rules
+server-info-guidebook-button = Guidebook
+server-info-discord-button = Discord
+server-info-website-button = Website
+server-info-wiki-button = Wiki
+server-info-forum-button = Forum
+server-info-telegram-button = Telegram
+server-info-report-button = Report Bugs
+server-info-credits-button = Credits
