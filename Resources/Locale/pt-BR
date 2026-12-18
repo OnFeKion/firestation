@@ -1,2 +1,2 @@
-ent-AmeJar = AME fuel jar
-    .desc = A hermetically sealed jar containing antimatter for use in an antimatter reactor.
+ent-AmePart = AME flatpack
+    .desc = A flatpack used for constructing an antimatter engine reactor.
