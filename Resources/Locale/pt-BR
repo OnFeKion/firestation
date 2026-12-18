@@ -1,6 +1,10 @@
-ent-CrateServiceCopyMachine = copy machine crate
-    .desc = { ent-CrateGenericSteel.desc }
-ent-CrateServiceCopyMachineRestock = a crate of ink and office paper
-    .desc = Printer paper with ink and office paper.
-ent-CrateServiceLoreBooks = cosmology books crate
-    .desc = A crate containing books on the structure of the world, technology, political intricacies, natural laws, and historical events.
+ent-CrateSyndicateShuttleBundle = syndicate shuttle bundle crate
+    .desc = A bundle with everything needed to assemble a syndicate shuttle, including its console board. (Some assembly required).
+ent-CrateSyndicateFriendshipBundle = friendship bundle crate
+    .desc = A bundle crate with components needed to assemble the BAL-20 "Friendship" shuttle cannon.
+ent-CrateSyndicateBullfrogBundle = bullfrog bundle crate
+    .desc = A bundle crate with components needed to assemble the EXP-3600g "Bullfrog" shuttle cannon.
+ent-CrateSyndicateLongbowBundle = longbow bundle crate
+    .desc = A bundle crate with components needed to assemble the BAL-15 "Longbow" shuttle cannon.
+ent-CrateSyndicateQuadlingBundle = quadling bundle crate
+    .desc = A bundle crate with components needed to assemble the BAL-15-4 "Quadling" shuttle cannon.
