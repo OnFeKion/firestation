@@ -1,3 +1,4 @@
-shared-interaction-system-in-range-unobstructed-cannot-reach = You can't reach there!
-interaction-system-user-interaction-cannot-reach = You can't reach there!
-interaction-rate-limit-admin-announcement = Player { $player } breached interaction rate limits. They may be using macros, auto-clickers, or a modified client. Though they may just be spamming buttons or having network issues.
+﻿smart-equip-missing-equipment-slot = You have no {$slotName} slot to interact with!
+smart-equip-empty-equipment-slot = There's nothing in your { $slotName } slot to take out!
+smart-equip-no-valid-item-slot-insert = There's no valid item slot for { THE($item) } to go into!
+smart-equip-cant-drop = You can't drop that!
