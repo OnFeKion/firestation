@@ -1,2 +1,1 @@
-jetpack-no-station = Can't use jetpacks under gravity
-jetpack-to-grid = The jetpack turns off
+getting-pulled-popup = { CAPITALIZE(THE($puller)) } begins pulling you.
