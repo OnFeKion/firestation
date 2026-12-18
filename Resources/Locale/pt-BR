@@ -1,8 +1,4 @@
-ent-UnfinishedMachineFrame = machine frame
-    .desc = A machine under construction. Needs more parts.
-    .suffix = Unfinished
-ent-MachineFrame = machine frame
-    .suffix = Ready
-    .desc = { "" }
-ent-MachineFrameDestroyed = destroyed machine frame
-    .desc = { ent-BaseStructureDynamic.desc }
+ent-BaseGateway = gateway
+    .desc = A mysterious gateway built by unknown hands, it allows for faster than light travel to far-flung locations.
+ent-Gateway = { ent-BaseGateway }
+    .desc = { ent-BaseGateway.desc }
