@@ -1,2 +1,2 @@
-ent-TraitorDMRedemptionMachineSpawner = PDA Redemption Machine Spawner
+ent-SpawnPointWizard = wizard
     .desc = { ent-MarkerBase.desc }
