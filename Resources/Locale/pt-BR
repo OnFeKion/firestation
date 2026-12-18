@@ -1,2 +1,5 @@
-ent-MachineMaterialSilo = material silo
-    .desc = An advanced machine, capable of using bluespace technology to transmit materials to nearby machines.
+ent-SmartFridge = SmartFridge
+    .desc = A refrigerated storage unit for keeping items cold and fresh.
+ent-SmartFridgeMedical = { ent-SmartFridge }
+    .suffix = Medical
+    .desc = { ent-SmartFridge.desc }
