@@ -1,2 +1,2 @@
-ent-AssaultOps = { ent-BaseGameRule }
-    .desc = { ent-BaseGameRule.desc }
+ent-SpawnPointAssaultOps = assaultops
+    .desc = { ent-MarkerBase.desc }
