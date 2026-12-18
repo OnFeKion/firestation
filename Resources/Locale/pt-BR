@@ -1,1 +1,2 @@
-ent-Scp3008TeleportTrigger = SCP-3008 teleport trigger
+ent-SpawnMobRoomba = roomba spawner
+    .desc = { ent-MarkerBase.desc }
