@@ -1,8 +1,4 @@
-﻿# Bomb planting strings
-
-comp-sticky-start-stick-bomb = You start planting the bomb...
-comp-sticky-success-stick-bomb = You planted the bomb
-comp-sticky-start-unstick-bomb = You start carefully removing the bomb...
-comp-sticky-success-unstick-bomb = You removed the bomb
-# General strings
-comp-sticky-unstick-verb-text = Unstick
+dump-verb-name = Dump out on ground
+dump-disposal-verb-name = Dump out into { $unit }
+dump-placeable-verb-name = Dump out onto { $surface }
+dump-smartfridge-verb-name = Restock into { $unit }
