@@ -1,6 +1,4 @@
-ent-KvassTank = { ent-StorageTank }
-    .suffix = Empty
-    .desc = { ent-StorageTank.desc }
-ent-KvassTankFull = { ent-KvassTank }
-    .suffix = Full
-    .desc = { ent-KvassTank.desc }
+ent-TableAbductor = alien table
+    .desc = Literally the sturdiest thing you have ever seen.
+ent-TableArtifact = { ent-Table }
+    .desc = { ent-Table.desc }
