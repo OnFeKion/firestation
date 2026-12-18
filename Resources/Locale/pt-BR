@@ -1,6 +1,2 @@
-ent-BaseSpeedLoaderPistol = speed loader (.35 auto)
-    .desc = { ent-BaseItem.desc }
-ent-SpeedLoaderPistol = speed loader (.35 auto)
-    .desc = { ent-BaseSpeedLoaderPistol.desc }
-ent-SpeedLoaderPistolPractice = speed loader (.35 auto practice)
-    .desc = { ent-BaseSpeedLoaderPistol.desc }
+ent-SpeedLoaderLightRifle = speed loader (.30 rifle)
+    .desc = 5-round 'stripper clip' for quickly reloading the Kardashev-Mosin. Holds 5 rounds of .30 rifle.
