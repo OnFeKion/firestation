@@ -1,2 +1,2 @@
-gas-vent-pump-uvlo = It is in [color=red]under-pressure lock out[/color].
-gas-vent-pump-release-lockout = Release pressure lock out
+# Examine Text
+gas-volume-pump-system-examined = The pump is set to [color={ $statusColor }]{ $rate } liters/sec[/color].
