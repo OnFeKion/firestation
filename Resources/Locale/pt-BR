@@ -1,36 +1,21 @@
-# you shouldn't be creating new hints for every effect/trigger
-# try and reuse them so that a hint isn't a dead giveaway. -emo
-
-artifact-effect-hint-mental = Cerebral influence
-artifact-effect-hint-environment = Environmental disruption
-artifact-effect-hint-electrical-interference = Electrical interference
-artifact-effect-hint-displacement = Metaphysical displacement
-artifact-effect-hint-creation = Matter creation
-artifact-effect-hint-consumption = Energy consumption
-artifact-effect-hint-release = Energy release
-artifact-effect-hint-biochemical = Biochemical disruption
-artifact-effect-hint-destruction = Station-wide destruction
-artifact-effect-hint-gun = Small entity accelerator
-artifact-effect-hint-multitool = Utility conglomerate
-artifact-effect-hint-storage = Internal chamber
-artifact-effect-hint-drill = Serrated rotator
-artifact-effect-hint-soap = Lubricated surface
-artifact-effect-hint-communication = Long-distance communication
-artifact-effect-hint-phasing = Structural phasing
-artifact-effect-hint-sentience = Neurological activity
-artifact-effect-hint-polymorph = Transmogrificational activity
-artifact-effect-hint-magnet = Magnetic waves
-artifact-effect-hint-visual = Visual distortions
-
-### Description hints
-
-xenoarch-trigger-examine-wrenching = There's a loose bit spinning around.
-xenoarch-trigger-examine-prying = There's a panel coming up from the surface.
-xenoarch-trigger-examine-screwing = There's a raised section with a small inset on it.
-xenoarch-trigger-examine-pulsing = An exposed diode pokes out of the artifact's surface.
-xenoarch-trigger-examine-timer = Carvings and scratches cover the surface... You can just barely make out a number: [italic]{ $time }[/italic]
-
-### Effects hints
-
-xenoarch-effect-puddle = Produces puddle of following reagents: { $reagent }
-xenoarch-effect-foam = Produces foam of following reagents: { $reagent }
+badfeeling-artifact-1 = Something doesn't feel right.
+badfeeling-artifact-2 = You get a strange feeling in your gut.
+badfeeling-artifact-3 = Your instincts are trying to warn you about something.
+badfeeling-artifact-4 = Someone just walked over your grave.
+badfeeling-artifact-5 = There's a strange feeling in the air.
+badfeeling-artifact-6 = There's a strange smell in the air.
+badfeeling-artifact-7 = The tips of your fingers feel tingly.
+badfeeling-artifact-8 = You feel witchy.
+badfeeling-artifact-9 = You have a terrible sense of foreboding.
+badfeeling-artifact-10 = You've got a bad feeling about this.
+badfeeling-artifact-11 = Your scalp prickles.
+badfeeling-artifact-12 = The light seems to flicker.
+badfeeling-artifact-13 = The shadows seem to lengthen.
+badfeeling-artifact-14 = The walls are getting closer.
+badfeeling-artifact-15 = Something is wrong.
+badfeeling-artifact-drastic-1 = Someone's trying to kill you!
+badfeeling-artifact-drastic-2 = There's something out there!
+badfeeling-artifact-drastic-3 = What's happening to you?
+badfeeling-artifact-drastic-4 = OH GOD!
+badfeeling-artifact-drastic-5 = HELP ME!
+badfeeling-artifact-drastic-6 = You've got to get out of here!
