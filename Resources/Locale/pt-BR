@@ -1,2 +1,2 @@
-ent-hoverentity = hover entity
-    .desc = { "" }
+ent-MapText = map text
+    .desc = { ent-MarkerBase.desc }
