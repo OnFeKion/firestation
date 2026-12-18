@@ -1,8 +1,8 @@
-ent-SurgeryAmputation = amputation
-    .desc = Surgical removal of a limb.
-ent-SurgeryAmputationHead = amputation
-    .desc = Surgical removal of a head.
-ent-SurgeryAmputationSlime = { ent-SurgeryAmputation }
-    .desc = { ent-SurgeryAmputation.desc }
-ent-SurgeryAmputationHeadSlime = { ent-SurgeryAmputationHead }
-    .desc = { ent-SurgeryAmputationHead.desc }
+ent-SurgeryLimbAttachmentStep = attach a limb
+    .desc = { ent-SurgeryStepBase.desc }
+ent-SurgeryStepRejoinNerves = rejoin Nerves
+    .desc = { ent-SurgeryStepBase.desc }
+ent-SurgeryStepRejoinBloodVessels = rejoin Blood Vessels
+    .desc = { ent-SurgeryStepBase.desc }
+ent-SurgeryStepRestoreCartilage = restore Cartilage
+    .desc = { ent-SurgeryStepBase.desc }
