@@ -1,4 +1,4 @@
-ent-BaseMobDwarf = Urist McHands The Dwarf
+ent-BaseMobGingerbread = Urist McCookie
     .desc = { ent-BaseMobSpeciesOrganic.desc }
-ent-MobDwarfDummy = { ent-BaseSpeciesDummy }
+ent-MobGingerbreadDummy = { ent-BaseSpeciesDummy }
     .desc = { ent-BaseSpeciesDummy.desc }
