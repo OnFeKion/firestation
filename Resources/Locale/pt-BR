@@ -1,42 +1,42 @@
-job-name-scp049 = SCP-049 "Plague Doctor"
-job-description-scp049 = An enigmatic humanoid in a robe who believes himself to be a doctor. His touch is deadly, and his goal is to "cure" humanity.
-job-name-scp082 = SCP-082 "Fernand the Cannibal"
-job-description-scp082 = A giant with exquisite manners and a taste for human flesh. Enjoys telling stories before feasting.
-job-name-scp096 = SCP-096 "The Shy Guy"
-job-description-scp096 = An extremely dangerous creature that reacts to being looked at. If someone sees his face, the victim is doomed.
-job-name-scp106 = SCP-106 "The Old Man"
-job-description-scp106 = An old, decaying monster emerging from corrosive portals. Hunts victims with sadistic cruelty.
-job-name-scp173 = SCP-173 "The Sculpture"
-job-description-scp173 = A sculpture that kills when visual contact is broken. Fast, silent, and deadly if you blink.
-job-name-scp247 = SCP-247 «Harmless kitten»
-job-description-scp247 = A predatory, cunning creature—looking like a cat, but in reality a tiger.
-job-name-scp457 = SCP-457 «Burning Man»
-job-description-scp457 = A person who is constantly burning and requires fuel to stay in shape.
-job-name-scp939 = SCP-939 "With Many Voices"
-job-description-scp939 = Sightless, predatory creatures, attracting victims with the voices of previous victims. Ideal for stealth attacks in the dark.
-job-name-scp999 = SCP-999 "The Tickle Monster"
-job-description-scp999 = A friendly, gelatinous entity that causes boundless joy and laughter. Able to relieve stress and cure depression.
-job-name-scp3288-alpha = SCP-3288-Alpha "The Aristocrats"
-job-description-scp3288-alpha = A luxurious giant in the rags of the Habsburgs former glory. Arrogant, cruel, and ready to devour anyone they deem an "inferior creature."
-job-name-scp007 = SCP-007 «Abdominal Planet»
-job-description-scp007 = A good young man with a replica of the Earth in his stomach. He is completely indifferent to this.
-job-name-scp0192 = SCP-019-2 «The Monster Pot»
-job-description-scp0192 = An extremely aggressive creature that emerges from SCP-019.
-job-name-scp208 = SCP-208 «Bes»
-job-description-scp208 = A kind-hearted Egyptian deity who endlessly wishes only goodness and happiness for people.
-job-name-scp492 = SCP-492 «Animated Cloth Dummy»
-job-description-scp492 = A hardworking animated doll who used to be a prop in an abandoned pirate-themed amusement park.
-job-name-scp527 = SCP-527 «Mr. Fish»
-job-description-scp527 = Mr. Fish - one of the Little Misters in Dr. Wondertainment's collection. He has a fish head instead of a human head... That's all.
-job-name-scp1589 = SCP-1589 «Roman Anthropophagus»
-job-description-scp1589 = An obedient and calm giant who carries out any orders.
-job-name-scp2020 = SCP-2020 «Cliche, Right?»
-job-description-scp2020 = A talkative and tiresome green humanoid with obvious visual similarities to the «Greys».
-job-name-scp3199 = SCP-3199 «Humans, Refuted»
-job-description-scp3199 = Incredibly ugly and aggressive creatures with a great desire to reproduce.
-job-name-scp3288 = SCP-3288 "The Aristocrats"
-job-description-scp3288-servant = A lower-class individual of the realm, bound to obey their masters. Organize feasts and balls, cook human flesh, and entertain the aristocrats.
-job-description-scp3288-knight = A defender of the Habsburg dynasty. Patrol the territory, protect purebred individuals, and ruthlessly destroy outsiders.
-job-description-scp3288-aristocrat = An influential mutant with sadistic tendencies. Devour human flesh, issue orders to servants, and enjoy yourself.
-job-name-scp4449 = SCP-4449 «Daisuke Kawamoto, Legendary Slayer of Evil»
-job-description-scp4449 = A samurai scarecrow that embodies the spirit of a brave Japanese warrior.
+scp106-dimension-shift-alarm-announcement =
+    EMERGENCY ANNOUNCEMENT TO FACILITY PERSONNEL!
+    
+    Multiple breaches of stable reality have been detected. The number of dragged subjects exceeds the acceptable threshold.
+    Probability of spatial collapse is 95%. Zone isolation does not guarantee safety. Normality will destabilize in { $time }
+    
+    INCIDENT CLASSIFICATION: DIMENSIONAL SHIFT
+    
+    Do not respond to their voices.
+scp106-many-humans-in-backrooms-alarm-announcement =
+    COUNTDOWN STARTED!!
+    
+    { $time } until phase collapse
+    SCP-106 is violating the boundaries of the known. Reality is losing its grip
+    
+    Evacuate the survivors. Close your eyes
+    Do not breathe
+scp106-dimension-shift-averted-announcement =
+    Anomalous SCP-106 activity has been localized.
+    Spatial parameters have been stabilized. Reality has been restored. The critical number of missing subjects has been normalized.
+    
+    Listen to the silence, while it still belongs to you.
+scp106-dimension-shift-passed-alarm-announcement =
+    Reality has held
+    
+    All rifts are sealed. The continuum is secured with reality anchors. The merging of worlds has been prevented.
+    The complex remains within the space known to us.
+    
+    Personnel, you have done the impossible.
+    But remember: cracks can reappear. Be prepared.
+dimensional-shift-start-alarm-announcement =
+    ‼ PROTOCOL DIMENSIONAL SHIFT INITIATED ‼
+    CONTAINMENT BREACH
+    
+    Rifts are consuming the structure of the complex. Local geometry is destroyed.
+    Spatial isolation is impossible.
+    
+    CONTACT WITH PRIMARY REALITY LOST.
+    RESIDUAL PERCEPTIONS DO NOT CONFORM TO ACCEPTABLE COGNITIVE PATTERNS.
+    
+    THREE-LEVEL DETONATION ACTIVATED.
+    SAFETY WILL BE ACHIEVED AT AN ABSOLUTE PRICE
