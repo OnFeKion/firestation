@@ -1,5 +1,4 @@
-# AirlockBolted
-construction-examine-condition-airlock-bolt = First, bolt the { $entityName }.
-construction-examine-condition-airlock-unbolt = First, unbolt the { $entityName }.
-construction-step-condition-airlock-bolt = It must be bolted.
-construction-step-condition-airlock-unbolt = It must be unbolted.
+construction-examine-condition-all-wires-cut = All of its wires must be cut.
+construction-examine-condition-all-wires-intact = All of its wires must be intact.
+construction-guide-condition-all-wires-cut = All of its wires must be cut.
+construction-guide-condition-all-wires-intact = All of its wires must be intact.
