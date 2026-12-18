@@ -1,8 +1,4 @@
-ent-Scp173Blind = Cegar
-    .desc = Cegue todos na sua visão por 6 segundos.
-ent-Scp173Clog = Obstruir Ladrilho
-    .desc = Quanto mais, melhor.
-ent-Scp173DamageStructure = Dessacrar
-    .desc = De um pequeno dano a todas as estruturas próximas.
-ent-Scp173FastMovement = Avançar
-    .desc = Uma investida rápida sobre uma curta distância. Qualquer humano em seu caminho vai morrer.
+ent-Scp208Shield = Escudo físico
+    .desc = Você cria uma barreira poderosa em frente de seu oponente.
+ent-Scp208Heal = Tratamento dos deuses.
+    .desc = Você se foca em sua habilidade de cura, curando uma pessoa em específico.
