@@ -1,19 +1,14 @@
-### Locale for wielding items; i.e. two-handing them
+### UI
 
-wieldable-verb-text-wield = Wield
-wieldable-verb-text-unwield = Unwield
-wieldable-component-successful-wield = You wield { THE($item) }.
-wieldable-component-failed-wield = You unwield { THE($item) }.
-wieldable-component-successful-wield-other = { CAPITALIZE(THE($user)) } wields { THE($item) }.
-wieldable-component-failed-wield-other = { CAPITALIZE(THE($user)) } unwields { THE($item) }.
-wieldable-component-blocked-wield = { CAPITALIZE(THE($blocker)) } blocks you from wielding { THE($item) }.
-wieldable-component-no-hands = You don't have enough hands!
-wieldable-component-not-enough-free-hands =
-    { $number ->
-        [one] You need a free hand to wield { THE($item) }.
-       *[other] You need { $number } free hands to wield { THE($item) }.
-    }
-wieldable-component-not-in-hands = { CAPITALIZE(THE($item)) } isn't in your hands!
-wieldable-component-requires = { CAPITALIZE(THE($item)) } must be wielded!
-gunwieldbonus-component-examine = This weapon has improved accuracy when wielded.
-gunrequireswield-component-examine = This weapon can only be fired when wielded.
+# Shown when examining the window. Each entry represents the window's health condition
+comp-window-damaged-1 = It looks fully intact.
+comp-window-damaged-2 = It has a few scratches.
+comp-window-damaged-3 = It has a few small cracks.
+comp-window-damaged-4 = [color=yellow]It has several big cracks running along its surface.[/color]
+comp-window-damaged-5 = [color=orange]It has deep cracks across multiple layers.[/color]
+comp-window-damaged-6 = [color=red]It's extremely cracked and on the verge of shattering.[/color]
+
+### Interaction Messages
+
+# Shown when knocking on a window
+comp-window-knock = *knock knock*
