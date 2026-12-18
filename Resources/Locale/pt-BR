@@ -1,3 +1,6 @@
-ent-ClothingEyesNVDHighMtf = MTF visor
-    .desc = A special, expensive visor for mobile task forces. It includes a night vision device, medical and security equipment, as well as a Obscure system against SCP-096.
-    .suffix = MTF | All
+ent-ClothingEyesBaseScp082 = huge glasses
+    .desc = Enormous, fogged glasses. Someone had chewed the temples quite a bit.
+    .suffix = SCP-082
+ent-ClothingEyesGlassesScp082 = { ent-ClothingEyesBaseScp082 }
+    .desc = { ent-ClothingEyesBaseScp082.desc }
+    .suffix = SCP-082
