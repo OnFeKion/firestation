@@ -1,5 +1,2 @@
-ent-LootSpawnerIndustrialFluff = industrial fluff spawner
-    .desc = { ent-MarkerBase.desc }
-ent-LootSpawnerIndustrial = industrial loot spawner
-    .suffix = Tools + Materials
+ent-RandomInstruments = random instruments spawner
     .desc = { ent-MarkerBase.desc }
