@@ -1,2 +1,4 @@
-ent-ClothingMaskGaiter = neck gaiter
-    .desc = For the agent wanting to keep a low profile whilst concealing their identity. Has a small respirator to be used with internals.
+ent-MindRoleAssaultOperative = assault Operative Role
+    .desc = { ent-BaseMindRoleAntag.desc }
+ent-MindRoleAssaultCommander = assault Commander Role
+    .desc = { ent-MindRoleNukeops.desc }
