@@ -1,2 +1,6 @@
-ent-NocturineHypo = nocturine hypo
-    .desc = A self-refilling injector for rapid administration of nocturine to victms.
+ent-AccessBreakerUnlimited = authentication disruptor
+    .desc = A hacked access configurator, specialized to unlock and erase access from digital locks.
+    .suffix = Unlimited
+ent-AccessBreaker = { ent-AccessBreakerUnlimited }
+    .suffix = Limited
+    .desc = { ent-AccessBreakerUnlimited.desc }
