@@ -1,13 +1,6 @@
-# Markers
-location-beacon = beacon
-# Mobs
-location-nar-sie = Nar'Sie
-location-ratvar = Ratvar
-location-mothership-core = Mothership Core
-# Objects
-location-tesla-ball = tesla ball
-location-singularity = singularity
-location-powersink = powersink
-location-immovable-rod = immovable rod
-location-nuke-disk = nuke disk
-location-nuclear-bomb = nuclear bomb
+melee-inject-failed-hardsuit = Your { $weapon } cannot inject through hardsuits!
+melee-balloon-pop = { CAPITALIZE(THE($balloon)) } popped!
+melee-weapon-dealt-no-damage = { CAPITALIZE(THE($weapon)) } is not damaging { THE($target) }!
+melee-self-weapon-dealt-no-damage = You are not damaging { THE($target) }!
+# MeleeBatteryHitsLeftSystem
+examine-battery-hits-left = It has enough charge for [color={ $color }]{ $count }[/color] hits.
