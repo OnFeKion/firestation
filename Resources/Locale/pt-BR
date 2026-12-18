@@ -1,6 +1,2 @@
-ent-SpawnPointGhostFoliant = ghost role spawn point
-    .suffix = Foliant
-    .desc = { ent-MarkerBase.desc }
-ent-SpawnPointGhostCarpQueen = { ent-SpawnPointGhostFoliant }
-    .suffix = Carp queen
+ent-RandomIan = random ian spawner
     .desc = { ent-MarkerBase.desc }
