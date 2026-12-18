@@ -1,31 +1,38 @@
-## Guardian host specific
+﻿guidebook-reagent-effect-description =
+    {$quantity ->
+        [0] {""}
+        *[other] If there is at least {$quantity}u {$reagent},{" "}
+    }{$chance ->
+        [1] { $effect }
+        *[other] Has a { NATURALPERCENT($chance, 2) } chance to { $effect }
+    }{ $conditionCount ->
+        [0] .
+        *[other] {" "}when { $conditions }.
+    }
 
-guardian-created = You feel... Haunted.
-guardian-already-present-invalid-creation = You are NOT re-living that haunting experience!
-guardian-no-actions-invalid-creation = You don't have the ability to host a guardian!
-guardian-activator-invalid-target = { CAPITALIZE(THE($entity)) } is incapable of hosting a guardian!
-guardian-no-soul = Your guardian has no soul.
-guardian-available = Your guardian now has a soul.
-guardian-inside-container = There's no room to release your guardian!
-
-## Injector specific
-
-guardian-injector-empty-invalid-creation = The injector is spent.
-guardian-injector-empty-examine = [color=#ba1919]The injector is spent.[/color]
-
-## Guardian deck specific
-
-guardian-deck-invalid-creation = The deck can only provide one guardian at a time!
-guardian-deck-used-examine = [color=#ba1919]The deck's magic has been used up.[/color]
-
-## Guardian entity specific
-
-guardian-entity-recall = The guardian vanishes into thin air!
-guardian-entity-taking-damage = Your guardian is taking damage!
-
-## Health warnings
-
-guardian-host-critical-warn = YOUR HOST IS WOUNDED!
-guardian-host-death-warn = YOUR FORM SUCCUMBS TO NONEXISTENCE!
-guardian-death-warn = YOUR BODY IS PIERCED BY SUBATOMIC PAIN AS IT DISINTEGRATES!
-guardian-attack-host = You cannot attack your host.
+guidebook-reagent-name = [bold][color={ $color }]{ CAPITALIZE($name) }[/color][/bold]
+guidebook-reagent-recipes-header = Recipe
+guidebook-reagent-recipes-reagent-display = [bold]{ $reagent }[/bold] \[{ $ratio }\]
+guidebook-reagent-sources-header = Sources
+guidebook-reagent-sources-ent-wrapper = [bold]{ $name }[/bold] \[1\]
+guidebook-reagent-sources-gas-wrapper = [bold]{ $name } (gas)[/bold] \[1\]
+guidebook-reagent-effects-header = Effects
+guidebook-reagent-effects-metabolism-stage-rate = [bold]{ $stage }[/bold] [color=gray]({ $rate } units per second)[/color]
+guidebook-reagent-effects-metabolite-item = { $reagent } at a rate of { NATURALPERCENT($rate, 2) }
+guidebook-reagent-effects-metabolites = Metabolizes into { $items }.
+guidebook-reagent-plant-metabolisms-header = Plant Metabolism
+guidebook-reagent-plant-metabolisms-rate = [bold]Plant Metabolism[/bold] [color=gray](1 unit every 3 seconds as base)[/color]
+guidebook-reagent-physical-description = [italic]Seems to be { $description }.[/italic]
+guidebook-reagent-recipes-mix-info =
+    { $minTemp ->
+        [0]
+            { $hasMax ->
+                [true] { CAPITALIZE($verb) } below { NATURALFIXED($maxTemp, 2) }K
+               *[false] { CAPITALIZE($verb) }
+            }
+       *[other]
+            { CAPITALIZE($verb) } { $hasMax ->
+                [true] between { NATURALFIXED($minTemp, 2) }K and { NATURALFIXED($maxTemp, 2) }K
+               *[false] above { NATURALFIXED($minTemp, 2) }K
+            }
+    }
