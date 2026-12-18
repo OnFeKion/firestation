@@ -1,2 +1,6 @@
-ent-NodeScanner = node scanner
-    .desc = The archeologist's friend, able to identify the node of an artifact with only a single scan.
+ent-SimpleXenoArtifact = { ent-BaseXenoArtifact }
+    .suffix = Simple
+    .desc = { ent-BaseXenoArtifact.desc }
+ent-MediumXenoArtifact = { ent-BaseXenoArtifact }
+    .suffix = Medium
+    .desc = { ent-BaseXenoArtifact.desc }
