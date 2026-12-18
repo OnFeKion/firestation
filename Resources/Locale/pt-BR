@@ -1,2 +1,6 @@
 # Examine Text
-gas-thermomachine-system-examined = The { $machineName } thermostat is set to [color={ $tempColor }]{ $temp } K[/color].
+gas-valve-system-examined =
+    The valve is [color={ $statusColor }]{ $open ->
+        [true] open
+       *[false] closed
+    }[/color].
