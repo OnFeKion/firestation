@@ -1,4 +1,2 @@
-ent-ClothingBackpackSatchelIAAFilled = { ent-ClothingBackpackSatchel }
-    .desc = { ent-ClothingBackpackSatchel.desc }
-ent-ClothingBackpackSatchelPsychologistFilled = { ent-ClothingBackpackSatchelMedical }
-    .desc = { ent-ClothingBackpackSatchelMedical.desc }
+ent-BookBusido = bushido: Selected Chapters
+    .desc = A handbook for samurai, otaku, and armchair generals.
