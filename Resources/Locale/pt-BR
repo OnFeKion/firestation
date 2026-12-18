@@ -1,2 +1,2 @@
-ent-FloorWaterEntity = water
-    .desc = A real thirst quencher.
+ent-VirtualBeamEntityController = BEAM ENTITY YOU SHOULD NOT SEE THIS
+    .desc = { "" }
