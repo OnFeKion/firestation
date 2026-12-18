@@ -1,8 +1,2 @@
-## UI
-
-ui-mailing-unit-window-title-tagged = { $tag } mailing unit
-ui-mailing-unit-window-title = { CAPITALIZE($name) }
-ui-mailing-unit-button-flush = Send
-ui-mailing-unit-destination-select-label = Select a destination:
-ui-mailing-unit-self-reference-label = This unit:
-ui-mailing-unit-target-label = Destination:
+tube-connections-command-description = Shows all the directions that a tube can connect in.
+tube-connections-command-help-text = Usage: { $command } <entityUid>
