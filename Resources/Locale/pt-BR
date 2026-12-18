@@ -1,2 +1,2 @@
-ent-AssaultOpsPDA = passenger PDA
-    .desc = Why isn't it gray?
+ent-PinpointerIcarus = pinpointer
+    .desc = { ent-PinpointerBase.desc }
