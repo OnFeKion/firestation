@@ -1,4 +1,2 @@
-ent-BaseSpeedLoaderCap = cap gun loader
+ent-WeaponProtoKineticAcceleratorBase = { ent-BaseItem }
     .desc = { ent-BaseItem.desc }
-ent-SpeedLoaderCap = cap gun loader
-    .desc = { ent-BaseSpeedLoaderCap.desc }
