@@ -1,6 +1,4 @@
-ent-RandomPosterAny = random poster spawner
+ent-PottedPlantRandom = random potted plant spawner
     .desc = { ent-MarkerBase.desc }
-ent-RandomPosterContraband = random contraband poster spawner
-    .desc = { ent-MarkerBase.desc }
-ent-RandomPosterLegit = random legit poster spawner
+ent-PottedPlantRandomPlastic = random plastic potted plant spawner
     .desc = { ent-MarkerBase.desc }
