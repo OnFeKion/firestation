@@ -1,2 +1,6 @@
-ent-Scp059Crystal = Infectar ladrilho
-    .desc = Você deixa um pedaço de mineral no chão.
+ent-Scp096CryOut = Emitir grito lúgubre
+    .desc = Através de tuas lágrimas, deixas escapar um grito capaz de danificar estruturas visíveis próximas. Use-o para criar fendas em sua célula de contenção e escapar.
+ent-Scp096FaceSkinRip = Arrancar face
+    .desc = Você gradualmente arranca a pele de tua face, exibindo o seu "eu" odioso. Quando tua face torna-se sangrentamente indistinguível, você ganhará a habilidade de abrir portas blindadas, escotilhas e atacar humanos. E ninguém será capaz de ver tua face novamente, a menos que regenere!
+ent-Scp096SitDown = Sentar-se
+    .desc = Você se senta em uma pose taciturna.
