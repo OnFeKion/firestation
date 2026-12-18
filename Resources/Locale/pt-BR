@@ -1,3 +1,4 @@
-﻿cmd-showgunspread-desc = Shows gun spread overlay for debugging.
-cmd-showgunspreade-help = Usage: showgunspread
-cmd-showgunspread-status = Set spread overlay to { $status }.
+cmd-showhealthbars-desc = Toggles health bars above mobs.
+cmd-showhealthbars-help = Usage: showhealthbars [<DamageContainerId>]
+cmd-showhealthbars-notify-enabled = Enabled health overlay for DamageContainers: { $args }.
+cmd-showhealthbars-notify-disabled = Disabled health overlay.
