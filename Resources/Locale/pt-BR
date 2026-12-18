@@ -1,9 +1,4 @@
-forensic-residue = { LOC($adjective) } residue
-forensic-residue-colored = { LOC($adjective) } { LOC($color) } residue
-residue-unknown = unknown
-residue-slippery = slippery
-residue-green = green
-residue-blue = blue
-residue-red = red
-residue-grey = grey
-residue-brown = brown
+all-at-once-title = All at once
+all-at-once-description = It's just not your day...
+aller-at-once-title = Aller at once
+aller-at-once-description = You have fucked up now. You *have* fucked up now.
