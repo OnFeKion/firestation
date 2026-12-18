@@ -1,4 +1,4 @@
-ent-BaseMobHuman = Urist McHands
+ent-BaseMobMoth = Urist McFluff
     .desc = { ent-BaseMobSpeciesOrganic.desc }
-ent-MobHumanDummy = { ent-BaseSpeciesDummy }
+ent-MobMothDummy = { ent-BaseSpeciesDummy }
     .desc = { ent-BaseSpeciesDummy.desc }
