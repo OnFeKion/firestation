@@ -1,5 +1,6 @@
-location-artillery-240mm-he-payload = Munição HE de 240mm
-location-artillery-240mm-tactical-nuke = Munição Tipo Bomba Nuclear Tática de 240mm
-location-artillery-240mm-cluster-payload = Munição Cluster de 240mm
-location-artillery-120mm-rocket-payload = Munição Propelida a Foguete de 120mm
-location-artillery-60mm-rocket-payload = Munição Propelida a Foguete de 60mm
+butcherable-different-tool = Você vai precisar de outra ferramenta para carnear {THE($target)}.
+butcherable-knife-butchered-success = Você carneou { THE($target) } com { THE($knife) }.
+butcherable-need-knife = Use um objeto afiado para carnear { THE($target) }.
+butcherable-not-in-container = { CAPITALIZE( THE($target)) } não pode estar em um container.
+butcherable-mob-isnt-dead = Necessita estar morto.
+butcherable-verb-name = Carnear
