@@ -1,4 +1,10 @@
-ent-ClothingUnderSocksBee = bee socks
-    .desc = Make them loins buzz!
-ent-ClothingUnderSocksCoder = coder socks
-    .desc = It's time to code sisters!!11!
+ent-UnsensoredClothingUniformBase = { ent-Clothing }
+    .desc = { ent-Clothing.desc }
+ent-UnsensoredClothingUniformSkirtBase = { ent-UnsensoredClothingUniformBase }
+    .desc = { ent-UnsensoredClothingUniformBase.desc }
+ent-ClothingUniformBase = { ent-UnsensoredClothingUniformBase }
+    .desc = { ent-UnsensoredClothingUniformBase.desc }
+ent-ClothingUniformSkirtBase = { ent-ClothingUniformBase }
+    .desc = { ent-ClothingUniformBase.desc }
+ent-ClothingUniformCommand = { ent-ClothingUniformBase }
+    .desc = { ent-ClothingUniformBase.desc }
