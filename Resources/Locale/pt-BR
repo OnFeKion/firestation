@@ -1,4 +1,6 @@
-comp-gas-pump-ui-pump-set-rate = Set
-comp-gas-pump-ui-pump-set-max = Max
-comp-gas-pump-ui-pump-output-pressure = Output Pressure (kPa):
-comp-gas-pump-ui-pump-transfer-rate = Transfer Rate (L/s):
+﻿comp-gas-thermomachine-ui-title-freezer = Freezer
+comp-gas-thermomachine-ui-title-heater = Heater
+comp-gas-thermomachine-ui-temperature = Temperature (K):
+gas-thermo-component-upgrade-heating = maximum temperature
+gas-thermo-component-upgrade-cooling = minimum temperature
+gas-thermo-component-upgrade-heat-capacity = heat capacity
