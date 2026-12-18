@@ -1,2 +1,2 @@
-ent-RandomSoap = random soap spawner
+ent-RandomBoard = random board spawner
     .desc = { ent-MarkerBase.desc }
