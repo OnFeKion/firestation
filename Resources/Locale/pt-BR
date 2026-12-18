@@ -1,4 +1,2 @@
-ent-InventoryBase = { "" }
-    .desc = { "" }
-ent-StripableInventoryBase = { ent-InventoryBase }
-    .desc = { ent-InventoryBase.desc }
+ent-LoadoutDummyCandles = three candles
+    .desc = A set of three colorful candles for secret rituals!
