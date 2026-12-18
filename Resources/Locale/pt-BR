@@ -1,5 +1,6 @@
-delete-entities-with-component-command-description = Deletes entities with the specified components.
-delete-entities-with-component-command-help-text =
-    Usage: deleteewc <componentName_1> <componentName_2> ... <componentName_n>
-    Deletes any entities with the components specified.
-delete-entities-with-component-command-deleted-components = Deleted { $count } entities
+# erase
+cmd-erase-desc = Erase a player's entity if it exists and all their chat messages
+cmd-erase-help = erase <Username of User Id>
+cmd-erase-invalid-args = Invalid number of arguments
+cmd-erase-player-not-found = Player not found
+cmd-erase-player-completion = <Username>
