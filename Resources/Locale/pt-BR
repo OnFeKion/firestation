@@ -1,4 +1,2 @@
-ent-NanotrasenPrison = { ent-BaseStation }
-    .desc = { ent-BaseStation.desc }
-ent-DevStation = { ent-BaseStation }
-    .desc = { ent-BaseStation.desc }
+ent-BarberPole = barber's pole
+    .desc = The blue-red-white spinning cylinder at the overseas hairdressers.
