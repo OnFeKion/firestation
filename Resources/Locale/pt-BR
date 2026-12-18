@@ -1,6 +1,6 @@
-ent-Scp939Mimic = Mimetismo
-    .desc = Permite SCP-939 imitar vozes e atrair presas.
-ent-Scp939Smoke = Gás amnéstico.
-    .desc = Libera uma nuvem de gás amnéstico para desorientar vitimas.
-ent-Scp939Sleep = Letargia Regenerativa
-    .desc = Permite que SCP-939 entre em letargia para curar rápidamente.
+ent-Scp999Wallify = Torne-se uma parede
+    .desc = Você altera sua forma, tornando-se algo parecido a uma parede.
+ent-Scp999Rest = Deitar-se e descansar
+    .desc = Você adormece.
+ent-Scp999Affection = Abraços
+    .desc = Envolva o alvo em um abraço, recuperando uma pequena quantidade de vida.
