@@ -1,16 +1,18 @@
-round-end-summary-window-title = Round End Summary
-round-end-summary-window-round-end-summary-tab-title = Round Information
-round-end-summary-window-player-manifest-tab-title = Player Manifest
-round-end-summary-window-round-id-label = Round [color=white]#{ $roundId }[/color] has ended.
-round-end-summary-window-gamemode-name-label = The game mode was [color=white]{ $gamemode }[/color].
-round-end-summary-window-duration-label = It lasted for [color=yellow]{ $hours } hours, { $minutes } minutes, and { $seconds } seconds.
-round-end-summary-window-player-info-if-observer-text = [color=gray]{ $playerOOCName }[/color] was [color=lightblue]{ $playerICName }[/color], an observer.
-round-end-summary-window-player-info-if-not-observer-text = [color=gray]{ $playerOOCName }[/color] was [color={ $icNameColor }]{ $playerICName }[/color] playing role of [color=orange]{ $playerRole }[/color].
-round-end-summary-window-player-manifest-tab-search-placeholder = Search players, roles, types...
-round-end-summary-window-player-manifest-tab-sort-character = Character
-round-end-summary-window-player-manifest-tab-sort-role = Role
-round-end-summary-window-player-manifest-tab-sort-player-type = Type
-round-end-summary-window-player-manifest-tab-sort-player = Player
-round-end-summary-window-player-manifest-tab-sort-player-type-antag = Antagonist
-round-end-summary-window-player-manifest-tab-sort-player-type-crew = Crew
-round-end-summary-window-player-manifest-tab-sort-player-type-observer = Observer
+## RoundEndSystem
+
+round-end-system-shuttle-called-announcement = An emergency shuttle has been sent. ETA: { $time } { $units }.
+round-end-system-shuttle-already-called-announcement = An emergency shuttle has already been sent.
+round-end-system-shuttle-auto-called-announcement = An automatic crew shift change shuttle has been sent. ETA: { $time } { $units }. Recall the shuttle to extend the shift.
+round-end-system-shuttle-recalled-announcement = The emergency shuttle has been recalled.
+round-end-system-shuttle-sender-announcement = Station
+round-end-system-round-restart-eta-announcement = Restarting the round in { $time } { $units }...
+eta-units-minutes =
+    { $amount ->
+        [one] minute
+       *[other] minutes
+    }
+eta-units-seconds =
+    { $amount ->
+        [one] second
+       *[other] seconds
+    }
