@@ -1,4 +1,8 @@
-ent-RedFlowers = red flower bouquet
-    .desc = A beautifully arranged bouquet of blood-red flowers. Smells good.
-ent-BlueFlowers = red flower bouquet
-    .desc = A beautifully arranged bouquet of sky-blue flowers. Smells good.
+ent-SunriseFestiveDecor1 = festive decoration
+    .desc = A festive decoration for the New Year.
+ent-SunriseFestiveDecor2 = festive decoration
+    .desc = A festive decoration for the New Year.
+ent-SunriseFestiveToy1 = festive toy
+    .desc = A squeaky New Year toy.
+ent-SunriseFestiveToy2 = festive toy
+    .desc = A squeaky New Year toy.
