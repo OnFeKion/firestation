@@ -1,81 +1,66 @@
-stack-carpet-deco-tile = ladrilho de tapete decorado
-stack-dark-bitile-tile = bi-ladrilhado escuro
-stack-steel-bitile-tile = bi-ladrilhado de aço
-stack-white-bitile-tile = bi-ladrilhado branco
-stack-hierophant-tile = ladrilho tapete hierofante
-stack-sepia-tile = ladrilho sépia
-stack-terracotta-tile = ladrilho de terracota
-stack-terracotta-diagonal-tile = ladrilho diagonal de terracota
-stack-terracotta-small-tile = pequeno ladrilho de terracota
-stack-labeller-refill-paper = papel refill de etiquetador
-stack-dark-wood-floor = piso de madeira escura
-stack-dark-wood-pattern-floor = piso com padrão de madeira escura
-stack-dark-large-wood-floor = grande piso de madeira escura
-black-wood-floor = piso de madeira preto
-dark-wood-floor = piso de madeira escuro
-light-wood-floor = piso de madeira clara
-red-wood-floor = piso de madeira vermelha
-large-black-wood-floor = grande piso de madeira preta
-large-dark-wood-floor = grande piso de madeira escura
-large-light-wood-floor = grande piso de madeira clara
-large-red-wood-floor = grande piso de madeira vermelha
-parquet-wood-floor = parquete de madeira
-parquet-black-wood-floor = parquete de madeira preta
-parquet-dark-wood-floor = parquete de madeira escura
-parquet-light-wood-floor = parquete de madeira clara
-parquet-red-wood-floor = paquete de madeira vermelha
-chess-wood-floor = piso xadrez de madeira
-chess-black-wood-floor = piso xadrez de madeira preta
-chess-dark-wood-floor = piso xadrez de madeira escura
-chess-light-wood-floor = piso xadrez de madeira clara
-chess-red-wood-floor = piso xadrez de madeira vermelha
-stack-metal-dark-floor = piso metálico escuro
-stack-metal-brown-floor = piso metálico marrom
-stack-metal-blue-floor = piso metálico azul
-stack-metal-purple-floor = piso metálico púrpura
-stack-metal-red-floor = piso metálico vermelho
-stack-metal-green-floor = piso metálico verde
-stack-astro-dirt-floor = piso de terra cósmica
-stack-3x3black-floor = piso preto 3x3
-stack-3x3brown-floor = piso marrom 3x3
-stack-3x3steel-floor = piso de aço 3x3
-stack-3x3white-floor = piso branco 3x3
-stack-old-concrete-bricks-floor = piso de tijolo de concreto antigo
-stack-old-concrete-tile-floor = piso de ladrilho de concreto antigo
-stack-ornate-floor = piso ornamentado
-stack-rough-metal-floor = piso de metal bruto
-stack-rusty-metal-floor = piso metálico enferrujado
-stack-steel-grate-floor = piso de grade de aço
-stack-tech-greeb-floor = piso de manutenção tecnológico de greeb
-stack-bluespacecrystal =
-    { $amount ->
-    [1] bluespace
-    *[outro] bluespace
-    }
-stack-adamantine =
-    { $amount ->
-    [1] barra de adamantina
-    *[outro] barra de adamantina
-    }
-stack-bluespace-tile = ladrilho de bluespace
-stack-sepia-xenobiology-tile = ladrilho sépia
-stack-empty-oilpack =
-    { $amount ->
-    [1] pacoteváziodeóleo
-    *[outro] pacoteváziodeóleo
-    }
-stack-wizcoin =
-    { $amount ->
-    [1] wizcoin
-    *[outro] wizcoin
-    }
-stack-abyssium-ore =
-    { $amount ->
-    [1] minério de Abissalitium
-    *[outro] minério de Abissalitium
-    }
-stack-abyssium-bar =
-    { $amount ->
-    [1] barra de Abissalitium
-    *[outro] barra de Abissalitium
-    }
+tiles-carpet-deco-floor = tapete decorado
+tiles-dark-bitile-floor = bi-ladrilhado escuro
+tiles-steel-bitile-floor = bi-ladrilhado de aço
+tiles-white-bitile-floor = bi-ladrilhado branco
+tiles-hierophant-floor = tapete hierofante
+tiles-sepia-floor = ladrilho sérpia
+tiles-terracotta-floor = ladrilho de terracota
+tiles-terracotta-diagonal-floor = ladrilho diagonal de terracota
+tiles-terracotta-small-floor = pequeno ladrilho de terracota
+tiles-abyss-floor = piso de abismo
+tiles-darkstone = piso de pedra escura
+tiles-dark-wood = piso de madeira escura
+tiles-dark-wood2 = piso de madeira escura com padrão
+tiles-dark-wood3 = piso de madeira escura quebrado
+tiles-dark-wood-large = grande piso de madeira escura
+tiles-wood-parquet = parquete de madeira
+tiles-wood-chess = piso xadrez de madeira
+tiles-wood-black = piso de madeira preta
+tiles-wood-large-black = grande piso de madeira preta
+tiles-wood-parquet-black = parquete de madeira preta
+tiles-wood-chess-black = piso xadrez de madeira preta
+tiles-wood-dark = piso de madeira escura
+tiles-wood-large-dark = grande piso de madeira escura
+tiles-wood-parquet-dark = parquete de madeira escura
+tiles-wood-chess-dark = piso xadrez de madeira escura
+tiles-wood-light = piso de madeira clara
+tiles-wood-large-light = grande piso de madeira clara
+tiles-wood-parquet-light = parquete de madeira clara
+tiles-wood-chess-light = piso xadrez de madeira clara
+tiles-wood-red = piso de madeira vermelha
+tiles-wood-large-red = grande piso de madeira vermelha
+tiles-wood-parquet-red = paquete de madeira vermelha
+tiles-wood-chess-red = piso xadrez de madeira vermelha
+tiles-metal-dark-floor = piso metálico escuro
+tiles-metal-brown-floor = piso metálico marrom
+tiles-metal-blue-floor = piso metálico azul
+tiles-metal-purple-floor = piso metálico púrpura
+tiles-metal-red-floor = piso metálico vermelho
+tiles-metal-green-floor = piso metálico verde
+tiles-astro-asteroid-tile = piso de asteroide cósmico
+tiles-astro-dirt-floor = piso de terra cósmica
+tiles-3x3-black-floor = piso preto 3x3
+tiles-3x3-brown-floor = piso marrom 3x3
+tiles-3x3-steel-floor = piso de aço 3x3
+tiles-3x3-white-floor = piso branco 3x3
+tiles-old-concrete-bricks-floor = piso de tijolo de concreto antigo
+tiles-old-concrete-tile-floor = piso de ladrilho de concreto antigo
+tiles-ornate-floor = piso ornamentado
+tiles-rough-metal-floor = piso de metal bruto
+tiles-rusty-metal-floor = piso metálico enferrujado
+tiles-steel-grate-floor = piso de grade de aço
+tiles-tech-greeb-floor = piso de manutenção tecnológico de greeb
+# Developer tiles for mapping
+tiles-floor-dev-floor = [dev] piso
+tiles-floor-dev-door = [dev] porta
+tiles-floor-dev-atmospherics = [dev] porta da atmosférica
+tiles-floor-dev-bar = [dev] piso do bar
+tiles-floor-dev-cargo = [dev] piso do departamento de logística
+tiles-floor-dev-command = [dev] piso do comando
+tiles-floor-dev-engineering = [dev] piso do departamento de engenharia
+tiles-floor-dev-maintenance = [dev] piso da manutenção
+tiles-floor-dev-medical = [dev] piso do departamento médico
+tiles-floor-dev-salvage = [dev] piso da salvatagem
+tiles-floor-dev-science = [dev] piso do departamento de Pesquisa e Desenvolvimento
+tiles-floor-dev-security = [dev] piso do departamento de Segurança
+tiles-floor-dev-service = [dev] piso do departamento de Serviços
