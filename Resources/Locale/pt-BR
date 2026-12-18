@@ -1,6 +1,4 @@
-butcherable-different-tool = Você vai precisar de outra ferramenta para carnear {THE($target)}.
-butcherable-knife-butchered-success = Você carneou { THE($target) } com { THE($knife) }.
-butcherable-need-knife = Use um objeto afiado para carnear { THE($target) }.
-butcherable-not-in-container = { CAPITALIZE( THE($target)) } não pode estar em um container.
-butcherable-mob-isnt-dead = Necessita estar morto.
-butcherable-verb-name = Carnear
+ui-options-light-bloom-enable = Fonte de luz Bloom
+ui-options-light-bloom-enable-tooltip = Ativa efeito Bloom adicional para fonte de luz compatíveis
+ui-options-light-bloom-strength = Intensidade do Bloom
+ui-options-light-bloom-strength-tooltip = Ajusta intensidade do Efeito Bloom
