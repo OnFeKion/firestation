@@ -1,2 +1,1 @@
-research-point-default = Basic
-research-point-scp = SCP
+scp-interact-time-left = Next interaction is available in { $time }
