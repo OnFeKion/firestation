@@ -1,10 +1,2 @@
-ent-ActionScp049Resurrect = Ressuscitar
-    .desc = Transforma um corpo morto em seu paciente leal.
-ent-ActionScp049KillResurrected = Matar Ressuscitado
-    .desc = Mata instantaneamente um paciente previamente ressuscitado.
-ent-ActionScp049KillLeavingBeing = Toque da morte.
-    .desc = Mata instantaneamente um ser vivo com o toque.
-ent-ActionScp049SelfHeal = Auto cura
-    .desc = Restaura vida e remove todos os efeitos negativos.
-ent-ActionScp049HealMinion = Curar Paciente
-    .desc = Restaura vitalidade e remove todos os efeitos negativos de seu paciente.
+ent-Scp059Crystal = Infectar ladrilho
+    .desc = Você deixa um pedaço de mineral no chão.
