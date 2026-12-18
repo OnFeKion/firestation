@@ -1,4 +1,2 @@
-ent-GravityGenerator = gravity generator
-    .desc = It's what keeps you to the floor.
-ent-GravityGeneratorMini = mini gravity generator
-    .desc = It's what keeps you to the floor, now in fun size.
+ent-KitchenElectricGrill = electric grill
+    .desc = A microwave? No, a real man cooks steaks on a grill!
