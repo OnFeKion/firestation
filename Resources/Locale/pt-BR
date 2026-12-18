@@ -1,7 +1,7 @@
-cmd-cleandevicelinks-desc = Removes invalid saved device-link references from a map.
-cmd-cleandevicelinks-help =
-    Usage: { $command } [mapId]
-    Removes invalid saved device-link references from the specified map, or from your current map if no map is provided.
-cmd-cleandevicelinks-map-missing = Map { $mapId } does not exist.
-cmd-cleandevicelinks-cleaned = Cleaned device links on map { $mapId }: removed { $removedSinkEntries } sink references and { $removedLinkPairs } invalid link pairs across { $affectedSources } source entities.
-cmd-cleandevicelinks-hint-map = mapId
+cmd-removewalleddecals-desc = Removes decals hidden beneath walls on a grid.
+cmd-removewalleddecals-help =
+    Usage: { $command } [gridId]
+    Removes decals beneath walls on the specified grid, or on your current grid if no grid is provided.
+cmd-removewalleddecals-no-grid = Grid with id { $grid } does not have GridComponent.
+cmd-removewalleddecals-missing-grid-entity = Provided grid does not exist!
+cmd-removewalleddecals-removed = Removed { $count } decals.
