@@ -1,56 +1,42 @@
-guide-entry-expeditions = Экспедиции
-guide-entry-expedition-pirates = Пираты
-guide-entry-expedition-soviets = Коммунисты
-guide-entry-expedition-silicons = Rogue Silicons
-guide-entry-expedition-xenos = Ксено
-guide-entry-expedition-carps = Карпы
-guide-entry-ammunition = Боеприпасы
-
-## SUNRISE rules
-
-guide-entry-sr-rules = Правила сервера: SUNRISE
-guide-entry-sr-rule-0 = Правило 0
-guide-entry-sr-rule-1 = Правило 1
-guide-entry-sr-rule-2 = Правило 2
-guide-entry-sr-rule-3 = Правило 3
-guide-entry-sr-rule-3-1 = Правило 3.1.
-guide-entry-sr-rule-3-2 = Правило 3.2.
-guide-entry-sr-rule-3-3 = Правило 3.3.
-guide-entry-sr-rule-3-4 = Правило 3.4.
-guide-entry-sr-rule-3-5 = Правило 3.5.
-guide-entry-sr-rule-3-6 = Правило 3.6.
-guide-entry-sr-rule-3-7 = Правило 3.7.
-guide-entry-sr-rule-3-8 = Правило 3.8.
-guide-entry-sr-rule-3-9 = Правило 3.9.
-guide-entry-sr-rule-4 = Правило 4
-guide-entry-sr-rule-5 = Правило 5
-guide-entry-sr-rule-6 = Правило 6
-guide-entry-sr-rule-7 = Правило 7
-guide-entry-sr-rule-8 = Правило 8
-guide-entry-sr-rule-9 = Правило 9
-guide-entry-sr-rule-10 = Правило 10
-
-# Exceptions
-
-guide-entry-sr-rule-excep-0 = Исключение/прецедент 0
-guide-entry-sr-rule-excep-1 = Исключение/прецедент 1
-guide-entry-sr-rule-excep-2 = Исключение/прецедент 2
-guide-entry-sr-rule-excep-3 = Исключение/прецедент 3
-guide-entry-sr-rule-excep-3-1 = Исключение/прецедент 3.1
-guide-entry-sr-rule-excep-3-2 = Исключение/прецедент 3.2
-guide-entry-sr-rule-excep-3-3 = Исключение/прецедент 3.3
-guide-entry-sr-rule-excep-3-4 = Исключение/прецедент 3.4
-guide-entry-sr-rule-excep-3-6 = Исключение/прецедент 3.6
-guide-entry-sr-rule-excep-4 = Исключение/прецедент 4
-guide-entry-sr-rule-excep-6 = Исключение/прецедент 6
-guide-entry-sr-rule-excep-7 = Исключение/прецедент 7
-guide-entry-sr-rule-excep-8 = Исключение/прецедент 8
-guide-entry-sr-rule-excep-10 = Исключение/прецедент 10
-
-# Additional Rules
-
-guide-entry-sr-rule-cep = Политика эскалации конфликтов
-guide-entry-sr-rule-ccp = Политика создания персонажей
-guide-entry-sr-rule-pana = Препятствование аресту неантагонистами
-guide-entry-improvised-grenade-casing = Improvised grenade casing
-guide-entry-detonator-triggers = Explosive cord and triggers
+hardsuitinjection-True = The EC compartment on the spacesuit is closed
+hardsuitinjection-False = The EC compartment on the spacesuit is open
+hardsuitinjection-empty = The ampoule is empty
+hardsuitinjection-full = The body is overflowing
+hardsuitinjection-close = You are closing the EC compartment
+hardsuitinjection-open = You are open the EC compartment
+hardsuitinjection-closed = The EC compartment is closed
+hardsuitinjection-critical = The body is in a critical condition, and substances are being administered from the emergency compartment
+ent-Ampula = Ampula
+    .desc = An ampoule used in the EC compartments of spacesuits
+hardsuitinjection-toggle = toggle the EC
+hardsuitinjection-toggledescription = The EC has been switched
+hardsuitinjection-injection = Injecting substances from the EC compartment
+hardsuitinjection-injectiondescription = Injects substances from an ampoule contained in the emergency compartment
+hardsuitinjection-nobeaker = The ampoule is not inserted into the EC compartment
+hardsuitinjection-eject = Remove the ampoule from the EC compartment
+ent-AmpulaTric = { ent-Ampula }
+    .suffix = Tricordrazine
+    .desc = { ent-Ampula.desc }
+ent-AmpulaBica = { ent-Ampula }
+    .suffix = Bicaridine
+    .desc = { ent-Ampula.desc }
+ent-AmpulaDerm = { ent-Ampula }
+    .suffix = Dermaline
+    .desc = { ent-Ampula.desc }
+ent-AmpulaDylo = { ent-Ampula }
+    .suffix = Dylovene
+    .desc = { ent-Ampula.desc }
+ent-AmpulaDexa = { ent-Ampula }
+    .suffix = Dexalin
+    .desc = { ent-Ampula.desc }
+ent-AmpulaHyro = { ent-Ampula }
+    .suffix = Hyronalin
+    .desc = { ent-Ampula.desc }
+ent-AmpulaBuccaneerSpirit = { ent-Ampula }
+    .suffix = Buccaneer spirit
+    .desc = A pirate ampoule filled with a suspiciously heroic emergency cocktail.
+ent-AmpulaMurmillo = { ent-Ampula }
+    .suffix = Murmillo
+    .desc = A sealed ampoule filled with a regenerating combat stimulant mixture.
+ent-AmpulaPirate = pirate ampula
+    .desc = A reinforced pirate ampoule for emergency hardsuit injection systems.
