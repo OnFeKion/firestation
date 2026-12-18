@@ -1,8 +1,15 @@
-action-speech-spell-forcewall = TARCOL MINTI ZHERI
-action-speech-spell-knock = AULIE OXIN FIERA
-action-speech-spell-smite = EI NATH!
-action-speech-spell-summon-magicarp = AIE KHUSE EU
-action-speech-spell-fireball = ONI'SOMA!
-action-speech-spell-summon-guns = YOR'NEE VES-KORFA
-action-speech-spell-summon-magic = RYGOIN FEMA-VERECO
-action-speech-spell-mind-swap = GIN'YU CAPAN!
+main-menu-invalid-username-with-reason =
+    Invalid username:
+    { $invalidReason }
+main-menu-invalid-username = Invalid username
+main-menu-failed-to-connect =
+    Failed to connect:
+    { $reason }
+main-menu-username-label = Username:
+main-menu-username-text = Username
+main-menu-address-label = Server Address:
+main-menu-join-public-server-button = Join Public Server
+main-menu-join-public-server-button-tooltip = Cannot connect to public server with a debug build.
+main-menu-direct-connect-button = Direct Connect
+main-menu-options-button = Options
+main-menu-quit-button = Quit
