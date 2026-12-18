@@ -1,4 +1,2 @@
-ent-SpawnPointAssaultOpsCommander = { ent-BaseAntagSpawner }
-    .desc = { ent-BaseAntagSpawner.desc }
-ent-SpawnPointAssaultOpsOperative = { ent-BaseAntagSpawner }
-    .desc = { ent-BaseAntagSpawner.desc }
+ent-MobHumanAssaultOp = assault Operative
+    .desc = { ent-MobHuman.desc }
