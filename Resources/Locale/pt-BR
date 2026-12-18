@@ -1,6 +1,2 @@
-ent-EmagUnlimited = cryptographic sequencer
-    .desc = The all-in-one hacking solution. Friend of any syndicate. The iconic EMAG.
-    .suffix = Unlimited
-ent-Emag = { ent-EmagUnlimited }
-    .suffix = Limited
-    .desc = { ent-EmagUnlimited.desc }
+ent-Flare = emergency flare
+    .desc = A flare that produces a very bright light for a short while. Point the flame away from yourself.
