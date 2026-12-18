@@ -1,5 +1,8 @@
-ent-BaseNuclearWarhead = { ent-BaseStructure }
-    .desc = { ent-BaseStructure.desc }
-ent-NuclearWarheadAlpha = Alpha Warhead
-    .desc = A powerful thermonuclear explosive device constructed using liquid deuterium. It is designed to destroy the underground part of the complex, along with all the escaped objects.
-    .suffix = SCP Foundation
+ent-ScpBaseStructureDamageOnSpawn = { "" }
+    .desc = { "" }
+ent-ScpBaseStructureDamageOnSpawnLow = { ent-ScpBaseStructureDamageOnSpawn }
+    .desc = { ent-ScpBaseStructureDamageOnSpawn.desc }
+ent-FakeStairsScp106 = { ent-StairsUp106 }
+    .desc = { ent-StairsUp106.desc }
+ent-FakeItemScp106 = { ent-WeaponSubMachineGunP90 }
+    .desc = { ent-WeaponSubMachineGunP90.desc }
