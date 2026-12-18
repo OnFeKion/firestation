@@ -1,18 +1,11 @@
-marking-HairResomiBackstrafe = Resomi Backstrafe
-marking-HairResomiBurstShort = Resomi Burst Short
-marking-HairResomiDefault = Resomi Default
-marking-HairResomiDroopy = Resomi Droopy
-marking-HairResomiEars = Resomi Ears
-marking-HairResomiFluffymohawk = Resomi Fluffymohawk
-marking-HairResomiHedge = Resomi Hedge
-marking-HairResomiLongway = Resomi Longway
-marking-HairResomiMane = Resomi Mane
-marking-HairResomiManeBeardless = Resomi Mane (Beardless)
-marking-HairResomiMohawk = Resomi Mohawk
-marking-HairResomiMushroom = Resomi Mushroom
-marking-HairResomiNotree = Resomi Notree
-marking-HairResomiSpiky = Resomi Spiky
-marking-HairResomiPointy = Resomi Pointy
-marking-HairResomiTwies = Resomi Twies
-marking-HairResomiUpright = Resomi Upright
-marking-HairResomiLong = Resomi Long
+# Animation emote names
+animations-flip = Flip
+animations-jump = Jump
+animations-dance = Dance
+animations-lay = Lay/Stand Up
+animations-fall-on-neck = Fall On Neck
+# Animation emote messages
+animations-msg-flip = does a flip
+animations-msg-jump = jumps
+animations-msg-dance = dances
+animations-msg-fall-on-neck = falls on neck
