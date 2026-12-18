@@ -1,4 +1,2 @@
-ent-Scp208Shield = Escudo físico
-    .desc = Você cria uma barreira poderosa em frente de seu oponente.
-ent-Scp208Heal = Tratamento dos deuses.
-    .desc = Você se foca em sua habilidade de cura, curando uma pessoa em específico.
+ent-ActionScp3199Jump = Pular
+    .desc = Você se joga para frente na direção que olha.
