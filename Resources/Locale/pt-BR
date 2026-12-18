@@ -1,8 +1,14 @@
-tray-component-nothing-planted-message = It has nothing planted in it...
-tray-component-water-level-message = Water:     [color=cyan]{ $waterLevel }[/color]
-tray-component-nutrient-level-message = Nutrient: [color=orange]{ $nutritionLevel }[/color]
-tray-component-weed-high-level-warning = It's filled with [color=green]weeds[/color]!
-tray-component-water-low-warning = The [color=cyan]water[/color] level is [color=red]low[/color]!
-tray-component-nutrient-low-warning = The [color=orange]nutrient[/color] level is [color=red]low[/color]!
-tray-component-toxin-high-level-warning = The [color=red]toxicity level alert[/color] is flashing red.
-tray-component-pest-high-level-warning = It's filled with [color=gray]tiny worms[/color]!
+mutation-plant-sentient = It seems to be examining its surroundings.
+mutation-plant-slippery = It is slick to the touch.
+mutation-plant-description-kudzu = It is growing unusually fast and thin.
+mutation-plant-description-ligneous = It is woody and will need a sharp tool to harvest.
+mutation-plant-description-scream = This plant seems nervous somehow.
+mutation-plant-description-unviable = It is wilting and sickly.
+mutation-plant-description-seedless = Its harvested produce is seedless.
+mutation-plant-description-sampled = It has already been sampled.
+mutation-plant-noun-kudzu = kudzu growth
+mutation-plant-noun-ligneous = ligneous growth
+mutation-plant-noun-scream = mandragora
+mutation-plant-noun-unviable = unviability
+mutation-plant-noun-seedless = seedlessness
+mutation-plant-noun-sampled = clip scarring
