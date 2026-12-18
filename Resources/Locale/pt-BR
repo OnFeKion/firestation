@@ -1,6 +1,5 @@
-ent-AccessBreakerUnlimited = authentication disruptor
-    .desc = A hacked access configurator, specialized to unlock and erase access from digital locks.
-    .suffix = Unlimited
-ent-AccessBreaker = { ent-AccessBreakerUnlimited }
-    .suffix = Limited
-    .desc = { ent-AccessBreakerUnlimited.desc }
+ent-AccessConfigurator = access configurator
+    .desc = Used to modify the access level requirements for airlocks and other lockable devices.
+ent-AccessConfiguratorUniversal = universal access configurator
+    .desc = A modified access configurator used only by the mythical Administrator.
+    .suffix = Admin
