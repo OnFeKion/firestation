@@ -1,2 +1,2 @@
-ent-ActionForceWall = forcewall
-    .desc = Creates a magical barrier.
+ent-ActionKnock = Knock
+    .desc = This spell opens nearby doors.
