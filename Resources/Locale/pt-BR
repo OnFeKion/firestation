@@ -1,6 +1,8 @@
-ent-FoodCottonBun = cotton bun
-    .desc = A cotton hamburger bun. Soft, round and convenient to hold.
-ent-FoodCottonBunBottom = cotton bottom bun
-    .desc = It's time for moths to experience the burger tower.
-ent-FoodCottonBunTop = cotton top bun
-    .desc = The perfect finish for your fibrous burger tower.
+ent-FoodEggBase = { ent-FoodInjectableBase }
+    .desc = An egg!
+ent-Eggshells = eggshells
+    .desc = You're walkin' on 'em bud.
+ent-FoodEgg = egg
+    .desc = { ent-FoodEggBase.desc }
+ent-FoodEggBoiled = boiled egg
+    .desc = A delicious hardboiled egg.
