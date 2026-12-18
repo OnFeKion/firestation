@@ -1,2 +1,2 @@
-ent-PointingArrow = pointing arrow
-    .desc = { "" }
+ent-BaseRoomMarker = room spawner
+    .desc = { ent-MarkerBase.desc }
