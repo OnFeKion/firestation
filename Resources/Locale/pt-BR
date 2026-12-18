@@ -1,8 +1,5 @@
-chat-radio-law = Юридический
-chat-radio-blue-shield = Синий Щит
-chat-radio-ussp = СССП
-chat-radio-ussp-sec = СССП Офицеры
-chat-radio-ussp-com = СССП Командование
-chat-radio-deathsquad = Эскадрон
-chat-radio-ert = Отряд
-chat-radio-pirate = Pirate
+ui-headset-settings-title = Headset Settings
+ui-headset-settings-channel-name = Channel: { $name }
+ui-headset-settings-volume = Volume
+ui-headset-settings-on = ON
+ui-headset-settings-off = OFF
