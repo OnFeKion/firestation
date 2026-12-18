@@ -1,2 +1,4 @@
-ent-MobVox = Uristititi McVox
-    .desc = { ent-BaseMobVox.desc }
+ent-BaseMobArachnid = Urist McWebs
+    .desc = { ent-BaseMobSpeciesOrganic.desc }
+ent-MobArachnidDummy = { ent-BaseSpeciesDummy }
+    .desc = { ent-BaseSpeciesDummy.desc }
