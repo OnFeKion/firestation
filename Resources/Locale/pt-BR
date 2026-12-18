@@ -1,3 +1,2 @@
-﻿cmd-readmin-desc = Re-admins you if you previously de-adminned.
-cmd-readmin-help = Usage: readmin
-cmd-readmin-not-an-admin = You're not an admin.
+﻿cmd-readyall-desc = Readies up all players in the lobby, except for observers.
+cmd-readyall-help = Usage: readyall [bool]
