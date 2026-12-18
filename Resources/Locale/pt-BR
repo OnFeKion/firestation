@@ -1,4 +1,6 @@
-ghost-role-information-scp208-name = SCP-208
-ghost-role-information-scp208-description = You are a friendly and peace-loving anomalous object, unquestioningly warm-hearted and loyal to people.
-scp208-cannot-heal = Сannot be healed.
-scp208-no-damage-to-heal = There is nothing more to heal.
+scp247-pet-success = { $target } sweetly purrs.
+scp247-pet-failure = Suddenly, { $target } bites your hand!
+scp247-ghost-role-name = SCP-247
+scp247-ghost-role-desc = It's a bengal tiger that appears as a harmless housecat when observed.
+scp247-ghost-role-rules = You are, inside, a tiger. Act like one.
+scp247-cannot-harm = It seems to me that we shouldn't harm what already exists.
