@@ -1,2 +1,3 @@
-ent-SunriseAdvancedSalvageMagnet = advanced salvage magnet
-    .desc = A reinforced salvage magnet with independent targeting systems.
+ent-SurveillanceCameraRouterHandheld = camerahelds
+    .suffix = Handheld
+    .desc = { ent-SurveillanceCameraRouterBase.desc }
