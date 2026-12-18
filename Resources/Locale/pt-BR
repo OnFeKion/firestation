@@ -1,2 +1,3 @@
-ent-Scp207 = { ent-DrinkColaBottleFull }
-    .desc = A glass bottle with a badly worn but recognizable label of a popular brand of carbonated beverage
+ent-Scp2398 = { ent-BaseBallBat }
+    .suffix = SCP-2398
+    .desc = { ent-BaseBallBat.desc }
