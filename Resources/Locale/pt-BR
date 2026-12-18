@@ -1,2 +1,2 @@
-ent-SunriseCratePirateRandomSpawner = random pirate crate spawner
-    .desc = Randomly spawns a pirate crate.
+ent-PottedRoseRandom = spawner random potted rose
+    .desc = { ent-MarkerBase.desc }
