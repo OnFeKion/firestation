@@ -1,6 +1,2 @@
-ent-Scp999Wallify = Torne-se uma parede
-    .desc = Você altera sua forma, tornando-se algo parecido a uma parede.
-ent-Scp999Rest = Deitar-se e descansar
-    .desc = Você adormece.
-ent-Scp999Affection = Abraços
-    .desc = Envolva o alvo em um abraço, recuperando uma pequena quantidade de vida.
+ent-AlertScp106LifeEssenceSpriteView = { "" }
+    .desc = { "" }
