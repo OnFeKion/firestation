@@ -1,12 +1,9 @@
-limited-charges-charges-remaining =
-    { $charges ->
-        [one] It has [color=fuchsia]{ $charges }[/color] charge remaining.
-       *[other] It has [color=fuchsia]{ $charges }[/color] charges remaining.
-    }
-limited-charges-max-charges = It's at [color=green]maximum[/color] charges.
-limited-charges-recharging =
-    { $seconds ->
-        [one] There is [color=yellow]{ $seconds }[/color] second left until the next charge.
-       *[other] There are [color=yellow]{ $seconds }[/color] seconds left until the next charge.
-    }
-limited-charges-no-charges = No charges left!
+ui-lobby-title = Lobby: { $serverName }
+ui-lobby-ahelp-button = AHelp
+ui-lobby-options-button = Options
+ui-lobby-leave-button = Leave
+ui-lobby-replays-button = Replays
+ui-lobby-observe-button = Observe
+ui-lobby-ready-up-button = Ready Up
+ui-lobby-online-players-block = Online Players
+ui-lobby-server-info-block = Server Info
