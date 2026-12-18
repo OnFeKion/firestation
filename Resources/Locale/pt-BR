@@ -1,2 +1,2 @@
-ent-ScanGateMachineCircuitboard = плата ScanGate
-    .desc = Машинная печатная плата для сканирующих врат.
+ent-Ecronizer = ecronizer
+    .desc = This device will ecronize all your items from any scanning device.
