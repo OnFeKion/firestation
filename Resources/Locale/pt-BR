@@ -1,4 +1,2 @@
-namepreset-first = { $first }
-namepreset-firstlast = { $first } { $last }
-namepreset-firstdashfirst = { $first1 }-{ $first2 }
-namepreset-thefirstoflast = The { $first } of { $last }
+﻿skeleton-healed-by-milk-popup = Calcium restored.
+skeleton-sprayed-by-oat-milk-popup = Feels like fake milk. You feel nothing.
