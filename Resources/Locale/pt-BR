@@ -1,6 +1,4 @@
-scp247-pet-success = { $target } sweetly purrs.
-scp247-pet-failure = Suddenly, { $target } bites your hand!
-scp247-ghost-role-name = SCP-247
-scp247-ghost-role-desc = It's a bengal tiger that appears as a harmless housecat when observed.
-scp247-ghost-role-rules = You are, inside, a tiger. Act like one.
-scp247-cannot-harm = It seems to me that we shouldn't harm what already exists.
+ghost-role-information-scp3199-name = SCP-3199
+ghost-role-information-scp3199-egg-description = You are an egg of SCP-3199. Await your hatching!
+ghost-role-information-scp3199-baby-description = You are a baby SCP-3199. Stay close to the adults!
+ghost-role-information-scp3199-adult-description = You are an adult SCP-3199. Protect your babies and eggs, and reproduce!
