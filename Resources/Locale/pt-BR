@@ -1,1 +1,1 @@
-objective-condition-chaos-spy-escape-class-d-title = Quietly extract Class D employee { $targetName }, { CAPITALIZE($job) }.
+objective-condition-chaos-spy-help-spy-title = Help Chaos spy { $targetName }, { CAPITALIZE($job) } complete their objectives.
