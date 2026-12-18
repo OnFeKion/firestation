@@ -1,5 +1,6 @@
-ent-WallmountTelevision = television
-    .desc = Finally, some decent reception around here...
-    .suffix = entertainment
-ent-WallmountTelevisionFrame = television frame
-    .desc = Finally, some decent reception around here...
+ent-Screen = screen
+    .desc = Displays text or time.
+ent-ArrivalsShuttleTimer = arrivals screen
+    .desc = { ent-Screen.desc }
+ent-ShuttleTimer = screen
+    .desc = { ent-Screen.desc }
