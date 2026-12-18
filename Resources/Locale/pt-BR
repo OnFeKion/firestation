@@ -1,9 +1,6 @@
-ent-WeaponMechDebugBallistic = debug bang
-    .suffix = Mech Weapon, DEBUG, Ballistic
-    .desc = { ent-BaseMechWeaponRange.desc }
-ent-WeaponMechDebugLaser = debug pow
-    .desc = A weapon using light amplified by the stimulated emission of radiation.
-    .suffix = Mech Weapon, DEBUG, Laser
-ent-WeaponMechDebugDisabler = debug tew
-    .desc = A self-defense weapon that exhausts organic targets, weakening them until they collapse.
-    .suffix = Mech Weapon, DEBUG, Disabler
+ent-WeaponMechIndustrialKineticAccelerator = exosuit proto-kinetic accelerator
+    .desc = Fires normal-damage kinetic bolts at a short range.
+    .suffix = Mech Weapon, Gun, Industrial, Kinetic Accelerator
+
+# Sunrise-Edit: plasma cutter mech weapon locales moved to _sunrise path.
+
