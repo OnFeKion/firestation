@@ -1,4 +1,4 @@
-ent-CMEffectScreech = { "" }
-    .desc = { "" }
-ent-CMEffectScreechShort = { "" }
-    .desc = { "" }
+ent-ScpTearMask = Máscara de gás lacrimogênio
+    .desc = Rasgue a máscara que o restringe para restaurar suas habilidades.
+ent-ProtectionToggleAction = Trocando dispositivo de proteção
+    .desc = Troca dispositivo de proteção.
