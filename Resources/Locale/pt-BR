@@ -1,2 +1,2 @@
-﻿cmd-adminwho-desc = Returns a list of all admins currently online on the server.
-cmd-adminwho-help = Usage: adminwho
+﻿cmd-asay-desc = Send chat messages to the private admin chat channel.
+cmd-asay-help = Usage: asay <text>
