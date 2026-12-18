@@ -1,4 +1,4 @@
-﻿cmd-power_validate-desc = Validate power network state integrity
-cmd-power_validate-help = Usage: power_validate
-cmd-power_validate-error = Error while validating: { $err }
-cmd-power_validate-success = Validation succeeded without error
+charger-examine = Charges at [color={ $color }]{ $chargeRate }W[/color].
+charger-component-charge-rate = Charge rate
+charger-content = Current charge is at [color=#5E7C16]{ $chargePercent }[/color]%.
+charger-empty = There is nothing in the charger.
