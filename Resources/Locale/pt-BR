@@ -1,41 +1,57 @@
-nukeops-title = Nuclear Operatives
-nukeops-description = Nuclear operatives have targeted the station. Try to keep them from arming and detonating the nuke by protecting the nuke disk!
-nukeops-welcome =
-    You are a nuclear operative. Your goal is to blow up { $station }, and ensure that it is nothing but a pile of rubble. Your bosses, the Syndicate, have provided you with the tools you'll need for the task.
-    Operation { $name } is a go! Death to Nanotrasen!
-nukeops-briefing = Your objectives are simple. Deliver the payload and get out before the payload detonates. Begin mission.
-nukeops-opsmajor = [color=crimson]Syndicate major victory![/color]
-nukeops-opsminor = [color=crimson]Syndicate minor victory![/color]
-nukeops-neutral = [color=yellow]Neutral outcome![/color]
-nukeops-crewminor = [color=green]Crew minor victory![/color]
-nukeops-crewmajor = [color=green]Crew major victory![/color]
-nukeops-cond-nukeexplodedoncorrectstation = The nuclear operatives managed to blow up the station.
-nukeops-cond-nukeexplodedonnukieoutpost = The nuclear operative outpost was destroyed by a nuclear blast!
-nukeops-cond-nukeexplodedonincorrectlocation = The nuclear bomb detonated off-station.
-nukeops-cond-nukeactiveinstation = The nuclear bomb was left armed on-station.
-nukeops-cond-nukeactiveatcentcom = The nuclear bomb was armed and delivered to Central Command!
-nukeops-cond-nukediskoncentcom = The crew escaped with the nuclear authentication disk.
-nukeops-cond-nukedisknotoncentcom = The crew left the nuclear authentication disk behind.
-nukeops-cond-nukiesabandoned = The nuclear operatives were abandoned.
-nukeops-cond-allnukiesdead = All nuclear operatives have died.
-nukeops-cond-somenukiesalive = Some nuclear operatives died.
-nukeops-cond-allnukiesalive = No nuclear operatives died.
-nukeops-disk-location-title = Final location of Disk:
-nukeops-disk-carried-by =
-    { " " }carried by [color=White]{ $name }[/color], [color=orange]{ $job }[/color], { $location } { $user ->
-        [unknown] { "" }
-       *[other] ([color=gray]{ $user }[/color])
+## Rev Head
+
+roles-antag-rev-head-name = Head Revolutionary
+roles-antag-rev-head-objective = Your objective is to take over the station by converting people to your cause and eliminating all members of Command.
+head-rev-role-greeting =
+    You are a head revolutionary. You are tasked with removing all of Command from power through death, restraint, or conversion.
+    The Syndicate has sponsored you with a flash that converts others to your cause. Beware, this won't work on those with eye protection or mindshield implants. Remember that Command and Security are implanted with mindshields as part of the hiring process.
+    Viva la revolución!
+head-rev-briefing =
+    Use flashes to convert people to your cause.
+    Kill, restrain, or convert all members of Command to take over the station.
+head-rev-break-mindshield = The mindshield implant was destroyed!
+
+## Rev
+
+roles-antag-rev-name = Revolutionary
+roles-antag-rev-objective = Your objective is to ensure the safety and follow the orders of the head revolutionaries, and to help them take over the station by eliminating all members of Command.
+rev-break-control = { $name } has remembered their true allegiance!
+rev-role-greeting =
+    You are a revolutionary. You are tasked with protecting the head revolutionaries and helping them take over the station.
+    The revolution must work together to kill, restrain, or convert all members of Command.
+    Viva la revolución!
+rev-briefing = Help the head revolutionaries kill, restrain, or convert all members of Command to take over the station.
+
+## General
+
+rev-title = Revolutionaries
+rev-description = Revolutionaries hidden among the crew are seeking to convert others to their cause and overthrow Command.
+rev-not-enough-ready-players = Not enough players readied up for the game. There were { $readyPlayersCount } players readied up out of { $minimumPlayers } needed. Can't start Revolutionaries.
+rev-no-one-ready = No players readied up! Can't start Revolutionaries.
+rev-no-heads = There were no Head Revolutionaries to be selected. Can't start Revolutionaries.
+rev-won = The head revolutionaries survived and successfully seized control of the station.
+rev-lost = All head revolutionaries have died, and Command survived.
+rev-stalemate = Both Command and the head revolutionaries have all died. It's a draw.
+rev-reverse-stalemate = Both Command and the head revolutionaries survived.
+rev-headrev-count =
+    { $initialCount ->
+        [one] There was one head revolutionary:
+       *[other] There were { $initialCount } head revolutionaries:
     }
-storage-hierarchy-list =
-    { $items-left ->
-        [0] { $existing-text } { $item },
-       *[other] { $existing-text } { $item }, in
+rev-headrev-name-user = [color=#5e9cff]{ $name }[/color] ([color=gray]{ $username }[/color]) converted { $count } { $count ->
+        [one] person
+       *[other] people
     }
-nukeops-list-start = The nuclear operatives were:
-nukeops-list-name = - [color=White]{ $name }[/color]
-nukeops-list-name-user = - [color=White]{ $name }[/color] ([color=gray]{ $user }[/color])
-nukeops-not-enough-ready-players = Not enough players readied up for the game! There were { $readyPlayersCount } players readied up out of { $minimumPlayers } needed. Can't start Nukeops.
-nukeops-no-one-ready = No players readied up! Can't start Nukeops.
-nukeops-role-commander = Commander
-nukeops-role-agent = Corpsman
-nukeops-role-operator = Operator
+rev-headrev-name = [color=#5e9cff]{ $name }[/color] converted { $count } { $count ->
+        [one] person
+       *[other] people
+    }
+
+## Deconverted window
+
+rev-deconverted-title = Deconverted!
+rev-deconverted-text =
+    As the last head revolutionary has died, the revolution is over.
+    
+    You are no longer a revolutionary, so be nice.
+rev-deconverted-confirm = Confirm
