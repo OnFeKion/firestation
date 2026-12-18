@@ -1,2 +1,4 @@
-ent-ActionScp4449Jump = pular
-    .desc = Você se joga para frente na direção que olha.
+ent-Scp457Absorb = Absorver combustível
+    .desc = Absorve todo combustível a sua volta.
+ent-Scp457Fire = Incendiar ladrilho.
+    .desc = Incendeia o ladrilho que você está.
