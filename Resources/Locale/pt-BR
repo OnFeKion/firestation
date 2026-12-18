@@ -1,4 +1,4 @@
-ent-BaseMobSlimePerson = Urist McSlime
+ent-BaseMobVox = { ent-BaseMobSpeciesOrganic }
     .desc = { ent-BaseMobSpeciesOrganic.desc }
-ent-MobSlimePersonDummy = { ent-MobHumanDummy }
-    .desc = { ent-MobHumanDummy.desc }
+ent-MobVoxDummy = { ent-BaseSpeciesDummy }
+    .desc = { ent-BaseSpeciesDummy.desc }
