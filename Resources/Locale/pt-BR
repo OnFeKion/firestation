@@ -1,6 +1,3 @@
-﻿comp-gas-thermomachine-ui-title-freezer = Freezer
-comp-gas-thermomachine-ui-title-heater = Heater
-comp-gas-thermomachine-ui-temperature = Temperature (K):
-gas-thermo-component-upgrade-heating = maximum temperature
-gas-thermo-component-upgrade-cooling = minimum temperature
-gas-thermo-component-upgrade-heat-capacity = heat capacity
+﻿# Examine text
+comp-ghost-examine-time-minutes = Died [color=yellow]{ $minutes } minutes ago.[/color]
+comp-ghost-examine-time-seconds = Died [color=yellow]{ $seconds } seconds ago.[/color]
