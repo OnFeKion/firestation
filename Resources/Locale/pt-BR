@@ -1,4 +1,2 @@
-ent-BaseCultistObjective = { ent-BaseObjective }
-    .desc = { ent-BaseObjective.desc }
-ent-CultistKillObjective = { ent-BaseCultistObjective }
-    .desc = { ent-BaseCultistObjective.desc }
+ent-BloodCult = { ent-BaseGameRule }
+    .desc = { ent-BaseGameRule.desc }
