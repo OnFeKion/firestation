@@ -1,15 +1,13 @@
-# Name
-loadout-name-edit-label = Sets a custom name to be used if you play this role. If empty, your character's name will be used instead.
-loadout-name-edit-label-dataset = Sets a custom name to be used if you play this role. If empty, a random name will be selected instead.
-loadout-name-edit-tooltip = { $max } characters max. If no name is specified a random one may be chosen for you.
-# Restrictions
-loadout-restrictions = Restrictions
-loadouts-min-limit = Min count: { $count }
-loadouts-max-limit = Max count: { $count }
-loadouts-points-limit = Points: { $count } / { $max }
-loadouts-count-items-in-group =
-    { $item } and { $count } other { $count ->
-        [1] item
-       *[other] items
-    }
-loadouts-points-restriction = Insufficient points
+character-setup-gui-character-setup-label = Character setup
+character-setup-gui-character-setup-adminremarks-button = Admin Remarks
+character-setup-gui-character-setup-stats-button = Stats
+character-setup-gui-character-setup-rules-button = Rules
+character-setup-gui-character-setup-close-button = Close
+character-setup-gui-create-new-character-button = Create new slot...
+character-setup-gui-create-new-character-button-tooltip = A maximum of { $maxCharacters } characters are allowed.
+character-setup-gui-character-picker-button-delete-button = Delete
+character-setup-gui-character-picker-button-confirm-delete-button = Confirm
+character-setup-gui-save-panel-title = Unsaved character changes
+character-setup-gui-save-panel-save = Save
+character-setup-gui-save-panel-nosave = Don't save
+character-setup-gui-save-panel-cancel = Cancel
