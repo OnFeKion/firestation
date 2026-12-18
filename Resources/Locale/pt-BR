@@ -1,6 +1,3 @@
-﻿quick-dialog-ui-integer = Integer..
-quick-dialog-ui-float = Float..
-quick-dialog-ui-short-text = Short text..
-quick-dialog-ui-long-text = Long text..
-quick-dialog-ui-ok = Ok
-quick-dialog-ui-cancel = Cancel
+geiger-item-control-status = [color={ $color }]{ $rads } rads[/color]
+geiger-item-control-disabled = Disabled
+geiger-component-examine = Current radiation: [color={ $color }]{ $rads } rads[/color]
