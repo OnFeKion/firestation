@@ -1,10 +1,6 @@
-ent-ActionHellSpawnRush = rUSH
+ent-HellspawnGrabRight = grab
     .desc = { "" }
-ent-ActionHellSpawnInvincibility = invincibility
+ent-HellspawnGrabLeft = grab
     .desc = { "" }
-ent-ActionHellSpawnTentacleRight = tentacle
-    .desc = { "" }
-ent-ActionHellSpawnTentacleLeft = tentacle
-    .desc = { "" }
-ent-ActionHellSpawnSpiral = spiral
+ent-HellSpawnRushRune = rune
     .desc = { "" }
