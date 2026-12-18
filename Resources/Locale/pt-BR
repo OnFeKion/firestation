@@ -1,7 +1,9 @@
-vape-component-vape-success = You puffed on the vape.
-vape-component-vape-success-forced = { CAPITALIZE(THE($user)) } forced you to puffon the vape.
-vape-component-vape-success-user-forced = You successfully forced to puff { THE($target) }.
-vape-component-try-use-vape-forced = { CAPITALIZE(THE($user)) } is trying to make you puff on the vape.
-vape-component-try-use-vape-forced-user = You are forcing { THE($target) } to puff on the vape.
-vape-component-try-use-vape = You are trying to puff on the vape.
-vape-component-vape-empty = The vape is empty!
+cmd-nutrition-satiation-need = { $satiation } satiation need
+cmd-setsatiation-desc = Sets your satiation need.
+cmd-setsatiation-help = Sets your specified satiation need to the specified threshold.
+cmd-nutrition-setsatiation-prototype-error = Invalid satiation \"{ $satiation-proto-id }\"
+cmd-nutrition-setsatiation-no-matching-key-error = Unrecognized key \"{ $key }\" for satiation \"{ $satiation-proto-id }\"
+cmd-nutrition-setsatiation-hint-key = Satiation Value Key
+cmd-nutrition-setsatiation-hint-max-value = Maximum Value
+cmd-unsatiate-desc = Makes your satiation needs desperate.
+cmd-unsatiate-help = Sets the specified satiation needs to the "desperate" threshold. Affects specified satiation types, or all types if none are specified.
