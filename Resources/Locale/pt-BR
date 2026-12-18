@@ -1,23 +1,14 @@
-### UI
+## SpaceVillainGame
 
-# Current game score
-blockgame-menu-label-points = Points: { $points }
-# Current game level
-blockgame-menu-label-level = Level: { $level }
-# Game over information of your round
-blockgame-menu-gameover-info =
-    Global: { $global }
-    Local: { $local }
-    Points: { $points }
-blockgame-menu-title = Nanotrasen Block Game
-blockgame-menu-button-new-game = New Game
-blockgame-menu-button-scoreboard = Scoreboard
-blockgame-menu-button-pause = Pause
-blockgame-menu-button-unpause = Unpause
-blockgame-menu-msg-game-over = Game over!
-blockgame-menu-label-highscores = Highscores
-blockgame-menu-button-back = Back
-blockgame-menu-label-next = Next
-blockgame-menu-label-hold = Hold
-blockgame-menu-text-station = Station
-blockgame-menu-text-nanotrasen = Nanotrasen
+space-villain-game-player-attack-message = You attack { $enemyName } for { $attackAmount } damage!
+space-villain-game-player-heal-message = You use { $magicPointAmount } { -spacevillain-magic } to heal { $healAmount } { -spacevillain-health }!
+space-villain-game-player-recharge-message = You regain { $regainedPoints } { -spacevillain-magic }!
+space-villain-game-player-wins-message = You won!
+space-villain-game-enemy-dies-message = { CAPITALIZE($enemyName) } dies.
+space-villain-game-player-loses-message = You lost!
+space-villain-game-enemy-cheers-message = { CAPITALIZE($enemyName) } cheers.
+space-villain-game-enemy-dies-with-player-message = { CAPITALIZE($enemyName) } dies, but takes you with him.
+space-villain-game-enemy-throws-bomb-message = { CAPITALIZE($enemyName) } throws a bomb, exploding you for { $damageReceived } damage!
+space-villain-game-enemy-steals-player-power-message = { CAPITALIZE($enemyName) } steals { $stolenAmount } of your { -spacevillain-magic }!
+space-villain-game-enemy-heals-message = { CAPITALIZE($enemyName) } heals for { $healedAmount } { -spacevillain-health }!
+space-villain-game-enemy-attacks-message = { CAPITALIZE($enemyName) } attacks you for { $damageDealt } damage!
