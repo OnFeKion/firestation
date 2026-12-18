@@ -1,77 +1,55 @@
-ui-options-tab-scp = SCP Settings
-ui-options-scp-graphics = Graphics
-ui-options-scp-audio = Audio
-ui-options-scp-game = Game
-ui-options-tab-hover-to-see-details = Hover over a setting to see a tooltip about its effect.
-ui-options-fps-impact-attention =
-    These settings directly affect game performance.
-    Changing these settings will affect your FPS.
-ui-options-grain-toggle-overlay = Use grain shader
-ui-options-grain-toggle-overlay-tooltip =
-    Whether the grain shader will be enabled.
-    WARNING: When using compatibility mode, the image will be overexposed.
-ui-options-grain-strength = Grain shader strength
-ui-options-grain-strength-tooltip =
-    Determines the intensity of the grain shader effects.
-    The higher the value, the more "noise" there will be on the screen.
-ui-options-sin-city-toggle-overlay = Use Sin City shader
-ui-options-sin-city-toggle-overlay-tooltip =
-    Fully enables or disables the Sin City shader.
-    Disable it if the effect gets in the way or you want a cleaner screen.
-ui-options-sin-city-strength = Sin City shader strength
-ui-options-sin-city-strength-tooltip =
-    Adjusts the intensity of the Sin City shader.
-    A value of 100 keeps the current default look of the effect.
-ui-options-field-of-view-blur-enabled = Field of view blur
-ui-options-field-of-view-blur-enabled-tooltip =
-    Blurs the area outside the field of view.
-    Disable to improve performance or if the effect is distracting.
-ui-options-field-of-view-blur-scale = Blur texture quality
-ui-options-field-of-view-blur-scale-tooltip =
-    Determines the quality of the blur texture. Higher values require more resources.
-    WARNING: Causes performance issues on weak graphics cards.
-ui-options-field-of-view-opacity = Field of view opacity
-ui-options-field-of-view-opacity-tooltip =
-    Determines the opacity (darkness) of the area behind the character.
-    The higher the value, the darker the area will be.
-ui-options-light-bloom-cone-enable = Bloom cone
-ui-options-light-bloom-cone-enable-tooltip =
-    Determines whether a cone will be drawn from the light source.
-    If disabled, the light source will still have a small glow around it.
-ui-options-light-bloom-cone-opacity = Bloom cone opacity
-ui-options-light-bloom-cone-opacity-tooltip = Determines the opacity with which the bloom cone will be drawn.
-ui-options-light-bloom-optimizations = Reduced GPU load from the cone glow effect
-ui-options-light-bloom-optimizations-tooltip =
-    When enabled, light sources not visible to the character will not create the effect.
-    Visibility checking consumes a large amount of CPU resources.
-    This will likely have the opposite effect unless you have a weak GPU.
-    Recommended to use ONLY if you have a VERY WEAK GPU and want to play with the effect.
-ui-options-compatibility-mode-show-warning = Compatibility mode warning
-ui-options-compatibility-mode-show-warning-tooltip =
-    Determines whether you will receive a warning about compatibility mode being enabled every time you enter the game.
-    Warning: For most players, it is recommended to follow the instructions in the warning and disable compatibility mode.
-ui-options-compatibility-mode-use-shaders = Use shaders in compatibility mode
-ui-options-compatibility-mode-use-shaders-tooltip =
-    Allows shaders to work in compatibility mode, despite graphical artifacts.
-    Enable if you want to try playing like this.
-ui-options-scp-typing-sound-enabled = Typing sounds
-ui-options-scp-typing-sound-enabled-tooltip = When enabled, typing characters produces a special sound.
-ui-options-scp-typing-chat-submit-sound-enabled = Chat submit sounds
-ui-options-scp-typing-chat-submit-sound-enabled-tooltip = When enabled, sending messages in the game chat produces a special sound.
-ui-options-scp-echo-enabled = Echo effect
-ui-options-scp-echo-enabled-tooltip =
-    When enabled, every non-global sound will receive an echo effect.
-    When enabled, all sounds may become louder. Use the volume slider to adjust the volume.
-ui-options-scp-echo-strong-preset-preferred = Use strong echo effect
-ui-options-scp-echo-strong-preset-preferred-tooltip =
-    Determines whether a strong echo effect will be used.
-    In the strong effect, sounds will have a longer tail.
-ui-options-scp-audio-muffling-enabled = Audio muffling
-ui-options-scp-audio-muffling-enabled-tooltip =
-    Depending on the location of the source, makes the sound muffled or quiet.
-    May cause performance issues on weak systems.
-ui-options-scp-game-auto-open-character-window-enabled = Auto-open character window
-ui-options-scp-game-auto-open-character-window-enabled-tooltip =
-    Whether the character window will automatically open when joining a new role.
-    If you have not played this role before, the menu will show minimal information about your character and their role.
-    On subsequent joins, the menu will no longer open.
+roadmap-launch-server-name = Server launch
+roadmap-add-popular-scp-name = Adding popular SCP objects
+roadmap-add-popular-scp-description = Adding cult SCP objects: SCP-173, SCP-049, SCP-096, SCP-939, SCP-106, SCP-999
+roadmap-create-first-map-name = Creating the SCP Delta map
+roadmap-create-first-map-description = Creating the first playable map for the Fire Station build. A modified Delta Station, including SCP research inside the station's Science Department
+roadmap-basic-research-system-name = Basic SCP object research system
+roadmap-basic-research-system-description = A research system built on earning special SCP points in the Science Department to unlock technologies. Includes some unique interactions needed to obtain additional research material
+roadmap-big-update-one-name = First big update
+roadmap-foundation-map-name = SCP Complex map
+roadmap-foundation-map-description = The first map with a reimagined design. Instead of a colorful station, a large dark complex. The first map to abandon using stations as the basis for maps
+roadmap-ambient-sound-big-update-name = Big update of sounds and background music
+roadmap-ambient-sound-big-update-description = Redesigning the build's sound design. Replacing many standard sounds with new ones taken from SCP-themed games. Implementation of 300+ new sound files
+roadmap-scp096-target-pointer-name = SCP-096 target navigator
+roadmap-scp096-target-pointer-description = Adding a convenient target navigator for the Shy Guy. The navigator allows you to see a line indicating the nearest target
+roadmap-scp106-upgrade-name = SCP-106 ability upgrade and pocket dimension
+roadmap-scp106-upgrade-description = Expanding the available functionality of SCP-106, changing the pocket dimension, the first implementation of phantoms
+roadmap-between = Interval
+roadmap-ui-recolor-name = Interface color change
+roadmap-ui-recolor-description = Major work on changing the UI design. Moving away from the blue space palette in favor of black and white with red as the accent color
+roadmap-bugfixes-name = Bug fixes
+roadmap-bugfixes-description = Major work on fixing bugs and reworking the balance. Everything that has accumulated over time
+roadmap-big-update-two-name = Second big update
+roadmap-big-resprite-name = Big resprite
+roadmap-big-resprite-description = Redrawing the basic environment, like walls, windows and airlocks, to the new style. Adding variations of tiles
+roadmap-new-roles-name = New roles
+roadmap-new-roles-description = Complete rework of standard roles, removing the station crew and replacing them with professions that fit into the lore.
+roadmap-scp106-rework-name = SCP-106 rework
+roadmap-scp106-rework-description = Major update to SCP-106 abilities, adding gradual development of abilities, improving the phantom form. Adding a major Dimension Shift class event as an alternative round ending
+roadmap-low-pop-map-name = Small map
+roadmap-low-pop-map-description = Creating a small map for a small online presence, a reduced version of the standard complex with SCP-106 cut out
+roadmap-shaders-name = Adding shaders
+roadmap-shaders-description = Implementing many new shaders into the game, most of which will be present on the player's screen constantly. The shaders are aimed at improving the game atmosphere
+roadmap-echo-name = Echo
+roadmap-echo-description = Adding an echo effect to all sounds in the game to increase immersion and atmosphere
+roadmap-blinking-rework-name = Blinking rework
+roadmap-blinking-rework-description = A major rework of the blinking system with the aim of uniting various systems into a single working monolith, required for future systems. The update also further increased the immersion of the blinking mechanic
+roadmap-fear-name = Fear system
+roadmap-fear-description = A unique system introducing a new character indicator - fear. Depending on the level of fear, it will become more difficult for the character to do various actions, up to the possibility of fainting or becoming numb.
+roadmap-life-cost-name = The price of life
+roadmap-life-cost-description = Reworking the basic balance of the game towards complication. The death of a character will mean real death in this round, resurrection will be an extremely difficult process.
+roadmap-new-accesses-name = Accesses by levels
+roadmap-new-accesses-description = Implementation of a lore-based access system by clearance levels from 0 to 5
+roadmap-big-update-three-name = Third big update
+roadmap-traitors-name = Chaos Insurgency saboteurs
+roadmap-traitors-description = Chaos Insurgents infiltrated the complex under the guise of complex personnel, with the aim of sabotaging the work of the complex and stealing SCP objects
+roadmap-assault-name = Complex assault
+roadmap-assault-description = Assault on the complex by a squad of an enemy organization with goals depending on the organization
+roadmap-scp082-name = SCP-082 "Ferdinand the Cannibal"
+roadmap-scp082-description = Implementation of a long-conceived SCP object that will bring additional gameplay to the Science Department
+roadmap-scp062-fr-name = Replacing SCP-939 with SCP-062-FR
+roadmap-scp062-fr-description = Replacing SCP-939 with a more demanding SCP-062-FR in content. The new object will be more demanding in content, which will make the gameplay of the object and the Science Department much better
+roadmap-community-scp-name = Adding an SCP from the community
+roadmap-community-scp-description = Implementing a competition for the best SCP object and implementing the best invented option
+roadmap-auto-mtf-name = Calling a MTF squad by button
+roadmap-auto-mtf-description = Adding the ability to call a MTF squad without the participation of the administration, using mechanics available to the complex personnel
